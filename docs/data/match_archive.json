@@ -28691,7 +28691,7 @@
       "finalizedAt": "2026-11-28T03:16:48.934973+00:00"
     },
     "560652": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560652,
         "utcDate": "2026-11-28T15:00:00Z",
@@ -28804,10 +28804,302 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+      "result": {
+        "homeGoals": 3,
+        "awayGoals": 0,
+        "referee": "P. Tierney",
+        "stadium": "Elland Road"
+      },
+      "goals": [
+        {
+          "id": "cmx2mg0c8hnz7p8082jc0g7cq",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "40",
+          "type": "GOAL",
+          "homeScorer": "D. Calvert-Lewin",
+          "homeScorerId": "3490293551",
+          "homeAssist": "S. Longstaff",
+          "homeAssistId": "4293692075",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 0",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-30T02:00:58.041Z",
+          "updatedAt": "2026-11-30T02:00:58.041Z",
+          "timeNum": 40
+        },
+        {
+          "id": "cmx2mg0c8hnz8p808uu2r82w7",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "45",
+          "type": "GOAL",
+          "homeScorer": "S. Longstaff",
+          "homeScorerId": "4293692075",
+          "homeAssist": "E. Ampadu",
+          "homeAssistId": "2180554336",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "2 - 0",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-30T02:00:58.041Z",
+          "updatedAt": "2026-11-30T02:00:58.041Z",
+          "timeNum": 45
+        },
+        {
+          "id": "cmx2mg0c8hnz9p8088nmvefxg",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "66",
+          "type": "GOAL",
+          "homeScorer": "S. Longstaff",
+          "homeScorerId": "4293692075",
+          "homeAssist": "G. Gudmundsson",
+          "homeAssistId": "1826908292",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "3 - 0",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-11-30T02:00:58.041Z",
+          "updatedAt": "2026-11-30T02:00:58.041Z",
+          "timeNum": 66
+        }
+      ],
+      "cards": [],
+      "substitutions": [
+        {
+          "id": "cmx25amq3gi54p808aho3pkej",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "63",
+          "substitution": "J. Rudoni | Y. Gboho",
+          "substitutionPlayerId": "4273481772 | 3364345355",
+          "team": "away",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 63
+        },
+        {
+          "id": "cmx25amq3gi50p808ejawj8ti",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "63",
+          "substitution": "F. Onyeka | M. Grimes",
+          "substitutionPlayerId": "731960613 | 2694160098",
+          "team": "away",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 63
+        },
+        {
+          "id": "cmx25amq3gi53p808q0w9y0ds",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "63",
+          "substitution": "S. Cherif | E. Simms",
+          "substitutionPlayerId": "1780546906 | 2719337198",
+          "team": "away",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 63
+        },
+        {
+          "id": "cmx25amq3gi52p8085ciopyts",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "64",
+          "substitution": "T. Sakamoto | B. Thomas-Asante",
+          "substitutionPlayerId": "257254747 | 637934509",
+          "team": "away",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 64
+        },
+        {
+          "id": "cmx25amq3gi4xp808ebwqutks",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "70",
+          "substitution": "A. Tanaka | A. Stach",
+          "substitutionPlayerId": "2502758894 | 2115678260",
+          "team": "home",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 70
+        },
+        {
+          "id": "cmx25amq3gi4wp8089y8ot9l9",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "70",
+          "substitution": "S. Longstaff | H. Wilson",
+          "substitutionPlayerId": "4293692075 | 1384836880",
+          "team": "home",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 70
+        },
+        {
+          "id": "cmx25amq3gi4yp808tmtc3m5f",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "70",
+          "substitution": "N. Okafor | B. Aaronson",
+          "substitutionPlayerId": "554337339 | 4289853633",
+          "team": "home",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 70
+        },
+        {
+          "id": "cmx25amq3gi51p808z99cdjyh",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "77",
+          "substitution": "G. Hamer | V. Torp",
+          "substitutionPlayerId": "2984176781 | 1784283968",
+          "team": "away",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 77
+        },
+        {
+          "id": "cmx25amq3gi4zp8088hi2vddc",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "78",
+          "substitution": "D. Calvert-Lewin | L. Nmecha",
+          "substitutionPlayerId": "3490293551 | 2704705733",
+          "team": "home",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 78
+        },
+        {
+          "id": "cmx25amq3gi4vp808sadeftds",
+          "fixtureId": "cmu74j1sroxelqu07wlyhmvjc",
+          "time": "83",
+          "substitution": "G. Gudmundsson | M. Bard",
+          "substitutionPlayerId": "1826908292 | 3939268493",
+          "team": "home",
+          "createdAt": "2026-11-29T18:00:52.963Z",
+          "updatedAt": "2026-11-29T18:00:52.963Z",
+          "timeNum": 83
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "40",
+          "minuteNum": 40,
+          "type": "GOAL",
+          "side": "home",
+          "player": "D. Calvert-Lewin",
+          "assist": "S. Longstaff",
+          "score": "1 - 0"
+        },
+        {
+          "minute": "45",
+          "minuteNum": 45,
+          "type": "GOAL",
+          "side": "home",
+          "player": "S. Longstaff",
+          "assist": "E. Ampadu",
+          "score": "2 - 0"
+        },
+        {
+          "minute": "63",
+          "minuteNum": 63,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Rudoni | Y. Gboho"
+        },
+        {
+          "minute": "63",
+          "minuteNum": 63,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "F. Onyeka | M. Grimes"
+        },
+        {
+          "minute": "63",
+          "minuteNum": 63,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "S. Cherif | E. Simms"
+        },
+        {
+          "minute": "64",
+          "minuteNum": 64,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "T. Sakamoto | B. Thomas-Asante"
+        },
+        {
+          "minute": "66",
+          "minuteNum": 66,
+          "type": "GOAL",
+          "side": "home",
+          "player": "S. Longstaff",
+          "assist": "G. Gudmundsson",
+          "score": "3 - 0"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "A. Tanaka | A. Stach"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "S. Longstaff | H. Wilson"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "N. Okafor | B. Aaronson"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "G. Hamer | V. Torp"
+        },
+        {
+          "minute": "78",
+          "minuteNum": 78,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "D. Calvert-Lewin | L. Nmecha"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "G. Gudmundsson | M. Bard"
+        }
+      ],
+      "finalizedAt": "2026-11-30T02:41:32.734156+00:00"
     },
     "560655": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560655,
         "utcDate": "2026-11-28T15:00:00Z",
@@ -28920,10 +29212,312 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1stoxenqu07plwk3aob",
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 4,
+        "referee": "R. Jones",
+        "stadium": "Old Trafford"
+      },
+      "goals": [
+        {
+          "id": "cmx25am7dgg7dp808tvuvcm2w",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "19",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "C. Wilson",
+          "awayScorerId": "2121852954",
+          "awayAssist": "D. Ouattara",
+          "awayAssistId": "2354271331",
+          "score": "[0 - 1]",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-29T18:00:52.969Z",
+          "updatedAt": "2026-11-29T18:00:52.969Z",
+          "timeNum": 19
+        },
+        {
+          "id": "cmx25am7dgg7ep808ha8d6gqq",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "32",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "C. Wilson",
+          "awayScorerId": "2121852954",
+          "awayAssist": "D. Ouattara",
+          "awayAssistId": "2354271331",
+          "score": "[0 - 2]",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-29T18:00:52.969Z",
+          "updatedAt": "2026-11-29T18:00:52.969Z",
+          "timeNum": 32
+        },
+        {
+          "id": "cmx25am7dgg7fp808cfrntpaa",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "82",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "K. Ajer",
+          "awayScorerId": "772369912",
+          "awayAssist": "D. Ouattara",
+          "awayAssistId": "2354271331",
+          "score": "[0 - 3]",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-11-29T18:00:52.969Z",
+          "updatedAt": "2026-11-29T18:00:52.969Z",
+          "timeNum": 82
+        },
+        {
+          "id": "cmx25am7dgg7gp808kz3goxkp",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "90",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "K. Schade",
+          "awayScorerId": "2286394723",
+          "awayAssist": "M. Kayode",
+          "awayAssistId": "3603679670",
+          "score": "[0 - 4]",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-11-29T18:00:52.969Z",
+          "updatedAt": "2026-11-29T18:00:52.969Z",
+          "timeNum": 90
+        }
+      ],
+      "cards": [],
+      "substitutions": [
+        {
+          "id": "cmx2mg1mrhpzip808ckf4lf7b",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "46",
+          "substitution": "L. Martinez | L. Shaw",
+          "substitutionPlayerId": "2491426406 | 2013220432",
+          "team": "home",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmx2mg1mshpzlp808oowdmh8b",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "46",
+          "substitution": "A. Diallo | B. Mbeumo",
+          "substitutionPlayerId": "585199629 | 1339054678",
+          "team": "home",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmx2mg1mshpzpp808ibue6v6r",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "53",
+          "substitution": "C. Wilson | K. Schade",
+          "substitutionPlayerId": "2121852954 | 2286394723",
+          "team": "away",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 53
+        },
+        {
+          "id": "cmx2mg1mshpzkp808tflwka5o",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "63",
+          "substitution": "J. Zirkzee | M. Cunha",
+          "substitutionPlayerId": "2732809988 | 3425600851",
+          "team": "home",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 63
+        },
+        {
+          "id": "cmx2mg1mshpzmp808imou3y8p",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "70",
+          "substitution": "P. Dorgu | S. Lacey",
+          "substitutionPlayerId": "1580656448 | 487737061",
+          "team": "home",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 70
+        },
+        {
+          "id": "cmx2mg1mshpzop808rf6avofa",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "70",
+          "substitution": "M. Damsgaard | M. Jensen",
+          "substitutionPlayerId": "3448962807 | 2706930221",
+          "team": "away",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 70
+        },
+        {
+          "id": "cmx2mg1mrhpzjp808fsm73mqa",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "83",
+          "substitution": "Y. Tielemans | M. Mount",
+          "substitutionPlayerId": "828527899 | 1672652508",
+          "team": "home",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 83
+        },
+        {
+          "id": "cmx2mg1mshpzqp808eqgi5djw",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "87",
+          "substitution": "D. Ouattara | F. Carvalho",
+          "substitutionPlayerId": "2354271331 | 610135693",
+          "team": "away",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 87
+        },
+        {
+          "id": "cmx2mg1mshpznp808jqqok391",
+          "fixtureId": "cmu74j1stoxenqu07plwk3aob",
+          "time": "87",
+          "substitution": "J. Anthony | M. Diouf",
+          "substitutionPlayerId": "1728018217 | 2835590787",
+          "team": "away",
+          "createdAt": "2026-11-30T02:00:58.128Z",
+          "updatedAt": "2026-11-30T02:00:58.128Z",
+          "timeNum": 87
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "19",
+          "minuteNum": 19,
+          "type": "GOAL",
+          "side": "away",
+          "player": "C. Wilson",
+          "assist": "D. Ouattara",
+          "score": "[0 - 1]"
+        },
+        {
+          "minute": "32",
+          "minuteNum": 32,
+          "type": "GOAL",
+          "side": "away",
+          "player": "C. Wilson",
+          "assist": "D. Ouattara",
+          "score": "[0 - 2]"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "L. Martinez | L. Shaw"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "A. Diallo | B. Mbeumo"
+        },
+        {
+          "minute": "53",
+          "minuteNum": 53,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "C. Wilson | K. Schade"
+        },
+        {
+          "minute": "63",
+          "minuteNum": 63,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "J. Zirkzee | M. Cunha"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "P. Dorgu | S. Lacey"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "M. Damsgaard | M. Jensen"
+        },
+        {
+          "minute": "82",
+          "minuteNum": 82,
+          "type": "GOAL",
+          "side": "away",
+          "player": "K. Ajer",
+          "assist": "D. Ouattara",
+          "score": "[0 - 3]"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "Y. Tielemans | M. Mount"
+        },
+        {
+          "minute": "87",
+          "minuteNum": 87,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "D. Ouattara | F. Carvalho"
+        },
+        {
+          "minute": "87",
+          "minuteNum": 87,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Anthony | M. Diouf"
+        },
+        {
+          "minute": "90",
+          "minuteNum": 90,
+          "type": "GOAL",
+          "side": "away",
+          "player": "K. Schade",
+          "assist": "M. Kayode",
+          "score": "[0 - 4]"
+        }
+      ],
+      "finalizedAt": "2026-11-30T02:41:32.734156+00:00"
     },
     "560653": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560653,
         "utcDate": "2026-11-28T17:30:00Z",
@@ -29036,7 +29630,452 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 2,
+        "referee": "M. Salisbury",
+        "stadium": "Portman Road"
+      },
+      "goals": [
+        {
+          "id": "cmx2g0elwnddjp808uhfi0c0x",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "16",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "Alysson",
+          "awayScorerId": "123424423",
+          "awayAssist": "J. Manzambi",
+          "awayAssistId": "2171000892",
+          "score": "0 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-29T23:00:52.340Z",
+          "updatedAt": "2026-11-29T23:00:52.340Z",
+          "timeNum": 16
+        },
+        {
+          "id": "cmx2g0elwnddkp808xyrsand9",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "18",
+          "type": "GOAL",
+          "homeScorer": "Emersonn",
+          "homeScorerId": "1233413401",
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-29T23:00:52.340Z",
+          "updatedAt": "2026-11-29T23:00:52.340Z",
+          "timeNum": 18
+        },
+        {
+          "id": "cmx2g0elwnddlp808whry2k7b",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "26",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "Joao Gomes",
+          "awayScorerId": "3279900432",
+          "awayAssist": "P. Torres",
+          "awayAssistId": "1695610100",
+          "score": "1 - 2",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-29T23:00:52.340Z",
+          "updatedAt": "2026-11-29T23:00:52.340Z",
+          "timeNum": 26
+        },
+        {
+          "id": "cmx2g0elwnddmp808qip3870v",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "56",
+          "type": "GOAL",
+          "homeScorer": "L. Davis",
+          "homeScorerId": "2448067606",
+          "homeAssist": "J. Enciso",
+          "homeAssistId": "1501343529",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "2 - 2",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-11-29T23:00:52.340Z",
+          "updatedAt": "2026-11-29T23:00:52.340Z",
+          "timeNum": 56
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmx2g0eyene18p808et63fwwi",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "1",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "B. Kamara",
+          "awayPlayerId": "663718409",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-29T23:00:52.339Z",
+          "updatedAt": "2026-11-29T23:00:52.339Z",
+          "timeNum": 1
+        },
+        {
+          "id": "cmx2g0eyene19p808p4rca4q2",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "9",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "Alysson",
+          "awayPlayerId": "123424423",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-29T23:00:52.339Z",
+          "updatedAt": "2026-11-29T23:00:52.339Z",
+          "timeNum": 9
+        },
+        {
+          "id": "cmx2g0eyene1ap808wv25dw8k",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "38",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "Joao Gomes",
+          "awayPlayerId": "3279900432",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-11-29T23:00:52.339Z",
+          "updatedAt": "2026-11-29T23:00:52.339Z",
+          "timeNum": 38
+        },
+        {
+          "id": "cmx2g0eyene1bp808dhagm5ov",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "55",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "J. McGinn",
+          "awayPlayerId": "215174918",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-11-29T23:00:52.339Z",
+          "updatedAt": "2026-11-29T23:00:52.339Z",
+          "timeNum": 55
+        },
+        {
+          "id": "cmx2g0eyene1cp808y1zwt7ap",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "69",
+          "card": "yellow card",
+          "homeFault": "Emersonn",
+          "homePlayerId": "1233413401",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-11-29T23:00:52.339Z",
+          "updatedAt": "2026-11-29T23:00:52.339Z",
+          "timeNum": 69
+        },
+        {
+          "id": "cmx2g0eyene1dp808gwigq4d5",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "84",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "M. Cash",
+          "awayPlayerId": "925453012",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-11-29T23:00:52.339Z",
+          "updatedAt": "2026-11-29T23:00:52.339Z",
+          "timeNum": 84
+        },
+        {
+          "id": "cmx2g0eyene1ep8089prt03hh",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "90",
+          "card": "yellow card",
+          "homeFault": "S. Lukic",
+          "homePlayerId": "2759686506",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-11-29T23:00:52.339Z",
+          "updatedAt": "2026-11-29T23:00:52.339Z",
+          "timeNum": 90
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmx2g0eyine1ip808ux73e0ad",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "68",
+          "substitution": "T. Harwood-Bellis | M. Cash",
+          "substitutionPlayerId": "3775771030 | 925453012",
+          "team": "away",
+          "createdAt": "2026-11-29T23:00:52.341Z",
+          "updatedAt": "2026-11-29T23:00:52.341Z",
+          "timeNum": 68
+        },
+        {
+          "id": "cmx2g0eyine1mp808q71t1t1k",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "68",
+          "substitution": "Alysson | I. Mbaye",
+          "substitutionPlayerId": "123424423 | 3635297842",
+          "team": "away",
+          "createdAt": "2026-11-29T23:00:52.341Z",
+          "updatedAt": "2026-11-29T23:00:52.341Z",
+          "timeNum": 68
+        },
+        {
+          "id": "cmx2g0eyine1gp808avevgiva",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "68",
+          "substitution": "E. Palacios | Florentino",
+          "substitutionPlayerId": "1856361757 | 2931374870",
+          "team": "home",
+          "createdAt": "2026-11-29T23:00:52.341Z",
+          "updatedAt": "2026-11-29T23:00:52.341Z",
+          "timeNum": 68
+        },
+        {
+          "id": "cmx2g0eyine1fp808vbb3ccks",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "74",
+          "substitution": "Emersonn | Z. Flemming",
+          "substitutionPlayerId": "1233413401 | 2640189962",
+          "team": "home",
+          "createdAt": "2026-11-29T23:00:52.341Z",
+          "updatedAt": "2026-11-29T23:00:52.341Z",
+          "timeNum": 74
+        },
+        {
+          "id": "cmx2g0eyine1hp808or674ah4",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "74",
+          "substitution": "J. Clarke | J. Philogene",
+          "substitutionPlayerId": "2040856991 | 3882269067",
+          "team": "home",
+          "createdAt": "2026-11-29T23:00:52.341Z",
+          "updatedAt": "2026-11-29T23:00:52.341Z",
+          "timeNum": 74
+        },
+        {
+          "id": "cmx2g0eyine1kp808zyrn326k",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "78",
+          "substitution": "J. McGinn | L. Goretzka",
+          "substitutionPlayerId": "215174918 | 3936327777",
+          "team": "away",
+          "createdAt": "2026-11-29T23:00:52.341Z",
+          "updatedAt": "2026-11-29T23:00:52.341Z",
+          "timeNum": 78
+        },
+        {
+          "id": "cmx2g0eyine1jp808lr9k22cq",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "78",
+          "substitution": "Joao Gomes | R. Barkley",
+          "substitutionPlayerId": "3279900432 | 3977896400",
+          "team": "away",
+          "createdAt": "2026-11-29T23:00:52.341Z",
+          "updatedAt": "2026-11-29T23:00:52.341Z",
+          "timeNum": 78
+        },
+        {
+          "id": "cmx2g0eyine1lp808cd3gqxk7",
+          "fixtureId": "cmu74j1spoxejqu07c1fnxrzc",
+          "time": "83",
+          "substitution": "N. Jackson | B. Madjo",
+          "substitutionPlayerId": "2931500671 | 3578480077",
+          "team": "away",
+          "createdAt": "2026-11-29T23:00:52.341Z",
+          "updatedAt": "2026-11-29T23:00:52.341Z",
+          "timeNum": 83
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "1",
+          "minuteNum": 1,
+          "type": "CARD",
+          "side": "away",
+          "player": "B. Kamara",
+          "card": "yellow card"
+        },
+        {
+          "minute": "9",
+          "minuteNum": 9,
+          "type": "CARD",
+          "side": "away",
+          "player": "Alysson",
+          "card": "yellow card"
+        },
+        {
+          "minute": "16",
+          "minuteNum": 16,
+          "type": "GOAL",
+          "side": "away",
+          "player": "Alysson",
+          "assist": "J. Manzambi",
+          "score": "0 - 1"
+        },
+        {
+          "minute": "18",
+          "minuteNum": 18,
+          "type": "GOAL",
+          "side": "home",
+          "player": "Emersonn",
+          "assist": null,
+          "score": "1 - 1"
+        },
+        {
+          "minute": "26",
+          "minuteNum": 26,
+          "type": "GOAL",
+          "side": "away",
+          "player": "Joao Gomes",
+          "assist": "P. Torres",
+          "score": "1 - 2"
+        },
+        {
+          "minute": "38",
+          "minuteNum": 38,
+          "type": "CARD",
+          "side": "away",
+          "player": "Joao Gomes",
+          "card": "yellow card"
+        },
+        {
+          "minute": "55",
+          "minuteNum": 55,
+          "type": "CARD",
+          "side": "away",
+          "player": "J. McGinn",
+          "card": "yellow card"
+        },
+        {
+          "minute": "56",
+          "minuteNum": 56,
+          "type": "GOAL",
+          "side": "home",
+          "player": "L. Davis",
+          "assist": "J. Enciso",
+          "score": "2 - 2"
+        },
+        {
+          "minute": "68",
+          "minuteNum": 68,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "T. Harwood-Bellis | M. Cash"
+        },
+        {
+          "minute": "68",
+          "minuteNum": 68,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "Alysson | I. Mbaye"
+        },
+        {
+          "minute": "68",
+          "minuteNum": 68,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "E. Palacios | Florentino"
+        },
+        {
+          "minute": "69",
+          "minuteNum": 69,
+          "type": "CARD",
+          "side": "home",
+          "player": "Emersonn",
+          "card": "yellow card"
+        },
+        {
+          "minute": "74",
+          "minuteNum": 74,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "Emersonn | Z. Flemming"
+        },
+        {
+          "minute": "74",
+          "minuteNum": 74,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "J. Clarke | J. Philogene"
+        },
+        {
+          "minute": "78",
+          "minuteNum": 78,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. McGinn | L. Goretzka"
+        },
+        {
+          "minute": "78",
+          "minuteNum": 78,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "Joao Gomes | R. Barkley"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "N. Jackson | B. Madjo"
+        },
+        {
+          "minute": "84",
+          "minuteNum": 84,
+          "type": "CARD",
+          "side": "away",
+          "player": "M. Cash",
+          "card": "yellow card"
+        },
+        {
+          "minute": "90",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "home",
+          "player": "S. Lukic",
+          "card": "yellow card"
+        }
+      ],
+      "finalizedAt": "2026-11-30T02:41:32.734156+00:00"
     },
     "560656": {
       "status": "SNAPSHOT",
@@ -40172,6 +41211,1166 @@
           }
         ],
         "capturedAt": "2026-11-24T05:18:01.156222+00:00"
+      }
+    },
+    "560752": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560752,
+        "utcDate": "2027-01-23T15:00:00Z",
+        "date": "2027-01-23",
+        "home": "Ipswich",
+        "away": "Hull",
+        "homeWin": 0.2879207873038167,
+        "draw": 0.28606153215475805,
+        "awayWin": 0.4260176805414253,
+        "homeXPts": 1.1498238940662082,
+        "awayXPts": 1.564114573779034,
+        "homeFactors": [
+          {
+            "title": "Ipswich의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Ipswich의 최근 홈 경기 승점과 득실점을 반영합니다. Ipswich의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Ipswich's home form is a concern",
+            "bodyEn": "The model separately considers Ipswich's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -6.8,
+            "favorable": false
+          },
+          {
+            "title": "Ipswich은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Ipswich의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Ipswich's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Ipswich's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -5.6,
+            "favorable": false
+          },
+          {
+            "title": "Hull의 공격 기회 창출력이 Ipswich에게 유리하게 작용합니다",
+            "body": "Hull의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Ipswich의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Hull's chance creation works in favour of Ipswich",
+            "bodyEn": "The model evaluates Hull's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Ipswich's win probability.",
+            "impact": 5.4,
+            "favorable": true
+          },
+          {
+            "title": "Ipswich의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Ipswich가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Ipswich's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Ipswich's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -3.7,
+            "favorable": false
+          },
+          {
+            "title": "Hull의 최근 경기 흐름이 Ipswich에게 부담입니다",
+            "body": "Hull 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Ipswich의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Hull's recent form is a concern for Ipswich",
+            "bodyEn": "Hull's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Ipswich's win probability.",
+            "impact": -3.1,
+            "favorable": false
+          },
+          {
+            "title": "Hull의 원정 경기력이 Ipswich에게 부담입니다",
+            "body": "Hull의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Ipswich 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Hull's away form is a concern for Ipswich",
+            "bodyEn": "The model separately considers Hull's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Ipswich.",
+            "impact": -0.6,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Ipswich의 홈 경기력이 Hull에게 크게 위협적이지 않습니다",
+            "body": "Ipswich의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Hull 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Ipswich's home form is less threatening for Hull",
+            "bodyEn": "The model separately considers Ipswich's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Hull.",
+            "impact": 7.6,
+            "favorable": true
+          },
+          {
+            "title": "Hull의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Hull가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Hull's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Hull's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -5.4,
+            "favorable": false
+          },
+          {
+            "title": "Ipswich의 공격 기회 창출력이 Hull에게 유리하게 작용합니다",
+            "body": "Ipswich의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Hull의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Ipswich's chance creation works in favour of Hull",
+            "bodyEn": "The model evaluates Ipswich's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Hull's win probability.",
+            "impact": 4.4,
+            "favorable": true
+          },
+          {
+            "title": "Ipswich의 최근 경기 흐름이 Hull에게 도움이 됩니다",
+            "body": "Ipswich 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Hull의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Ipswich's recent form is helpful for Hull",
+            "bodyEn": "Ipswich's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Hull's win probability.",
+            "impact": 2.6,
+            "favorable": true
+          },
+          {
+            "title": "Hull은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Hull의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Hull's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Hull's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 1.9,
+            "favorable": true
+          },
+          {
+            "title": "Hull의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Hull의 최근 원정 경기 승점과 득실점을 반영합니다. Hull의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Hull's away form is a strength",
+            "bodyEn": "The model separately considers Hull's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 1.2,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560758": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560758,
+        "utcDate": "2027-01-23T15:00:00Z",
+        "date": "2027-01-23",
+        "home": "Fulham",
+        "away": "Aston Villa",
+        "homeWin": 0.44546986071457473,
+        "draw": 0.2772950259608576,
+        "awayWin": 0.27723511332456763,
+        "homeXPts": 1.6137046081045816,
+        "awayXPts": 1.1090003659345604,
+        "homeFactors": [
+          {
+            "title": "Fulham의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Fulham가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Fulham's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Fulham's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 4.1,
+            "favorable": true
+          },
+          {
+            "title": "Aston Villa의 공격 기회 창출력이 Fulham에게 불리하게 작용합니다",
+            "body": "Aston Villa의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Fulham의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Aston Villa's chance creation works against Fulham",
+            "bodyEn": "The model evaluates Aston Villa's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Fulham's win probability.",
+            "impact": -3.7,
+            "favorable": false
+          },
+          {
+            "title": "Aston Villa의 원정 경기력이 Fulham에게 크게 위협적이지 않습니다",
+            "body": "Aston Villa의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 약하게 평가되어 Fulham 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Aston Villa's away form is less threatening for Fulham",
+            "bodyEn": "The model separately considers Aston Villa's recent away points and goal difference. The opponent's away performance is rated below the neutral level, which reduces the difficulty for Fulham.",
+            "impact": 1.7,
+            "favorable": true
+          },
+          {
+            "title": "Fulham은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Fulham의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Fulham's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Fulham's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -1.3,
+            "favorable": false
+          },
+          {
+            "title": "Aston Villa의 최근 경기 흐름이 Fulham에게 도움이 됩니다",
+            "body": "Aston Villa 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Fulham의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Aston Villa's recent form is helpful for Fulham",
+            "bodyEn": "Aston Villa's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Fulham's win probability.",
+            "impact": 1.3,
+            "favorable": true
+          },
+          {
+            "title": "Fulham의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Fulham의 최근 홈 경기 승점과 득실점을 반영합니다. Fulham의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Fulham's home form is a concern",
+            "bodyEn": "The model separately considers Fulham's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -0.1,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Fulham의 공격 기회 창출력이 Aston Villa에게 불리하게 작용합니다",
+            "body": "Fulham의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Aston Villa의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Fulham's chance creation works against Aston Villa",
+            "bodyEn": "The model evaluates Fulham's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Aston Villa's win probability.",
+            "impact": -4.6,
+            "favorable": false
+          },
+          {
+            "title": "Aston Villa의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Aston Villa가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Aston Villa's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Aston Villa's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 3.6,
+            "favorable": true
+          },
+          {
+            "title": "Aston Villa의 원정 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Aston Villa의 최근 원정 경기 승점과 득실점을 반영합니다. Aston Villa의 원정 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Aston Villa's away form is a concern",
+            "bodyEn": "The model separately considers Aston Villa's recent away points and goal difference. That away performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -2.2,
+            "favorable": false
+          },
+          {
+            "title": "Fulham의 최근 경기 흐름이 Aston Villa에게 도움이 됩니다",
+            "body": "Fulham 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Aston Villa의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Fulham's recent form is helpful for Aston Villa",
+            "bodyEn": "Fulham's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Aston Villa's win probability.",
+            "impact": 1.2,
+            "favorable": true
+          },
+          {
+            "title": "Aston Villa은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Aston Villa의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Aston Villa's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Aston Villa's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -0.8,
+            "favorable": false
+          },
+          {
+            "title": "Fulham의 홈 경기력이 Aston Villa에게 크게 위협적이지 않습니다",
+            "body": "Fulham의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Aston Villa 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Fulham's home form is less threatening for Aston Villa",
+            "bodyEn": "The model separately considers Fulham's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Aston Villa.",
+            "impact": 0.2,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560756": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560756,
+        "utcDate": "2027-01-23T17:30:00Z",
+        "date": "2027-01-23",
+        "home": "Arsenal",
+        "away": "Newcastle",
+        "homeWin": 0.5916053358811744,
+        "draw": 0.23346284113565655,
+        "awayWin": 0.17493182298316903,
+        "homeXPts": 2.0082788487791796,
+        "awayXPts": 0.7582583100851636,
+        "homeFactors": [
+          {
+            "title": "Arsenal은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Arsenal의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Arsenal's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Arsenal's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 8.2,
+            "favorable": true
+          },
+          {
+            "title": "Arsenal의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Arsenal의 최근 홈 경기 승점과 득실점을 반영합니다. Arsenal의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Arsenal's home form is a strength",
+            "bodyEn": "The model separately considers Arsenal's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 5.1,
+            "favorable": true
+          },
+          {
+            "title": "Arsenal의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Arsenal가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Arsenal's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Arsenal's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 3.3,
+            "favorable": true
+          },
+          {
+            "title": "Newcastle의 최근 경기 흐름이 Arsenal에게 도움이 됩니다",
+            "body": "Newcastle 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Arsenal의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Newcastle's recent form is helpful for Arsenal",
+            "bodyEn": "Newcastle's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Arsenal's win probability.",
+            "impact": 2.6,
+            "favorable": true
+          },
+          {
+            "title": "Newcastle의 공격 기회 창출력이 Arsenal에게 불리하게 작용합니다",
+            "body": "Newcastle의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Arsenal의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Newcastle's chance creation works against Arsenal",
+            "bodyEn": "The model evaluates Newcastle's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Arsenal's win probability.",
+            "impact": -2.2,
+            "favorable": false
+          },
+          {
+            "title": "Newcastle의 원정 경기력이 Arsenal에게 크게 위협적이지 않습니다",
+            "body": "Newcastle의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 약하게 평가되어 Arsenal 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Newcastle's away form is less threatening for Arsenal",
+            "bodyEn": "The model separately considers Newcastle's recent away points and goal difference. The opponent's away performance is rated below the neutral level, which reduces the difficulty for Arsenal.",
+            "impact": 0.0,
+            "favorable": true
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Arsenal의 최근 경기 흐름이 Newcastle에게 부담입니다",
+            "body": "Arsenal 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Newcastle의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Arsenal's recent form is a concern for Newcastle",
+            "bodyEn": "Arsenal's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Newcastle's win probability.",
+            "impact": -6.2,
+            "favorable": false
+          },
+          {
+            "title": "Arsenal의 홈 경기력이 Newcastle에게 부담입니다",
+            "body": "Arsenal의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 좋게 평가되어 Newcastle 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Arsenal's home form is a concern for Newcastle",
+            "bodyEn": "The model separately considers Arsenal's recent home points and goal difference. The opponent's home performance is rated above the neutral level, which makes the match tougher for Newcastle.",
+            "impact": -5.3,
+            "favorable": false
+          },
+          {
+            "title": "Arsenal의 공격 기회 창출력이 Newcastle에게 불리하게 작용합니다",
+            "body": "Arsenal의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Newcastle의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Arsenal's chance creation works against Newcastle",
+            "bodyEn": "The model evaluates Arsenal's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Newcastle's win probability.",
+            "impact": -3.7,
+            "favorable": false
+          },
+          {
+            "title": "Newcastle의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Newcastle가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Newcastle's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Newcastle's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 2.2,
+            "favorable": true
+          },
+          {
+            "title": "Newcastle은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Newcastle의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Newcastle's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Newcastle's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -1.7,
+            "favorable": false
+          },
+          {
+            "title": "Newcastle의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Newcastle의 최근 원정 경기 승점과 득실점을 반영합니다. Newcastle의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Newcastle's away form is a strength",
+            "bodyEn": "The model separately considers Newcastle's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 0.3,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560760": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560760,
+        "utcDate": "2027-01-23T20:00:00Z",
+        "date": "2027-01-23",
+        "home": "Brighton",
+        "away": "Man City",
+        "homeWin": 0.33020343652172035,
+        "draw": 0.22642025108277727,
+        "awayWin": 0.4433763123955024,
+        "homeXPts": 1.2170305606479384,
+        "awayXPts": 1.5565491882692846,
+        "homeFactors": [
+          {
+            "title": "Man City의 공격 기회 창출력이 Brighton에게 불리하게 작용합니다",
+            "body": "Man City의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Brighton의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Man City's chance creation works against Brighton",
+            "bodyEn": "The model evaluates Man City's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Brighton's win probability.",
+            "impact": -11.4,
+            "favorable": false
+          },
+          {
+            "title": "Man City의 최근 경기 흐름이 Brighton에게 부담입니다",
+            "body": "Man City 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Brighton의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Man City's recent form is a concern for Brighton",
+            "bodyEn": "Man City's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Brighton's win probability.",
+            "impact": -7.9,
+            "favorable": false
+          },
+          {
+            "title": "Brighton의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Brighton의 최근 홈 경기 승점과 득실점을 반영합니다. Brighton의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Brighton's home form is a strength",
+            "bodyEn": "The model separately considers Brighton's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 6.3,
+            "favorable": true
+          },
+          {
+            "title": "Brighton은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Brighton의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Brighton's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Brighton's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 3.2,
+            "favorable": true
+          },
+          {
+            "title": "Man City의 원정 경기력이 Brighton에게 크게 위협적이지 않습니다",
+            "body": "Man City의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 약하게 평가되어 Brighton 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Man City's away form is less threatening for Brighton",
+            "bodyEn": "The model separately considers Man City's recent away points and goal difference. The opponent's away performance is rated below the neutral level, which reduces the difficulty for Brighton.",
+            "impact": 0.8,
+            "favorable": true
+          },
+          {
+            "title": "Brighton의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Brighton가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Brighton's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Brighton's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 0.3,
+            "favorable": true
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Man City의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Man City가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Man City's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Man City's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 11.6,
+            "favorable": true
+          },
+          {
+            "title": "Man City은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Man City의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Man City's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Man City's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 8.1,
+            "favorable": true
+          },
+          {
+            "title": "Brighton의 홈 경기력이 Man City에게 부담입니다",
+            "body": "Brighton의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 좋게 평가되어 Man City 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Brighton's home form is a concern for Man City",
+            "bodyEn": "The model separately considers Brighton's recent home points and goal difference. The opponent's home performance is rated above the neutral level, which makes the match tougher for Man City.",
+            "impact": -5.9,
+            "favorable": false
+          },
+          {
+            "title": "Brighton의 공격 기회 창출력이 Man City에게 불리하게 작용합니다",
+            "body": "Brighton의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Man City의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Brighton's chance creation works against Man City",
+            "bodyEn": "The model evaluates Brighton's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Man City's win probability.",
+            "impact": -0.4,
+            "favorable": false
+          },
+          {
+            "title": "Brighton의 최근 경기 흐름이 Man City에게 도움이 됩니다",
+            "body": "Brighton 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Man City의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Brighton's recent form is helpful for Man City",
+            "bodyEn": "Brighton's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Man City's win probability.",
+            "impact": 0.2,
+            "favorable": true
+          },
+          {
+            "title": "Man City의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Man City의 최근 원정 경기 승점과 득실점을 반영합니다. Man City의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Man City's away form is a strength",
+            "bodyEn": "The model separately considers Man City's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 0.2,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560753": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560753,
+        "utcDate": "2027-01-24T14:00:00Z",
+        "date": "2027-01-24",
+        "home": "Everton",
+        "away": "Brentford",
+        "homeWin": 0.3787176935222976,
+        "draw": 0.27031986094260346,
+        "awayWin": 0.3509624455350989,
+        "homeXPts": 1.4064729415094963,
+        "awayXPts": 1.3232071975479,
+        "homeFactors": [
+          {
+            "title": "Brentford의 최근 경기 흐름이 Everton에게 부담입니다",
+            "body": "Brentford 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Everton의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Brentford's recent form is a concern for Everton",
+            "bodyEn": "Brentford's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Everton's win probability.",
+            "impact": -4.0,
+            "favorable": false
+          },
+          {
+            "title": "Brentford의 공격 기회 창출력이 Everton에게 유리하게 작용합니다",
+            "body": "Brentford의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Everton의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Brentford's chance creation works in favour of Everton",
+            "bodyEn": "The model evaluates Brentford's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Everton's win probability.",
+            "impact": 2.7,
+            "favorable": true
+          },
+          {
+            "title": "Everton의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Everton가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Everton's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Everton's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -2.1,
+            "favorable": false
+          },
+          {
+            "title": "Everton은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Everton의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Everton's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Everton's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -0.5,
+            "favorable": false
+          },
+          {
+            "title": "Brentford의 원정 경기력이 Everton에게 부담입니다",
+            "body": "Brentford의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Everton 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Brentford's away form is a concern for Everton",
+            "bodyEn": "The model separately considers Brentford's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Everton.",
+            "impact": -0.5,
+            "favorable": false
+          },
+          {
+            "title": "Everton의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Everton의 최근 홈 경기 승점과 득실점을 반영합니다. Everton의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Everton's home form is a concern",
+            "bodyEn": "The model separately considers Everton's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -0.1,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Brentford은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Brentford의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Brentford's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Brentford's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 3.4,
+            "favorable": true
+          },
+          {
+            "title": "Brentford의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Brentford가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Brentford's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Brentford's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -2.9,
+            "favorable": false
+          },
+          {
+            "title": "Everton의 공격 기회 창출력이 Brentford에게 유리하게 작용합니다",
+            "body": "Everton의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Brentford의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Everton's chance creation works in favour of Brentford",
+            "bodyEn": "The model evaluates Everton's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Brentford's win probability.",
+            "impact": 2.5,
+            "favorable": true
+          },
+          {
+            "title": "Brentford의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Brentford의 최근 원정 경기 승점과 득실점을 반영합니다. Brentford의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Brentford's away form is a strength",
+            "bodyEn": "The model separately considers Brentford's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 1.0,
+            "favorable": true
+          },
+          {
+            "title": "Everton의 최근 경기 흐름이 Brentford에게 도움이 됩니다",
+            "body": "Everton 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Brentford의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Everton's recent form is helpful for Brentford",
+            "bodyEn": "Everton's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Brentford's win probability.",
+            "impact": 0.2,
+            "favorable": true
+          },
+          {
+            "title": "Everton의 홈 경기력이 Brentford에게 크게 위협적이지 않습니다",
+            "body": "Everton의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Brentford 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Everton's home form is less threatening for Brentford",
+            "bodyEn": "The model separately considers Everton's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Brentford.",
+            "impact": 0.2,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560754": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560754,
+        "utcDate": "2027-01-24T14:00:00Z",
+        "date": "2027-01-24",
+        "home": "Sunderland",
+        "away": "Coventry",
+        "homeWin": 0.39998103897719695,
+        "draw": 0.29844789119174076,
+        "awayWin": 0.30157106983106224,
+        "homeXPts": 1.4983910081233316,
+        "awayXPts": 1.2031611006849274,
+        "homeFactors": [
+          {
+            "title": "Coventry의 최근 경기 흐름이 Sunderland에게 도움이 됩니다",
+            "body": "Coventry 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Sunderland의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Coventry's recent form is helpful for Sunderland",
+            "bodyEn": "Coventry's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Sunderland's win probability.",
+            "impact": 8.4,
+            "favorable": true
+          },
+          {
+            "title": "Sunderland의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Sunderland의 최근 홈 경기 승점과 득실점을 반영합니다. Sunderland의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Sunderland's home form is a concern",
+            "bodyEn": "The model separately considers Sunderland's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -6.6,
+            "favorable": false
+          },
+          {
+            "title": "Sunderland은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Sunderland의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Sunderland's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Sunderland's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -2.8,
+            "favorable": false
+          },
+          {
+            "title": "Sunderland의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Sunderland가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Sunderland's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Sunderland's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -1.3,
+            "favorable": false
+          },
+          {
+            "title": "Coventry의 원정 경기력이 Sunderland에게 부담입니다",
+            "body": "Coventry의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Sunderland 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Coventry's away form is a concern for Sunderland",
+            "bodyEn": "The model separately considers Coventry's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Sunderland.",
+            "impact": -0.1,
+            "favorable": false
+          },
+          {
+            "title": "Coventry의 공격 기회 창출력이 Sunderland에게 불리하게 작용합니다",
+            "body": "Coventry의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Sunderland의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Coventry's chance creation works against Sunderland",
+            "bodyEn": "The model evaluates Coventry's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Sunderland's win probability.",
+            "impact": 0.0,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Sunderland의 홈 경기력이 Coventry에게 크게 위협적이지 않습니다",
+            "body": "Sunderland의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Coventry 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Sunderland's home form is less threatening for Coventry",
+            "bodyEn": "The model separately considers Sunderland's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Coventry.",
+            "impact": 5.9,
+            "favorable": true
+          },
+          {
+            "title": "Coventry은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Coventry의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Coventry's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Coventry's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -5.8,
+            "favorable": false
+          },
+          {
+            "title": "Coventry의 원정 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Coventry의 최근 원정 경기 승점과 득실점을 반영합니다. Coventry의 원정 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Coventry's away form is a concern",
+            "bodyEn": "The model separately considers Coventry's recent away points and goal difference. That away performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -1.7,
+            "favorable": false
+          },
+          {
+            "title": "Sunderland의 공격 기회 창출력이 Coventry에게 유리하게 작용합니다",
+            "body": "Sunderland의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Coventry의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Sunderland's chance creation works in favour of Coventry",
+            "bodyEn": "The model evaluates Sunderland's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Coventry's win probability.",
+            "impact": 1.5,
+            "favorable": true
+          },
+          {
+            "title": "Sunderland의 최근 경기 흐름이 Coventry에게 부담입니다",
+            "body": "Sunderland 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Coventry의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Sunderland's recent form is a concern for Coventry",
+            "bodyEn": "Sunderland's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Coventry's win probability.",
+            "impact": -0.0,
+            "favorable": false
+          },
+          {
+            "title": "Coventry의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Coventry가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Coventry's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Coventry's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": 0.0,
+            "favorable": false
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560755": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560755,
+        "utcDate": "2027-01-24T14:00:00Z",
+        "date": "2027-01-24",
+        "home": "Nottingham",
+        "away": "Bournemouth",
+        "homeWin": 0.3371437756862936,
+        "draw": 0.28038992025250653,
+        "awayWin": 0.38246630406119986,
+        "homeXPts": 1.2918212473113875,
+        "awayXPts": 1.4277888324361063,
+        "homeFactors": [
+          {
+            "title": "Bournemouth의 최근 경기 흐름이 Nottingham에게 부담입니다",
+            "body": "Bournemouth 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Nottingham의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Bournemouth's recent form is a concern for Nottingham",
+            "bodyEn": "Bournemouth's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Nottingham's win probability.",
+            "impact": -7.3,
+            "favorable": false
+          },
+          {
+            "title": "Bournemouth의 공격 기회 창출력이 Nottingham에게 불리하게 작용합니다",
+            "body": "Bournemouth의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Nottingham의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Bournemouth's chance creation works against Nottingham",
+            "bodyEn": "The model evaluates Bournemouth's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Nottingham's win probability.",
+            "impact": -2.6,
+            "favorable": false
+          },
+          {
+            "title": "Bournemouth의 원정 경기력이 Nottingham에게 크게 위협적이지 않습니다",
+            "body": "Bournemouth의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 약하게 평가되어 Nottingham 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Bournemouth's away form is less threatening for Nottingham",
+            "bodyEn": "The model separately considers Bournemouth's recent away points and goal difference. The opponent's away performance is rated below the neutral level, which reduces the difficulty for Nottingham.",
+            "impact": 2.1,
+            "favorable": true
+          },
+          {
+            "title": "Nottingham의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Nottingham의 최근 홈 경기 승점과 득실점을 반영합니다. Nottingham의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Nottingham's home form is a concern",
+            "bodyEn": "The model separately considers Nottingham's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -1.8,
+            "favorable": false
+          },
+          {
+            "title": "Nottingham의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Nottingham가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Nottingham's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Nottingham's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 1.0,
+            "favorable": true
+          },
+          {
+            "title": "Nottingham은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Nottingham의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Nottingham's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Nottingham's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -0.3,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Bournemouth은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Bournemouth의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Bournemouth's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Bournemouth's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 6.4,
+            "favorable": true
+          },
+          {
+            "title": "Bournemouth의 원정 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Bournemouth의 최근 원정 경기 승점과 득실점을 반영합니다. Bournemouth의 원정 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Bournemouth's away form is a concern",
+            "bodyEn": "The model separately considers Bournemouth's recent away points and goal difference. That away performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -2.9,
+            "favorable": false
+          },
+          {
+            "title": "Bournemouth의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Bournemouth가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Bournemouth's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Bournemouth's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 2.1,
+            "favorable": true
+          },
+          {
+            "title": "Nottingham의 최근 경기 흐름이 Bournemouth에게 도움이 됩니다",
+            "body": "Nottingham 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Bournemouth의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Nottingham's recent form is helpful for Bournemouth",
+            "bodyEn": "Nottingham's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Bournemouth's win probability.",
+            "impact": 1.8,
+            "favorable": true
+          },
+          {
+            "title": "Nottingham의 홈 경기력이 Bournemouth에게 크게 위협적이지 않습니다",
+            "body": "Nottingham의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Bournemouth 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Nottingham's home form is less threatening for Bournemouth",
+            "bodyEn": "The model separately considers Nottingham's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Bournemouth.",
+            "impact": 1.5,
+            "favorable": true
+          },
+          {
+            "title": "Nottingham의 공격 기회 창출력이 Bournemouth에게 불리하게 작용합니다",
+            "body": "Nottingham의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Bournemouth의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Nottingham's chance creation works against Bournemouth",
+            "bodyEn": "The model evaluates Nottingham's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Bournemouth's win probability.",
+            "impact": -1.2,
+            "favorable": false
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560761": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560761,
+        "utcDate": "2027-01-24T14:00:00Z",
+        "date": "2027-01-24",
+        "home": "Crystal Palace",
+        "away": "Tottenham",
+        "homeWin": 0.3204033360683901,
+        "draw": 0.2876665940865343,
+        "awayWin": 0.3919300698450755,
+        "homeXPts": 1.2488766022917046,
+        "awayXPts": 1.463456803621761,
+        "homeFactors": [
+          {
+            "title": "Crystal Palace은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Crystal Palace의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Crystal Palace's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Crystal Palace's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -5.4,
+            "favorable": false
+          },
+          {
+            "title": "Crystal Palace의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Crystal Palace의 최근 홈 경기 승점과 득실점을 반영합니다. Crystal Palace의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Crystal Palace's home form is a concern",
+            "bodyEn": "The model separately considers Crystal Palace's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -2.9,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham의 공격 기회 창출력이 Crystal Palace에게 불리하게 작용합니다",
+            "body": "Tottenham의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Crystal Palace의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Tottenham's chance creation works against Crystal Palace",
+            "bodyEn": "The model evaluates Tottenham's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Crystal Palace's win probability.",
+            "impact": -2.3,
+            "favorable": false
+          },
+          {
+            "title": "Crystal Palace의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Crystal Palace가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Crystal Palace's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Crystal Palace's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -1.2,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham의 최근 경기 흐름이 Crystal Palace에게 도움이 됩니다",
+            "body": "Tottenham 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Crystal Palace의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Tottenham's recent form is helpful for Crystal Palace",
+            "bodyEn": "Tottenham's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Crystal Palace's win probability.",
+            "impact": 1.1,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham의 원정 경기력이 Crystal Palace에게 부담입니다",
+            "body": "Tottenham의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Crystal Palace 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Tottenham's away form is a concern for Crystal Palace",
+            "bodyEn": "The model separately considers Tottenham's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Crystal Palace.",
+            "impact": -0.1,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Crystal Palace의 홈 경기력이 Tottenham에게 크게 위협적이지 않습니다",
+            "body": "Crystal Palace의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Tottenham 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Crystal Palace's home form is less threatening for Tottenham",
+            "bodyEn": "The model separately considers Crystal Palace's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Tottenham.",
+            "impact": 3.4,
+            "favorable": true
+          },
+          {
+            "title": "Crystal Palace의 최근 경기 흐름이 Tottenham에게 도움이 됩니다",
+            "body": "Crystal Palace 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Tottenham의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Crystal Palace's recent form is helpful for Tottenham",
+            "bodyEn": "Crystal Palace's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Tottenham's win probability.",
+            "impact": 2.4,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Tottenham가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Tottenham's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Tottenham's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 2.2,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Tottenham의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Tottenham's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Tottenham's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -1.6,
+            "favorable": false
+          },
+          {
+            "title": "Crystal Palace의 공격 기회 창출력이 Tottenham에게 유리하게 작용합니다",
+            "body": "Crystal Palace의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Tottenham의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Crystal Palace's chance creation works in favour of Tottenham",
+            "bodyEn": "The model evaluates Crystal Palace's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Tottenham's win probability.",
+            "impact": 1.4,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Tottenham의 최근 원정 경기 승점과 득실점을 반영합니다. Tottenham의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Tottenham's away form is a strength",
+            "bodyEn": "The model separately considers Tottenham's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 0.6,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560759": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560759,
+        "utcDate": "2027-01-24T16:30:00Z",
+        "date": "2027-01-24",
+        "home": "Man United",
+        "away": "Liverpool",
+        "homeWin": 0.3711383148433958,
+        "draw": 0.29564783362793745,
+        "awayWin": 0.33321385152866667,
+        "homeXPts": 1.409062778158125,
+        "awayXPts": 1.2952893882139374,
+        "homeFactors": [
+          {
+            "title": "Liverpool의 공격 기회 창출력이 Man United에게 불리하게 작용합니다",
+            "body": "Liverpool의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Man United의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Liverpool's chance creation works against Man United",
+            "bodyEn": "The model evaluates Liverpool's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Man United's win probability.",
+            "impact": -7.9,
+            "favorable": false
+          },
+          {
+            "title": "Man United의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Man United가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Man United's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Man United's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 5.5,
+            "favorable": true
+          },
+          {
+            "title": "Liverpool의 최근 경기 흐름이 Man United에게 부담입니다",
+            "body": "Liverpool 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Man United의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Liverpool's recent form is a concern for Man United",
+            "bodyEn": "Liverpool's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Man United's win probability.",
+            "impact": -5.0,
+            "favorable": false
+          },
+          {
+            "title": "Liverpool의 원정 경기력이 Man United에게 크게 위협적이지 않습니다",
+            "body": "Liverpool의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 약하게 평가되어 Man United 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Liverpool's away form is less threatening for Man United",
+            "bodyEn": "The model separately considers Liverpool's recent away points and goal difference. The opponent's away performance is rated below the neutral level, which reduces the difficulty for Man United.",
+            "impact": 1.6,
+            "favorable": true
+          },
+          {
+            "title": "Man United은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Man United의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Man United's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Man United's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 0.3,
+            "favorable": true
+          },
+          {
+            "title": "Man United의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Man United의 최근 홈 경기 승점과 득실점을 반영합니다. Man United의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Man United's home form is a strength",
+            "bodyEn": "The model separately considers Man United's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 0.1,
+            "favorable": true
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Liverpool의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Liverpool가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Liverpool's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Liverpool's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 7.7,
+            "favorable": true
+          },
+          {
+            "title": "Man United의 공격 기회 창출력이 Liverpool에게 불리하게 작용합니다",
+            "body": "Man United의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Liverpool의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Man United's chance creation works against Liverpool",
+            "bodyEn": "The model evaluates Man United's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Liverpool's win probability.",
+            "impact": -6.1,
+            "favorable": false
+          },
+          {
+            "title": "Liverpool은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Liverpool의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Liverpool's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Liverpool's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 4.7,
+            "favorable": true
+          },
+          {
+            "title": "Liverpool의 원정 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Liverpool의 최근 원정 경기 승점과 득실점을 반영합니다. Liverpool의 원정 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Liverpool's away form is a concern",
+            "bodyEn": "The model separately considers Liverpool's recent away points and goal difference. That away performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -1.7,
+            "favorable": false
+          },
+          {
+            "title": "Man United의 최근 경기 흐름이 Liverpool에게 부담입니다",
+            "body": "Man United 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Liverpool의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Man United's recent form is a concern for Liverpool",
+            "bodyEn": "Man United's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Liverpool's win probability.",
+            "impact": -1.6,
+            "favorable": false
+          },
+          {
+            "title": "Man United의 홈 경기력이 Liverpool에게 크게 위협적이지 않습니다",
+            "body": "Man United의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Liverpool 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Man United's home form is less threatening for Liverpool",
+            "bodyEn": "The model separately considers Man United's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Liverpool.",
+            "impact": 0.5,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
+      }
+    },
+    "560757": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560757,
+        "utcDate": "2027-01-25T20:00:00Z",
+        "date": "2027-01-25",
+        "home": "Leeds",
+        "away": "Chelsea",
+        "homeWin": 0.5102568728482948,
+        "draw": 0.23680871846244847,
+        "awayWin": 0.2529344086892567,
+        "homeXPts": 1.767579337007333,
+        "awayXPts": 0.9956119445302186,
+        "homeFactors": [
+          {
+            "title": "Chelsea의 최근 경기 흐름이 Leeds에게 도움이 됩니다",
+            "body": "Chelsea 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Leeds의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Chelsea's recent form is helpful for Leeds",
+            "bodyEn": "Chelsea's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Leeds's win probability.",
+            "impact": 4.0,
+            "favorable": true
+          },
+          {
+            "title": "Leeds은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Leeds의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Leeds's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Leeds's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 2.4,
+            "favorable": true
+          },
+          {
+            "title": "Leeds의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Leeds의 최근 홈 경기 승점과 득실점을 반영합니다. Leeds의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Leeds's home form is a strength",
+            "bodyEn": "The model separately considers Leeds's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 2.1,
+            "favorable": true
+          },
+          {
+            "title": "Leeds의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Leeds가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Leeds's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Leeds's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 0.8,
+            "favorable": true
+          },
+          {
+            "title": "Chelsea의 공격 기회 창출력이 Leeds에게 불리하게 작용합니다",
+            "body": "Chelsea의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Leeds의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Chelsea's chance creation works against Leeds",
+            "bodyEn": "The model evaluates Chelsea's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Leeds's win probability.",
+            "impact": -0.4,
+            "favorable": false
+          },
+          {
+            "title": "Chelsea의 원정 경기력이 Leeds에게 부담입니다",
+            "body": "Chelsea의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Leeds 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Chelsea's away form is a concern for Leeds",
+            "bodyEn": "The model separately considers Chelsea's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Leeds.",
+            "impact": -0.4,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Leeds의 홈 경기력이 Chelsea에게 부담입니다",
+            "body": "Leeds의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 좋게 평가되어 Chelsea 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Leeds's home form is a concern for Chelsea",
+            "bodyEn": "The model separately considers Leeds's recent home points and goal difference. The opponent's home performance is rated above the neutral level, which makes the match tougher for Chelsea.",
+            "impact": -2.3,
+            "favorable": false
+          },
+          {
+            "title": "Chelsea은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Chelsea의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Chelsea's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Chelsea's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -1.8,
+            "favorable": false
+          },
+          {
+            "title": "Leeds의 최근 경기 흐름이 Chelsea에게 부담입니다",
+            "body": "Leeds 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Chelsea의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Leeds's recent form is a concern for Chelsea",
+            "bodyEn": "Leeds's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Chelsea's win probability.",
+            "impact": -0.9,
+            "favorable": false
+          },
+          {
+            "title": "Leeds의 공격 기회 창출력이 Chelsea에게 불리하게 작용합니다",
+            "body": "Leeds의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Chelsea의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Leeds's chance creation works against Chelsea",
+            "bodyEn": "The model evaluates Leeds's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Chelsea's win probability.",
+            "impact": -0.9,
+            "favorable": false
+          },
+          {
+            "title": "Chelsea의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Chelsea의 최근 원정 경기 승점과 득실점을 반영합니다. Chelsea의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Chelsea's away form is a strength",
+            "bodyEn": "The model separately considers Chelsea's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 0.7,
+            "favorable": true
+          },
+          {
+            "title": "Chelsea의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Chelsea가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Chelsea's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Chelsea's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -0.2,
+            "favorable": false
+          }
+        ],
+        "capturedAt": "2026-11-30T02:41:32.734156+00:00"
       }
     }
   }
