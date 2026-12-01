@@ -30078,7 +30078,7 @@
       "finalizedAt": "2026-11-30T02:41:32.734156+00:00"
     },
     "560656": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560656,
         "utcDate": "2026-11-29T12:00:00Z",
@@ -30191,10 +30191,324 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1sloxefqu07vhs2lddb",
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 1,
+        "referee": "M. Oliver",
+        "stadium": "Hill Dickinson Stadium"
+      },
+      "goals": [
+        {
+          "id": "cmx4gvqljvi6fp8084a6o5re6",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "5",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "D. Szoboszlai",
+          "awayScorerId": "1521124062",
+          "awayAssist": "F. Wirtz",
+          "awayAssistId": "2411373627",
+          "score": "0 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:46.567Z",
+          "updatedAt": "2026-12-01T09:00:46.567Z",
+          "timeNum": 5
+        },
+        {
+          "id": "cmx4gvqljvi6gp808hm9fl3u2",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "25",
+          "type": "GOAL",
+          "homeScorer": "J. Frimpong (o.g.)",
+          "homeScorerId": "2116929856",
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:46.567Z",
+          "updatedAt": "2026-12-01T09:00:46.567Z",
+          "timeNum": 25
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmx4gvqu3vj02p808ntpzbsrh",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "70",
+          "card": "yellow card",
+          "homeFault": "J. Grealish",
+          "homePlayerId": "781199712",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:46.570Z",
+          "updatedAt": "2026-12-01T09:00:46.570Z",
+          "timeNum": 70
+        },
+        {
+          "id": "cmx4gvqu3vj03p808wb3g4czh",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "78",
+          "card": "yellow card",
+          "homeFault": "V. Mykolenko",
+          "homePlayerId": "3077866264",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:46.570Z",
+          "updatedAt": "2026-12-01T09:00:46.570Z",
+          "timeNum": 78
+        },
+        {
+          "id": "cmx4gvqu3vj04p8081ascd4d8",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "88",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "T. Nyoni",
+          "awayPlayerId": "3583009097",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:46.570Z",
+          "updatedAt": "2026-12-01T09:00:46.570Z",
+          "timeNum": 88
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmx4gvqu3vizzp80871bl9r6a",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "59",
+          "substitution": "R. Ngumoha | T. Nyoni",
+          "substitutionPlayerId": "1492963924 | 3583009097",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 59
+        },
+        {
+          "id": "cmx4gvqu3vizup80833wdvvbb",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "73",
+          "substitution": "H. Hackney | H. Armstrong",
+          "substitutionPlayerId": "2049149239 | 1367865721",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 73
+        },
+        {
+          "id": "cmx4gvqu3vj01p80827jenqve",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "74",
+          "substitution": "J. Frimpong | V. Munoz",
+          "substitutionPlayerId": "2116929856 | 4180639370",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 74
+        },
+        {
+          "id": "cmx4gvqu3vizxp808k46a3389",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "74",
+          "substitution": "T. Dibling | T. George",
+          "substitutionPlayerId": "766825337 | 3486270577",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 74
+        },
+        {
+          "id": "cmx4gvqu3vizyp8080xeno2j1",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "74",
+          "substitution": "B. Barcola | R. Araujo",
+          "substitutionPlayerId": "1448708927 | 2996396182",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 74
+        },
+        {
+          "id": "cmx4gvqu3viztp8089e3ixj8y",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "89",
+          "substitution": "K. Dewsbury-Hall | C. Alcaraz",
+          "substitutionPlayerId": "179187128 | 1042060216",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 89
+        },
+        {
+          "id": "cmx4gvqu3vizwp808rnpk6kj1",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "89",
+          "substitution": "J. Grealish | B. Johnson",
+          "substitutionPlayerId": "781199712 | 3235726555",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 89
+        },
+        {
+          "id": "cmx4gvqu3vj00p808ityjkm4b",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "89",
+          "substitution": "F. Wirtz | L. Koumas",
+          "substitutionPlayerId": "2411373627 | 4087518991",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 89
+        },
+        {
+          "id": "cmx4gvqu3vizvp808d2qu71xo",
+          "fixtureId": "cmu74j1sloxefqu07vhs2lddb",
+          "time": "90+3",
+          "substitution": "T. Barry | M. Rohl",
+          "substitutionPlayerId": "2796859808 | 614049608",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:46.569Z",
+          "updatedAt": "2026-12-01T09:00:46.569Z",
+          "timeNum": 90
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "5",
+          "minuteNum": 5,
+          "type": "GOAL",
+          "side": "away",
+          "player": "D. Szoboszlai",
+          "assist": "F. Wirtz",
+          "score": "0 - 1"
+        },
+        {
+          "minute": "25",
+          "minuteNum": 25,
+          "type": "GOAL",
+          "side": "home",
+          "player": "J. Frimpong (o.g.)",
+          "assist": null,
+          "score": "1 - 1"
+        },
+        {
+          "minute": "59",
+          "minuteNum": 59,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "R. Ngumoha | T. Nyoni"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "CARD",
+          "side": "home",
+          "player": "J. Grealish",
+          "card": "yellow card"
+        },
+        {
+          "minute": "73",
+          "minuteNum": 73,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "H. Hackney | H. Armstrong"
+        },
+        {
+          "minute": "74",
+          "minuteNum": 74,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Frimpong | V. Munoz"
+        },
+        {
+          "minute": "74",
+          "minuteNum": 74,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "T. Dibling | T. George"
+        },
+        {
+          "minute": "74",
+          "minuteNum": 74,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "B. Barcola | R. Araujo"
+        },
+        {
+          "minute": "78",
+          "minuteNum": 78,
+          "type": "CARD",
+          "side": "home",
+          "player": "V. Mykolenko",
+          "card": "yellow card"
+        },
+        {
+          "minute": "88",
+          "minuteNum": 88,
+          "type": "CARD",
+          "side": "away",
+          "player": "T. Nyoni",
+          "card": "yellow card"
+        },
+        {
+          "minute": "89",
+          "minuteNum": 89,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "K. Dewsbury-Hall | C. Alcaraz"
+        },
+        {
+          "minute": "89",
+          "minuteNum": 89,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "J. Grealish | B. Johnson"
+        },
+        {
+          "minute": "89",
+          "minuteNum": 89,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "F. Wirtz | L. Koumas"
+        },
+        {
+          "minute": "90+3",
+          "minuteNum": 90,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "T. Barry | M. Rohl"
+        }
+      ],
+      "finalizedAt": "2026-12-01T09:54:38.222377+00:00"
     },
     "560657": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560657,
         "utcDate": "2026-11-29T14:05:00Z",
@@ -30307,10 +30621,510 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1snoxehqu071775ulg0",
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 2,
+        "referee": "S. Attwell",
+        "stadium": "Craven Cottage"
+      },
+      "goals": [
+        {
+          "id": "cmx4gvy12vrhtp808p37k9rie",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "21",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "M. Tavernier",
+          "awayScorerId": "3819203541",
+          "awayAssist": "Evanilson",
+          "awayAssistId": "37033346",
+          "score": "0 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:56.199Z",
+          "updatedAt": "2026-12-01T09:00:56.199Z",
+          "timeNum": 21
+        },
+        {
+          "id": "cmx4gvy12vrhup808ychrqkud",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "28",
+          "type": "GOAL",
+          "homeScorer": "Rodrigo Muniz",
+          "homeScorerId": "3027795846",
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 1",
+          "info": "Penalty",
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:56.199Z",
+          "updatedAt": "2026-12-01T09:00:56.199Z",
+          "timeNum": 28
+        },
+        {
+          "id": "cmx4gvy12vrhvp80827ouuf54",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "62",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "J. Kluivert",
+          "awayScorerId": "3123550034",
+          "awayAssist": "A. Scott",
+          "awayAssistId": "1272590441",
+          "score": "1 - 2",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.199Z",
+          "updatedAt": "2026-12-01T09:00:56.199Z",
+          "timeNum": 62
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmx4gvyn7vrjwp808mwzh0ais",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "31",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "T. Adams",
+          "awayPlayerId": "3982362813",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 31
+        },
+        {
+          "id": "cmx4gvyn7vrjxp8089i863w7g",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "38",
+          "card": "yellow card",
+          "homeFault": "S. Charles",
+          "homePlayerId": "3949424163",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 38
+        },
+        {
+          "id": "cmx4gvyn7vrjyp808hby7e6am",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "41",
+          "card": "yellow card",
+          "homeFault": "R. Sessegnon",
+          "homePlayerId": "1732903130",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 41
+        },
+        {
+          "id": "cmx4gvyn8vrjzp808y66i0jlu",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "52",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "E. J. Kroupi",
+          "awayPlayerId": "3325245293",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 52
+        },
+        {
+          "id": "cmx4gvyn8vrk0p808xaaa0owg",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "66",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "A. Truffert",
+          "awayPlayerId": "1103677806",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 66
+        },
+        {
+          "id": "cmx4gvyn8vrk1p808dxkalos5",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "80",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "J. Kluivert",
+          "awayPlayerId": "3123550034",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 80
+        },
+        {
+          "id": "cmx4gvyn8vrk2p808vxg0297z",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "90+6",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "J. Kluivert",
+          "awayPlayerId": "3123550034",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 90
+        },
+        {
+          "id": "cmx4gvyn8vrk3p808so0an8ne",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "90+6",
+          "card": "red card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "J. Kluivert",
+          "awayPlayerId": "3123550034",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 90
+        },
+        {
+          "id": "cmx4gvyn8vrk4p808b9fazpk0",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "90+6",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "M. Rose",
+          "awayPlayerId": "1990778271",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.211Z",
+          "updatedAt": "2026-12-01T09:00:56.211Z",
+          "timeNum": 90
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmx4gvynavrk5p808xtunolf5",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "60",
+          "substitution": "R. Sessegnon | A. Robinson",
+          "substitutionPlayerId": "1732903130 | 2401894866",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 60
+        },
+        {
+          "id": "cmx4gvynavrk9p808duaals2l",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "60",
+          "substitution": "G. Garcia | H. Larsson",
+          "substitutionPlayerId": "2849666850 | 4257228523",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 60
+        },
+        {
+          "id": "cmx4gvynavrkbp8088uvthlzg",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "60",
+          "substitution": "R. Christie | A. Scott",
+          "substitutionPlayerId": "422722142 | 1272590441",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 60
+        },
+        {
+          "id": "cmx4gvynavrkep8083goquc65",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "60",
+          "substitution": "E. J. Kroupi | J. Kluivert",
+          "substitutionPlayerId": "3325245293 | 3123550034",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 60
+        },
+        {
+          "id": "cmx4gvynavrk6p80887fguhzx",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "75",
+          "substitution": "K. Tete | T. Castagne",
+          "substitutionPlayerId": "4126465973 | 4148586354",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 75
+        },
+        {
+          "id": "cmx4gvynavrk8p808p700vn7l",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "75",
+          "substitution": "A. Iwobi | C. Palacios",
+          "substitutionPlayerId": "3545014239 | 164974423",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 75
+        },
+        {
+          "id": "cmx4gvynavrkap8086xzz3f8g",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "77",
+          "substitution": "A. Smith | B. Diakite",
+          "substitutionPlayerId": "869613021 | 1138306037",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 77
+        },
+        {
+          "id": "cmx4gvynavrkdp808uaa6n2tu",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "77",
+          "substitution": "Rayan | D. Brooks",
+          "substitutionPlayerId": "4078647747 | 1135513363",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 77
+        },
+        {
+          "id": "cmx4gvynavrk7p808r6a1ygat",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "79",
+          "substitution": "S. Charles | T. Cairney",
+          "substitutionPlayerId": "3949424163 | 4189819658",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 79
+        },
+        {
+          "id": "cmx4gvynavrkcp808p421g2ba",
+          "fixtureId": "cmu74j1snoxehqu071775ulg0",
+          "time": "85",
+          "substitution": "Evanilson | A. Rodriguez",
+          "substitutionPlayerId": "37033346 | 2859780585",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.216Z",
+          "updatedAt": "2026-12-01T09:00:56.216Z",
+          "timeNum": 85
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "21",
+          "minuteNum": 21,
+          "type": "GOAL",
+          "side": "away",
+          "player": "M. Tavernier",
+          "assist": "Evanilson",
+          "score": "0 - 1"
+        },
+        {
+          "minute": "28",
+          "minuteNum": 28,
+          "type": "GOAL",
+          "side": "home",
+          "player": "Rodrigo Muniz",
+          "assist": null,
+          "score": "1 - 1"
+        },
+        {
+          "minute": "31",
+          "minuteNum": 31,
+          "type": "CARD",
+          "side": "away",
+          "player": "T. Adams",
+          "card": "yellow card"
+        },
+        {
+          "minute": "38",
+          "minuteNum": 38,
+          "type": "CARD",
+          "side": "home",
+          "player": "S. Charles",
+          "card": "yellow card"
+        },
+        {
+          "minute": "41",
+          "minuteNum": 41,
+          "type": "CARD",
+          "side": "home",
+          "player": "R. Sessegnon",
+          "card": "yellow card"
+        },
+        {
+          "minute": "52",
+          "minuteNum": 52,
+          "type": "CARD",
+          "side": "away",
+          "player": "E. J. Kroupi",
+          "card": "yellow card"
+        },
+        {
+          "minute": "60",
+          "minuteNum": 60,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "R. Sessegnon | A. Robinson"
+        },
+        {
+          "minute": "60",
+          "minuteNum": 60,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "G. Garcia | H. Larsson"
+        },
+        {
+          "minute": "60",
+          "minuteNum": 60,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "R. Christie | A. Scott"
+        },
+        {
+          "minute": "60",
+          "minuteNum": 60,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "E. J. Kroupi | J. Kluivert"
+        },
+        {
+          "minute": "62",
+          "minuteNum": 62,
+          "type": "GOAL",
+          "side": "away",
+          "player": "J. Kluivert",
+          "assist": "A. Scott",
+          "score": "1 - 2"
+        },
+        {
+          "minute": "66",
+          "minuteNum": 66,
+          "type": "CARD",
+          "side": "away",
+          "player": "A. Truffert",
+          "card": "yellow card"
+        },
+        {
+          "minute": "75",
+          "minuteNum": 75,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "K. Tete | T. Castagne"
+        },
+        {
+          "minute": "75",
+          "minuteNum": 75,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "A. Iwobi | C. Palacios"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "A. Smith | B. Diakite"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "Rayan | D. Brooks"
+        },
+        {
+          "minute": "79",
+          "minuteNum": 79,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "S. Charles | T. Cairney"
+        },
+        {
+          "minute": "80",
+          "minuteNum": 80,
+          "type": "CARD",
+          "side": "away",
+          "player": "J. Kluivert",
+          "card": "yellow card"
+        },
+        {
+          "minute": "85",
+          "minuteNum": 85,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "Evanilson | A. Rodriguez"
+        },
+        {
+          "minute": "90+6",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "away",
+          "player": "J. Kluivert",
+          "card": "yellow card"
+        },
+        {
+          "minute": "90+6",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "away",
+          "player": "J. Kluivert",
+          "card": "red card"
+        },
+        {
+          "minute": "90+6",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "away",
+          "player": "M. Rose",
+          "card": "yellow card"
+        }
+      ],
+      "finalizedAt": "2026-12-01T09:54:38.222377+00:00"
     },
     "560659": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560659,
         "utcDate": "2026-11-29T14:05:00Z",
@@ -30423,10 +31237,391 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1sioxebqu0797lsqqpp",
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 1,
+        "referee": "S. Hooper",
+        "stadium": "Amex Stadium"
+      },
+      "goals": [
+        {
+          "id": "cmx4gvwz9vq1bp808ckd33tk7",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "8",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "H. Barnes",
+          "awayScorerId": "1067884178",
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "0 - 1",
+          "info": "Penalty",
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:54.838Z",
+          "updatedAt": "2026-12-01T09:00:54.838Z",
+          "timeNum": 8
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmx4gvxhpvr2kp8088c4gpql8",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "25",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "L. Miley",
+          "awayPlayerId": "400306928",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:54.844Z",
+          "updatedAt": "2026-12-01T09:00:54.844Z",
+          "timeNum": 25
+        },
+        {
+          "id": "cmx4gvxhpvr2lp808wk0km9l2",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "45+2",
+          "card": "yellow card",
+          "homeFault": "O. Boscagli",
+          "homePlayerId": "884149601",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:54.844Z",
+          "updatedAt": "2026-12-01T09:00:54.844Z",
+          "timeNum": 45
+        },
+        {
+          "id": "cmx4gvxhpvr2mp808xm3u1u70",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "57",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "A. Elanga",
+          "awayPlayerId": "2287492793",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.844Z",
+          "updatedAt": "2026-12-01T09:00:54.844Z",
+          "timeNum": 57
+        },
+        {
+          "id": "cmx4gvxhpvr2np808w4dax19d",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "58",
+          "card": "yellow card",
+          "homeFault": "F. Hurzeler",
+          "homePlayerId": "469763003",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.844Z",
+          "updatedAt": "2026-12-01T09:00:54.844Z",
+          "timeNum": 58
+        },
+        {
+          "id": "cmx4gvxhpvr2op808u9xbaadb",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "60",
+          "card": "yellow card",
+          "homeFault": "P. Struijk",
+          "homePlayerId": "29728572",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.844Z",
+          "updatedAt": "2026-12-01T09:00:54.844Z",
+          "timeNum": 60
+        },
+        {
+          "id": "cmx4gvxhpvr2pp8085l2ng30h",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "60",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "J. Ramsey",
+          "awayPlayerId": "1954339457",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.844Z",
+          "updatedAt": "2026-12-01T09:00:54.844Z",
+          "timeNum": 60
+        },
+        {
+          "id": "cmx4gvxhpvr2qp8080mg9pkbc",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "68",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "Y. Wissa",
+          "awayPlayerId": "3997136875",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.844Z",
+          "updatedAt": "2026-12-01T09:00:54.844Z",
+          "timeNum": 68
+        },
+        {
+          "id": "cmx4gvxhpvr2rp808y4snidvc",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "90+1",
+          "card": "yellow card",
+          "homeFault": "C. Kostoulas",
+          "homePlayerId": "1503924074",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.844Z",
+          "updatedAt": "2026-12-01T09:00:54.844Z",
+          "timeNum": 90
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmx4gvxi3vr2sp808343thw1j",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "44",
+          "substitution": "L. Vuskovic | P. Struijk",
+          "substitutionPlayerId": "1951951570 | 29728572",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.848Z",
+          "updatedAt": "2026-12-01T09:00:54.848Z",
+          "timeNum": 44
+        },
+        {
+          "id": "cmx4gvxi3vr2tp8089m0tucd8",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "46",
+          "substitution": "O. Boscagli | M. Wieffer",
+          "substitutionPlayerId": "884149601 | 922625468",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.848Z",
+          "updatedAt": "2026-12-01T09:00:54.848Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmx4gvxi3vr2vp8080qsqxgak",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "67",
+          "substitution": "D. Gomez | Y. Minteh",
+          "substitutionPlayerId": "2056879592 | 3199937173",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.848Z",
+          "updatedAt": "2026-12-01T09:00:54.848Z",
+          "timeNum": 67
+        },
+        {
+          "id": "cmx4gvxi3vr2zp808oriy7kn5",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "67",
+          "substitution": "W. Osula | Y. Wissa",
+          "substitutionPlayerId": "778280555 | 3997136875",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.848Z",
+          "updatedAt": "2026-12-01T09:00:54.848Z",
+          "timeNum": 67
+        },
+        {
+          "id": "cmx4gvxi3vr2up808ve7clf1a",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "67",
+          "substitution": "F. Kadioglu | C. Kostoulas",
+          "substitutionPlayerId": "714246851 | 1503924074",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.848Z",
+          "updatedAt": "2026-12-01T09:00:54.848Z",
+          "timeNum": 67
+        },
+        {
+          "id": "cmx4gvxi3vr2yp808w9ihopl7",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "71",
+          "substitution": "J. Willock | J. Murphy",
+          "substitutionPlayerId": "2886133965 | 2802751417",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.848Z",
+          "updatedAt": "2026-12-01T09:00:54.848Z",
+          "timeNum": 71
+        },
+        {
+          "id": "cmx4gvxi3vr2xp808afog0e5r",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "84",
+          "substitution": "J. Ramsey | A. Bamba",
+          "substitutionPlayerId": "1954339457 | 2573056419",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.848Z",
+          "updatedAt": "2026-12-01T09:00:54.848Z",
+          "timeNum": 84
+        },
+        {
+          "id": "cmx4gvxi3vr2wp808j2e5jx2p",
+          "fixtureId": "cmu74j1sioxebqu0797lsqqpp",
+          "time": "84",
+          "substitution": "V. Livramento | A. Dedic",
+          "substitutionPlayerId": "3034772252 | 2792029663",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.848Z",
+          "updatedAt": "2026-12-01T09:00:54.848Z",
+          "timeNum": 84
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "8",
+          "minuteNum": 8,
+          "type": "GOAL",
+          "side": "away",
+          "player": "H. Barnes",
+          "assist": null,
+          "score": "0 - 1"
+        },
+        {
+          "minute": "25",
+          "minuteNum": 25,
+          "type": "CARD",
+          "side": "away",
+          "player": "L. Miley",
+          "card": "yellow card"
+        },
+        {
+          "minute": "44",
+          "minuteNum": 44,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "L. Vuskovic | P. Struijk"
+        },
+        {
+          "minute": "45+2",
+          "minuteNum": 45,
+          "type": "CARD",
+          "side": "home",
+          "player": "O. Boscagli",
+          "card": "yellow card"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "O. Boscagli | M. Wieffer"
+        },
+        {
+          "minute": "57",
+          "minuteNum": 57,
+          "type": "CARD",
+          "side": "away",
+          "player": "A. Elanga",
+          "card": "yellow card"
+        },
+        {
+          "minute": "58",
+          "minuteNum": 58,
+          "type": "CARD",
+          "side": "home",
+          "player": "F. Hurzeler",
+          "card": "yellow card"
+        },
+        {
+          "minute": "60",
+          "minuteNum": 60,
+          "type": "CARD",
+          "side": "home",
+          "player": "P. Struijk",
+          "card": "yellow card"
+        },
+        {
+          "minute": "60",
+          "minuteNum": 60,
+          "type": "CARD",
+          "side": "away",
+          "player": "J. Ramsey",
+          "card": "yellow card"
+        },
+        {
+          "minute": "67",
+          "minuteNum": 67,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "D. Gomez | Y. Minteh"
+        },
+        {
+          "minute": "67",
+          "minuteNum": 67,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "W. Osula | Y. Wissa"
+        },
+        {
+          "minute": "67",
+          "minuteNum": 67,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "F. Kadioglu | C. Kostoulas"
+        },
+        {
+          "minute": "68",
+          "minuteNum": 68,
+          "type": "CARD",
+          "side": "away",
+          "player": "Y. Wissa",
+          "card": "yellow card"
+        },
+        {
+          "minute": "71",
+          "minuteNum": 71,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Willock | J. Murphy"
+        },
+        {
+          "minute": "84",
+          "minuteNum": 84,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Ramsey | A. Bamba"
+        },
+        {
+          "minute": "84",
+          "minuteNum": 84,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "V. Livramento | A. Dedic"
+        },
+        {
+          "minute": "90+1",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "home",
+          "player": "C. Kostoulas",
+          "card": "yellow card"
+        }
+      ],
+      "finalizedAt": "2026-12-01T09:54:38.222377+00:00"
     },
     "560660": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560660,
         "utcDate": "2026-11-29T14:05:00Z",
@@ -30539,10 +31734,370 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1uaoxerqu07902nhzo4",
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 2,
+        "referee": "P. Bankes",
+        "stadium": "Stadium of Light"
+      },
+      "goals": [
+        {
+          "id": "cmx4gvy1svrhwp808nfil1ge3",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "35",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "J. Maddison",
+          "awayScorerId": "141362872",
+          "awayAssist": "A. Robertson",
+          "awayAssistId": "2576713984",
+          "score": "0 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:56.225Z",
+          "updatedAt": "2026-12-01T09:00:56.225Z",
+          "timeNum": 35
+        },
+        {
+          "id": "cmx4gvy1tvrhxp808lcag0jl6",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "70",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "J. Maddison",
+          "awayScorerId": "141362872",
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "0 - 2",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.225Z",
+          "updatedAt": "2026-12-01T09:00:56.225Z",
+          "timeNum": 70
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmx4gvynvvrmyp80860mjjwpf",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "12",
+          "card": "red card",
+          "homeFault": "T. Meunier",
+          "homePlayerId": "2301935398",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:56.231Z",
+          "updatedAt": "2026-12-01T09:00:56.231Z",
+          "timeNum": 12
+        },
+        {
+          "id": "cmx4gvynvvrmzp8083uucfb4f",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "23",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "M. van de Ven",
+          "awayPlayerId": "2855223031",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:56.231Z",
+          "updatedAt": "2026-12-01T09:00:56.231Z",
+          "timeNum": 23
+        },
+        {
+          "id": "cmx4gvynvvrn0p8089jqt5k8f",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "61",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "R. Bentancur",
+          "awayPlayerId": "3622911527",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.231Z",
+          "updatedAt": "2026-12-01T09:00:56.231Z",
+          "timeNum": 61
+        },
+        {
+          "id": "cmx4gvynvvrn1p8080lkuz9o8",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "64",
+          "card": "yellow card",
+          "homeFault": "E. Le Fee",
+          "homePlayerId": "2532675963",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.231Z",
+          "updatedAt": "2026-12-01T09:00:56.231Z",
+          "timeNum": 64
+        },
+        {
+          "id": "cmx4gvynvvrn2p8089jk97g8o",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "66",
+          "card": "yellow card",
+          "homeFault": "T. Hume",
+          "homePlayerId": "2684596227",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:56.231Z",
+          "updatedAt": "2026-12-01T09:00:56.231Z",
+          "timeNum": 66
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmx4gvyo1vrn3p808lgjbe1bu",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "69",
+          "substitution": "E. Le Fee | C. Rigg",
+          "substitutionPlayerId": "2532675963 | 1398427354",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 69
+        },
+        {
+          "id": "cmx4gvyo1vrnbp808vs4zmbo0",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "71",
+          "substitution": "O. Marmoush | L. Williams-Barnett",
+          "substitutionPlayerId": "3693408449 | 480800322",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 71
+        },
+        {
+          "id": "cmx4gvyo1vrn8p8080f6tlpvm",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "71",
+          "substitution": "J. Maddison | C. Gallagher",
+          "substitutionPlayerId": "141362872 | 18645852",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 71
+        },
+        {
+          "id": "cmx4gvyo1vrn6p808ysosny61",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "76",
+          "substitution": "C. Talbi | M. Fofana",
+          "substitutionPlayerId": "2750725831 | 3861009662",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 76
+        },
+        {
+          "id": "cmx4gvyo1vrnap808thv43ot5",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "76",
+          "substitution": "M. Kudus | D. Kulusevski",
+          "substitutionPlayerId": "865409496 | 1526001155",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 76
+        },
+        {
+          "id": "cmx4gvyo1vrn5p8089dy43gpq",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "76",
+          "substitution": "W. Isidor | N. Angulo",
+          "substitutionPlayerId": "3580450151 | 462933675",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 76
+        },
+        {
+          "id": "cmx4gvyo1vrn4p808ir762k6e",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "82",
+          "substitution": "N. Sadiki | J. Ta Bi",
+          "substitutionPlayerId": "74557221 | 766583867",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 82
+        },
+        {
+          "id": "cmx4gvyo1vrn7p808rnciv8ay",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "90+1",
+          "substitution": "A. Robertson | D. Udogie",
+          "substitutionPlayerId": "2576713984 | 1858139605",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 90
+        },
+        {
+          "id": "cmx4gvyo1vrn9p808xjqvdh32",
+          "fixtureId": "cmu74j1uaoxerqu07902nhzo4",
+          "time": "90+1",
+          "substitution": "S. Tonali | M. Fernandes",
+          "substitutionPlayerId": "178399981 | 2471553590",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:56.236Z",
+          "updatedAt": "2026-12-01T09:00:56.236Z",
+          "timeNum": 90
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "12",
+          "minuteNum": 12,
+          "type": "CARD",
+          "side": "home",
+          "player": "T. Meunier",
+          "card": "red card"
+        },
+        {
+          "minute": "23",
+          "minuteNum": 23,
+          "type": "CARD",
+          "side": "away",
+          "player": "M. van de Ven",
+          "card": "yellow card"
+        },
+        {
+          "minute": "35",
+          "minuteNum": 35,
+          "type": "GOAL",
+          "side": "away",
+          "player": "J. Maddison",
+          "assist": "A. Robertson",
+          "score": "0 - 1"
+        },
+        {
+          "minute": "61",
+          "minuteNum": 61,
+          "type": "CARD",
+          "side": "away",
+          "player": "R. Bentancur",
+          "card": "yellow card"
+        },
+        {
+          "minute": "64",
+          "minuteNum": 64,
+          "type": "CARD",
+          "side": "home",
+          "player": "E. Le Fee",
+          "card": "yellow card"
+        },
+        {
+          "minute": "66",
+          "minuteNum": 66,
+          "type": "CARD",
+          "side": "home",
+          "player": "T. Hume",
+          "card": "yellow card"
+        },
+        {
+          "minute": "69",
+          "minuteNum": 69,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "E. Le Fee | C. Rigg"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "GOAL",
+          "side": "away",
+          "player": "J. Maddison",
+          "assist": null,
+          "score": "0 - 2"
+        },
+        {
+          "minute": "71",
+          "minuteNum": 71,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "O. Marmoush | L. Williams-Barnett"
+        },
+        {
+          "minute": "71",
+          "minuteNum": 71,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Maddison | C. Gallagher"
+        },
+        {
+          "minute": "76",
+          "minuteNum": 76,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "C. Talbi | M. Fofana"
+        },
+        {
+          "minute": "76",
+          "minuteNum": 76,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "M. Kudus | D. Kulusevski"
+        },
+        {
+          "minute": "76",
+          "minuteNum": 76,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "W. Isidor | N. Angulo"
+        },
+        {
+          "minute": "82",
+          "minuteNum": 82,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "N. Sadiki | J. Ta Bi"
+        },
+        {
+          "minute": "90+1",
+          "minuteNum": 90,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "A. Robertson | D. Udogie"
+        },
+        {
+          "minute": "90+1",
+          "minuteNum": 90,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "S. Tonali | M. Fernandes"
+        }
+      ],
+      "finalizedAt": "2026-12-01T09:54:38.222377+00:00"
     },
     "560661": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560661,
         "utcDate": "2026-11-29T14:05:00Z",
@@ -30655,10 +32210,476 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1sjoxedqu0726ibkixr",
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 3,
+        "referee": "J. Gillett",
+        "stadium": "Selhurst Park"
+      },
+      "goals": [
+        {
+          "id": "cmx4aglapntoqp808xii1xz2c",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "38",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "O. McBurnie",
+          "awayScorerId": "1038747588",
+          "awayAssist": "R. Slater",
+          "awayAssistId": "2772492004",
+          "score": "0 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T06:01:02.161Z",
+          "updatedAt": "2026-12-01T06:01:02.161Z",
+          "timeNum": 38
+        },
+        {
+          "id": "cmx4aglapntorp8087olqbhnv",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "48",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "S. Thomas",
+          "awayScorerId": "2274788472",
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "0 - 2",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T06:01:02.161Z",
+          "updatedAt": "2026-12-01T06:01:02.161Z",
+          "timeNum": 48
+        },
+        {
+          "id": "cmx4aglapntosp808dp0rt646",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "80",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "R. Slater",
+          "awayScorerId": "2772492004",
+          "awayAssist": "O. McBurnie",
+          "awayAssistId": "1038747588",
+          "score": "0 - 3",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T06:01:02.161Z",
+          "updatedAt": "2026-12-01T06:01:02.161Z",
+          "timeNum": 80
+        },
+        {
+          "id": "cmx4aglapntotp8086j2cyot2",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "90",
+          "type": "GOAL",
+          "homeScorer": "J. Larsen",
+          "homeScorerId": "89919790",
+          "homeAssist": "Q. Timber",
+          "homeAssistId": "3093150044",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 3",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T06:01:02.161Z",
+          "updatedAt": "2026-12-01T06:01:02.161Z",
+          "timeNum": 90
+        },
+        {
+          "id": "cmx4aglapntoup808y4atf16c",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "90+5",
+          "type": "GOAL",
+          "homeScorer": "A. Wharton",
+          "homeScorerId": "2622094281",
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "2 - 3",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T06:01:02.161Z",
+          "updatedAt": "2026-12-01T06:01:02.161Z",
+          "timeNum": 90
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmx4gvxgmvqznp808kk2efbed",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "33",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "B. Norton-Cuffy",
+          "awayPlayerId": "3563398618",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:00:54.816Z",
+          "updatedAt": "2026-12-01T09:00:54.816Z",
+          "timeNum": 33
+        },
+        {
+          "id": "cmx4gvxgmvqzop8085hi636jc",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "61",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "N. Mendy",
+          "awayPlayerId": "2492756540",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.816Z",
+          "updatedAt": "2026-12-01T09:00:54.816Z",
+          "timeNum": 61
+        },
+        {
+          "id": "cmx4gvxgmvqzpp808v4mguga2",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "63",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "S. Thomas",
+          "awayPlayerId": "2274788472",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.816Z",
+          "updatedAt": "2026-12-01T09:00:54.816Z",
+          "timeNum": 63
+        },
+        {
+          "id": "cmx4gvxgmvqzqp808qk1nu0ue",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "90+1",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "J. Egan",
+          "awayPlayerId": "1171210635",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.816Z",
+          "updatedAt": "2026-12-01T09:00:54.816Z",
+          "timeNum": 90
+        },
+        {
+          "id": "cmx4gvxgmvqzrp808bvk9bn7u",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "90+2",
+          "card": "yellow card",
+          "homeFault": "A. Khalaili",
+          "homePlayerId": "1840663975",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:00:54.816Z",
+          "updatedAt": "2026-12-01T09:00:54.816Z",
+          "timeNum": 90
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmx4gvxgtvqzsp808nymf84g9",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "46",
+          "substitution": "J. Lerma | Q. Timber",
+          "substitutionPlayerId": "2759116216 | 3093150044",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmx4gvxguvqzup808zp4vfar5",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "71",
+          "substitution": "O. Mingueza | A. Khalaili",
+          "substitutionPlayerId": "2867336882 | 1840663975",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 71
+        },
+        {
+          "id": "cmx4gvxgtvqztp808xo3lhjkn",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "72",
+          "substitution": "D. Kamada | E. Nketiah",
+          "substitutionPlayerId": "3670820520 | 1551793337",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 72
+        },
+        {
+          "id": "cmx4gvxguvqzvp8085dq28ykt",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "72",
+          "substitution": "D. McNeil | D. Osorio",
+          "substitutionPlayerId": "4089292287 | 369601596",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 72
+        },
+        {
+          "id": "cmx4gvxguvqzxp80881drwrtr",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "77",
+          "substitution": "S. Thomas | R. Giles",
+          "substitutionPlayerId": "2274788472 | 3377433672",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 77
+        },
+        {
+          "id": "cmx4gvxguvqzzp808mtgvfqsy",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "77",
+          "substitution": "L. Gourna-Douath | M. Crooks",
+          "substitutionPlayerId": "3024781629 | 1700237652",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 77
+        },
+        {
+          "id": "cmx4gvxguvqzwp808kvp2qti5",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "82",
+          "substitution": "E. Guessand | Z. Gozo",
+          "substitutionPlayerId": "792722188 | 1575112044",
+          "team": "home",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 82
+        },
+        {
+          "id": "cmx4gvxguvr01p808qgoupj47",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "84",
+          "substitution": "M. Belloumi | M. Cho",
+          "substitutionPlayerId": "1737475596 | 1466516134",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 84
+        },
+        {
+          "id": "cmx4gvxguvr00p808vkc6lo0i",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "84",
+          "substitution": "O. McBurnie | I. Ansah",
+          "substitutionPlayerId": "1038747588 | 4000799865",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 84
+        },
+        {
+          "id": "cmx4gvxguvqzyp808nndj4s1u",
+          "fixtureId": "cmu74j1sjoxedqu0726ibkixr",
+          "time": "87",
+          "substitution": "R. Slater | C. Mouzakitis",
+          "substitutionPlayerId": "2772492004 | 3652611985",
+          "team": "away",
+          "createdAt": "2026-12-01T09:00:54.829Z",
+          "updatedAt": "2026-12-01T09:00:54.829Z",
+          "timeNum": 87
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "33",
+          "minuteNum": 33,
+          "type": "CARD",
+          "side": "away",
+          "player": "B. Norton-Cuffy",
+          "card": "yellow card"
+        },
+        {
+          "minute": "38",
+          "minuteNum": 38,
+          "type": "GOAL",
+          "side": "away",
+          "player": "O. McBurnie",
+          "assist": "R. Slater",
+          "score": "0 - 1"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "J. Lerma | Q. Timber"
+        },
+        {
+          "minute": "48",
+          "minuteNum": 48,
+          "type": "GOAL",
+          "side": "away",
+          "player": "S. Thomas",
+          "assist": null,
+          "score": "0 - 2"
+        },
+        {
+          "minute": "61",
+          "minuteNum": 61,
+          "type": "CARD",
+          "side": "away",
+          "player": "N. Mendy",
+          "card": "yellow card"
+        },
+        {
+          "minute": "63",
+          "minuteNum": 63,
+          "type": "CARD",
+          "side": "away",
+          "player": "S. Thomas",
+          "card": "yellow card"
+        },
+        {
+          "minute": "71",
+          "minuteNum": 71,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "O. Mingueza | A. Khalaili"
+        },
+        {
+          "minute": "72",
+          "minuteNum": 72,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "D. Kamada | E. Nketiah"
+        },
+        {
+          "minute": "72",
+          "minuteNum": 72,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "D. McNeil | D. Osorio"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "S. Thomas | R. Giles"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "L. Gourna-Douath | M. Crooks"
+        },
+        {
+          "minute": "80",
+          "minuteNum": 80,
+          "type": "GOAL",
+          "side": "away",
+          "player": "R. Slater",
+          "assist": "O. McBurnie",
+          "score": "0 - 3"
+        },
+        {
+          "minute": "82",
+          "minuteNum": 82,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "E. Guessand | Z. Gozo"
+        },
+        {
+          "minute": "84",
+          "minuteNum": 84,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "M. Belloumi | M. Cho"
+        },
+        {
+          "minute": "84",
+          "minuteNum": 84,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "O. McBurnie | I. Ansah"
+        },
+        {
+          "minute": "87",
+          "minuteNum": 87,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "R. Slater | C. Mouzakitis"
+        },
+        {
+          "minute": "90+1",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "away",
+          "player": "J. Egan",
+          "card": "yellow card"
+        },
+        {
+          "minute": "90+2",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "home",
+          "player": "A. Khalaili",
+          "card": "yellow card"
+        },
+        {
+          "minute": "90",
+          "minuteNum": 90,
+          "type": "GOAL",
+          "side": "home",
+          "player": "J. Larsen",
+          "assist": "Q. Timber",
+          "score": "1 - 3"
+        },
+        {
+          "minute": "90+5",
+          "minuteNum": 90,
+          "type": "GOAL",
+          "side": "home",
+          "player": "A. Wharton",
+          "assist": null,
+          "score": "2 - 3"
+        }
+      ],
+      "finalizedAt": "2026-12-01T09:54:38.222377+00:00"
     },
     "560654": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560654,
         "utcDate": "2026-11-29T16:30:00Z",
@@ -30771,7 +32792,498 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 2,
+        "referee": "J. Brooks",
+        "stadium": "Emirates Stadium"
+      },
+      "goals": [
+        {
+          "id": "cmx4gw2y8vwy9p808rmiye1q0",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "34",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "E. Haaland",
+          "awayScorerId": "659972248",
+          "awayAssist": "J. Gvardiol",
+          "awayAssistId": "496282918",
+          "score": "0 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 34
+        },
+        {
+          "id": "cmx4gw2y8vwyap80882gpschu",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "40",
+          "type": "GOAL",
+          "homeScorer": "K. Havertz",
+          "homeScorerId": "141808407",
+          "homeAssist": "M. Merino",
+          "homeAssistId": "2208713585",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 40
+        },
+        {
+          "id": "cmx4gw2y8vwybp808u6g8bkuo",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "48",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "E. Fernandez",
+          "awayScorerId": "2811909403",
+          "awayAssist": "A. Bouaddi",
+          "awayAssistId": "4013754297",
+          "score": "1 - 2",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 48
+        },
+        {
+          "id": "cmx4gw2y8vwycp808nm42jstm",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "83",
+          "type": "GOAL",
+          "homeScorer": "J. Timber",
+          "homeScorerId": "3130336844",
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "2 - 2",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 83
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmx4gw3esvxg5p808m4xknm4n",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "12",
+          "card": "yellow card",
+          "homeFault": "R. Calafiori",
+          "homePlayerId": "3218384104",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 12
+        },
+        {
+          "id": "cmx4gw3esvxg6p8086tt4h2w8",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "13",
+          "card": "yellow card",
+          "homeFault": "M. Merino",
+          "homePlayerId": "2208713585",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 13
+        },
+        {
+          "id": "cmx4gw3esvxg7p808qwfqc4la",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "14",
+          "card": "yellow card",
+          "homeFault": "M. Arteta",
+          "homePlayerId": "245591731",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 14
+        },
+        {
+          "id": "cmx4gw3esvxg8p808nwptm70j",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "23",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "E. Fernandez",
+          "awayPlayerId": "2811909403",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 23
+        },
+        {
+          "id": "cmx4gw3esvxg9p8081bkzxl5c",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "39",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "I. Ndiaye",
+          "awayPlayerId": "85525664",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 39
+        },
+        {
+          "id": "cmx4gw3esvxgap808mu7nlwfv",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "45+2",
+          "card": "yellow card",
+          "homeFault": "B. Guimaraes",
+          "homePlayerId": "3432657688",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 45
+        },
+        {
+          "id": "cmx4gw3esvxgbp808skrxecqd",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "89",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "G. Donnarumma",
+          "awayPlayerId": "1425703506",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 89
+        },
+        {
+          "id": "cmx4gw3esvxgcp808j7iz2sxt",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "90",
+          "card": "yellow card",
+          "homeFault": "J. Timber",
+          "homePlayerId": "3130336844",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 90
+        },
+        {
+          "id": "cmx4gw3esvxgdp808i95r4d4i",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "90+6",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "M. Guehi",
+          "awayPlayerId": "3665271450",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 90
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmx4gw3ejvxfxp808entjrju5",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "46",
+          "substitution": "R. Calafiori | P. Hincapie",
+          "substitutionPlayerId": "3218384104 | 2450292347",
+          "team": "home",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmx4gw3ejvxfyp808iqnfnycv",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "58",
+          "substitution": "M. Merino | M. Lewis-Skelly",
+          "substitutionPlayerId": "2208713585 | 2110302551",
+          "team": "home",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 58
+        },
+        {
+          "id": "cmx4gw3ejvxg0p808su69gr0x",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "58",
+          "substitution": "C. Tzolis | E. Eze",
+          "substitutionPlayerId": "464419206 | 3237499772",
+          "team": "home",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 58
+        },
+        {
+          "id": "cmx4gw3ejvxg1p808f6q0upwz",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "58",
+          "substitution": "M. Odegaard | V. Gyokeres",
+          "substitutionPlayerId": "1482579047 | 1317952879",
+          "team": "home",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 58
+        },
+        {
+          "id": "cmx4gw3ejvxg2p8089d8aev0b",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "67",
+          "substitution": "E. Fernandez | N. O'Reilly",
+          "substitutionPlayerId": "2811909403 | 500792728",
+          "team": "away",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 67
+        },
+        {
+          "id": "cmx4gw3ejvxg4p808hkb4j5pf",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "67",
+          "substitution": "J. Doku | P. Foden",
+          "substitutionPlayerId": "193952099 | 2538499189",
+          "team": "away",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 67
+        },
+        {
+          "id": "cmx4gw3ejvxg3p808cvez06tg",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "77",
+          "substitution": "I. Ndiaye | M. Kovacic",
+          "substitutionPlayerId": "85525664 | 3513054753",
+          "team": "away",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 77
+        },
+        {
+          "id": "cmx4gw3ejvxfzp80876sel8rw",
+          "fixtureId": "cmu74j1sgoxe9qu07dd5n3vci",
+          "time": "80",
+          "substitution": "N. Madueke | M. Dowman",
+          "substitutionPlayerId": "1975805083 | 668201422",
+          "team": "home",
+          "createdAt": "2026-12-01T09:01:02.576Z",
+          "updatedAt": "2026-12-01T09:01:02.576Z",
+          "timeNum": 80
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "12",
+          "minuteNum": 12,
+          "type": "CARD",
+          "side": "home",
+          "player": "R. Calafiori",
+          "card": "yellow card"
+        },
+        {
+          "minute": "13",
+          "minuteNum": 13,
+          "type": "CARD",
+          "side": "home",
+          "player": "M. Merino",
+          "card": "yellow card"
+        },
+        {
+          "minute": "14",
+          "minuteNum": 14,
+          "type": "CARD",
+          "side": "home",
+          "player": "M. Arteta",
+          "card": "yellow card"
+        },
+        {
+          "minute": "23",
+          "minuteNum": 23,
+          "type": "CARD",
+          "side": "away",
+          "player": "E. Fernandez",
+          "card": "yellow card"
+        },
+        {
+          "minute": "34",
+          "minuteNum": 34,
+          "type": "GOAL",
+          "side": "away",
+          "player": "E. Haaland",
+          "assist": "J. Gvardiol",
+          "score": "0 - 1"
+        },
+        {
+          "minute": "39",
+          "minuteNum": 39,
+          "type": "CARD",
+          "side": "away",
+          "player": "I. Ndiaye",
+          "card": "yellow card"
+        },
+        {
+          "minute": "40",
+          "minuteNum": 40,
+          "type": "GOAL",
+          "side": "home",
+          "player": "K. Havertz",
+          "assist": "M. Merino",
+          "score": "1 - 1"
+        },
+        {
+          "minute": "45+2",
+          "minuteNum": 45,
+          "type": "CARD",
+          "side": "home",
+          "player": "B. Guimaraes",
+          "card": "yellow card"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "R. Calafiori | P. Hincapie"
+        },
+        {
+          "minute": "48",
+          "minuteNum": 48,
+          "type": "GOAL",
+          "side": "away",
+          "player": "E. Fernandez",
+          "assist": "A. Bouaddi",
+          "score": "1 - 2"
+        },
+        {
+          "minute": "58",
+          "minuteNum": 58,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "M. Merino | M. Lewis-Skelly"
+        },
+        {
+          "minute": "58",
+          "minuteNum": 58,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "C. Tzolis | E. Eze"
+        },
+        {
+          "minute": "58",
+          "minuteNum": 58,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "M. Odegaard | V. Gyokeres"
+        },
+        {
+          "minute": "67",
+          "minuteNum": 67,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "E. Fernandez | N. O'Reilly"
+        },
+        {
+          "minute": "67",
+          "minuteNum": 67,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Doku | P. Foden"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "I. Ndiaye | M. Kovacic"
+        },
+        {
+          "minute": "80",
+          "minuteNum": 80,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "N. Madueke | M. Dowman"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "GOAL",
+          "side": "home",
+          "player": "J. Timber",
+          "assist": null,
+          "score": "2 - 2"
+        },
+        {
+          "minute": "89",
+          "minuteNum": 89,
+          "type": "CARD",
+          "side": "away",
+          "player": "G. Donnarumma",
+          "card": "yellow card"
+        },
+        {
+          "minute": "90",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "home",
+          "player": "J. Timber",
+          "card": "yellow card"
+        },
+        {
+          "minute": "90+6",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "away",
+          "player": "M. Guehi",
+          "card": "yellow card"
+        }
+      ],
+      "finalizedAt": "2026-12-01T09:54:38.222377+00:00"
     },
     "560662": {
       "status": "SNAPSHOT",
