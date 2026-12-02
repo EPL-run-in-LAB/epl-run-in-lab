@@ -4,30 +4,30 @@
   "method": "Frozen pre-kickoff probabilities only; three-class 90-minute results",
   "sample": {
     "archivedFixtures": 170,
-    "eligibleFinalizedFixtures": 70,
+    "eligibleFinalizedFixtures": 71,
     "excludedReasons": {
-      "not_finished": 100
+      "not_finished": 99
     },
     "firstFixtureDate": "2026-10-10",
-    "lastFixtureDate": "2026-11-29",
+    "lastFixtureDate": "2026-12-02",
     "uniqueTeams": 20,
-    "teamAppearances": 140
+    "teamAppearances": 142
   },
   "results": {
     "top1Correct": 31,
-    "top1Accuracy": 0.442857,
-    "multiclassBrierSum": 0.640824,
-    "logLoss": 1.061291,
+    "top1Accuracy": 0.43662,
+    "multiclassBrierSum": 0.640873,
+    "logLoss": 1.061313,
     "outcomeCounts": {
-      "home": 32,
+      "home": 33,
       "draw": 17,
       "away": 21
     },
     "uniformOneThirdBrier": 0.666667,
     "uniformOneThirdLogLoss": 1.098612,
-    "alwaysPredictHomeAccuracyOnSample": 0.457143,
-    "sumExpectedPointsForBothTeams": 191.623,
-    "sumActualPointsForBothTeams": 193
+    "alwaysPredictHomeAccuracyOnSample": 0.464789,
+    "sumExpectedPointsForBothTeams": 194.325,
+    "sumActualPointsForBothTeams": 196
   },
   "teamRecords": [
     {
@@ -55,6 +55,14 @@
       "perMatchDifference": 0.704
     },
     {
+      "team": "Coventry",
+      "matches": 8,
+      "expectedPoints": 8.257,
+      "actualPoints": 12,
+      "pointsAboveExpected": 3.743,
+      "perMatchDifference": 0.468
+    },
+    {
       "team": "Brentford",
       "matches": 7,
       "expectedPoints": 8.691,
@@ -69,14 +77,6 @@
       "actualPoints": 13,
       "pointsAboveExpected": 2.25,
       "perMatchDifference": 0.321
-    },
-    {
-      "team": "Coventry",
-      "matches": 7,
-      "expectedPoints": 6.922,
-      "actualPoints": 9,
-      "pointsAboveExpected": 2.078,
-      "perMatchDifference": 0.297
     },
     {
       "team": "Brighton",
@@ -119,14 +119,6 @@
       "perMatchDifference": -0.053
     },
     {
-      "team": "Ipswich",
-      "matches": 7,
-      "expectedPoints": 6.576,
-      "actualPoints": 6,
-      "pointsAboveExpected": -0.576,
-      "perMatchDifference": -0.082
-    },
-    {
       "team": "Fulham",
       "matches": 7,
       "expectedPoints": 9.787,
@@ -149,6 +141,14 @@
       "actualPoints": 7,
       "pointsAboveExpected": -1.75,
       "perMatchDifference": -0.25
+    },
+    {
+      "team": "Ipswich",
+      "matches": 8,
+      "expectedPoints": 7.943,
+      "actualPoints": 6,
+      "pointsAboveExpected": -1.943,
+      "perMatchDifference": -0.243
     },
     {
       "team": "Newcastle",
@@ -1731,10 +1731,32 @@
       "awayExpectedPoints": 1.257,
       "capturedAt": "2026-09-27T04:44:01.238359+00:00",
       "fixtureId": "560654"
+    },
+    {
+      "utcDate": "2026-12-02T20:00:00Z",
+      "date": "2026-12-02",
+      "home": "Coventry",
+      "away": "Ipswich",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "probabilities": {
+        "home": 0.3454776350649318,
+        "draw": 0.29802012611592804,
+        "away": 0.3565022388191402
+      },
+      "actualOutcome": "home",
+      "mostLikelyOutcome": "away",
+      "correctTop1": 0,
+      "brier": 0.644309,
+      "logLoss": 1.062827,
+      "homeExpectedPoints": 1.334,
+      "awayExpectedPoints": 1.368,
+      "capturedAt": "2026-09-27T04:44:01.238359+00:00",
+      "fixtureId": "560668"
     }
   ],
   "interpretationLimits": [
-    "Only 70 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
+    "Only 71 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
     "Top-1 accuracy ignores probability calibration and should be shown with Brier and Log Loss.",
     "All three probabilities are evaluated, with Brier defined as the sum of 3 squared class errors (not divided by 3).",
     "Points-above-expected in small samples is not a reliable causal measure of strength or coaching.",
