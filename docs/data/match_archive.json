@@ -33286,7 +33286,7 @@
       "finalizedAt": "2026-12-01T09:54:38.222377+00:00"
     },
     "560662": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560662,
         "utcDate": "2026-12-02T20:00:00Z",
@@ -33399,7 +33399,321 @@
           }
         ],
         "capturedAt": "2026-09-27T04:44:01.238359+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu74jggfp1zrqu07464d7j2p",
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 1,
+        "referee": "P. Tierney",
+        "stadium": "Tottenham Hotspur Stadium"
+      },
+      "goals": [
+        {
+          "id": "cmx9rmmpo1r2qoy06x7rflr27",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "21",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "Rodrigo Muniz",
+          "awayScorerId": "3027795846",
+          "awayAssist": "A. Robinson",
+          "awayAssistId": "2401894866",
+          "score": "0 - 1",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-05T02:00:28.285Z",
+          "updatedAt": "2026-12-05T02:00:28.285Z",
+          "timeNum": 21
+        },
+        {
+          "id": "cmx9rmmpo1r2roy06uc889s8z",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "60",
+          "type": "GOAL",
+          "homeScorer": "L. Bergvall",
+          "homeScorerId": "3769366963",
+          "homeAssist": "O. Marmoush",
+          "homeAssistId": "3693408449",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 1",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-05T02:00:28.285Z",
+          "updatedAt": "2026-12-05T02:00:28.285Z",
+          "timeNum": 60
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmx9ph9xpwjpboy06g5lcfja8",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "10",
+          "card": "yellow card",
+          "homeFault": "J. P. van Hecke",
+          "homePlayerId": "2724940903",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-05T01:00:18.650Z",
+          "updatedAt": "2026-12-05T01:00:18.650Z",
+          "timeNum": 10
+        },
+        {
+          "id": "cmx9ph9xpwjpcoy060rk659lv",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "32",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "D. Affengruber",
+          "awayPlayerId": "3178666932",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-05T01:00:18.650Z",
+          "updatedAt": "2026-12-05T01:00:18.650Z",
+          "timeNum": 32
+        },
+        {
+          "id": "cmx9ph9xpwjpdoy06ot6y7uzl",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "90+3",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "B. Leno",
+          "awayPlayerId": "3975994970",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-05T01:00:18.650Z",
+          "updatedAt": "2026-12-05T01:00:18.650Z",
+          "timeNum": 90
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmx9rmnnl1t12oy06crzh54qt",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "46",
+          "substitution": "J. P. van Hecke | M. Senesi",
+          "substitutionPlayerId": "2724940903 | 3385015166",
+          "team": "home",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmx9rmnnl1t13oy06xp7ufi8q",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "46",
+          "substitution": "P. Porro | M. Kudus",
+          "substitutionPlayerId": "863223335 | 865409496",
+          "team": "home",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmx9rmnnl1t14oy06qxzjepgx",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "46",
+          "substitution": "C. Gallagher | L. Bergvall",
+          "substitutionPlayerId": "18645852 | 3769366963",
+          "team": "home",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmx9rmnnl1t17oy062obja2cq",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "64",
+          "substitution": "A. Iwobi | C. Palacios",
+          "substitutionPlayerId": "3545014239 | 164974423",
+          "team": "away",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 64
+        },
+        {
+          "id": "cmx9rmnnl1t19oy06guvreoc8",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "71",
+          "substitution": "Rodrigo Muniz | G. Garcia",
+          "substitutionPlayerId": "3027795846 | 2849666850",
+          "team": "away",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 71
+        },
+        {
+          "id": "cmx9rmnnl1t18oy06frxkhis4",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "71",
+          "substitution": "J. King | H. Larsson",
+          "substitutionPlayerId": "2841429595 | 4257228523",
+          "team": "away",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 71
+        },
+        {
+          "id": "cmx9rmnnl1t11oy063jhgt8qr",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "73",
+          "substitution": "D. Udogie | A. Robertson",
+          "substitutionPlayerId": "1858139605 | 2576713984",
+          "team": "home",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 73
+        },
+        {
+          "id": "cmx9rmnnl1t16oy06odm9t25o",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "84",
+          "substitution": "R. Sessegnon | T. Cairney",
+          "substitutionPlayerId": "1732903130 | 4189819658",
+          "team": "away",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 84
+        },
+        {
+          "id": "cmx9rmnnl1t15oy06lmaphqti",
+          "fixtureId": "cmu74jggfp1zrqu07464d7j2p",
+          "time": "84",
+          "substitution": "O. Marmoush | D. Kulusevski",
+          "substitutionPlayerId": "3693408449 | 1526001155",
+          "team": "home",
+          "createdAt": "2026-12-05T02:00:28.289Z",
+          "updatedAt": "2026-12-05T02:00:28.289Z",
+          "timeNum": 84
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "10",
+          "minuteNum": 10,
+          "type": "CARD",
+          "side": "home",
+          "player": "J. P. van Hecke",
+          "card": "yellow card"
+        },
+        {
+          "minute": "21",
+          "minuteNum": 21,
+          "type": "GOAL",
+          "side": "away",
+          "player": "Rodrigo Muniz",
+          "assist": "A. Robinson",
+          "score": "0 - 1"
+        },
+        {
+          "minute": "32",
+          "minuteNum": 32,
+          "type": "CARD",
+          "side": "away",
+          "player": "D. Affengruber",
+          "card": "yellow card"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "J. P. van Hecke | M. Senesi"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "P. Porro | M. Kudus"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "C. Gallagher | L. Bergvall"
+        },
+        {
+          "minute": "60",
+          "minuteNum": 60,
+          "type": "GOAL",
+          "side": "home",
+          "player": "L. Bergvall",
+          "assist": "O. Marmoush",
+          "score": "1 - 1"
+        },
+        {
+          "minute": "64",
+          "minuteNum": 64,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "A. Iwobi | C. Palacios"
+        },
+        {
+          "minute": "71",
+          "minuteNum": 71,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "Rodrigo Muniz | G. Garcia"
+        },
+        {
+          "minute": "71",
+          "minuteNum": 71,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. King | H. Larsson"
+        },
+        {
+          "minute": "73",
+          "minuteNum": 73,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "D. Udogie | A. Robertson"
+        },
+        {
+          "minute": "84",
+          "minuteNum": 84,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "R. Sessegnon | T. Cairney"
+        },
+        {
+          "minute": "84",
+          "minuteNum": 84,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "O. Marmoush | D. Kulusevski"
+        },
+        {
+          "minute": "90+3",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "away",
+          "player": "B. Leno",
+          "card": "yellow card"
+        }
+      ],
+      "finalizedAt": "2026-12-05T02:52:58.829195+00:00"
     },
     "560663": {
       "status": "FINISHED",
