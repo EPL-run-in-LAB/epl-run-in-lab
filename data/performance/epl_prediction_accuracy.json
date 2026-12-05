@@ -4,30 +4,30 @@
   "method": "Frozen pre-kickoff probabilities only; three-class 90-minute results",
   "sample": {
     "archivedFixtures": 180,
-    "eligibleFinalizedFixtures": 79,
+    "eligibleFinalizedFixtures": 80,
     "excludedReasons": {
-      "not_finished": 101
+      "not_finished": 100
     },
     "firstFixtureDate": "2026-10-10",
     "lastFixtureDate": "2026-12-02",
     "uniqueTeams": 20,
-    "teamAppearances": 158
+    "teamAppearances": 160
   },
   "results": {
     "top1Correct": 35,
-    "top1Accuracy": 0.443038,
-    "multiclassBrierSum": 0.63057,
-    "logLoss": 1.047693,
+    "top1Accuracy": 0.4375,
+    "multiclassBrierSum": 0.632227,
+    "logLoss": 1.050212,
     "outcomeCounts": {
       "home": 38,
-      "draw": 20,
+      "draw": 21,
       "away": 21
     },
     "uniformOneThirdBrier": 0.666667,
     "uniformOneThirdLogLoss": 1.098612,
-    "alwaysPredictHomeAccuracyOnSample": 0.481013,
-    "sumExpectedPointsForBothTeams": 216.256,
-    "sumActualPointsForBothTeams": 217
+    "alwaysPredictHomeAccuracyOnSample": 0.475,
+    "sumExpectedPointsForBothTeams": 218.969,
+    "sumActualPointsForBothTeams": 219
   },
   "teamRecords": [
     {
@@ -40,11 +40,11 @@
     },
     {
       "team": "Tottenham",
-      "matches": 7,
-      "expectedPoints": 8.928,
-      "actualPoints": 16,
-      "pointsAboveExpected": 7.072,
-      "perMatchDifference": 1.01
+      "matches": 8,
+      "expectedPoints": 10.287,
+      "actualPoints": 17,
+      "pointsAboveExpected": 6.713,
+      "perMatchDifference": 0.839
     },
     {
       "team": "Arsenal",
@@ -128,11 +128,11 @@
     },
     {
       "team": "Fulham",
-      "matches": 7,
-      "expectedPoints": 9.787,
-      "actualPoints": 9,
-      "pointsAboveExpected": -0.787,
-      "perMatchDifference": -0.112
+      "matches": 8,
+      "expectedPoints": 11.142,
+      "actualPoints": 10,
+      "pointsAboveExpected": -1.142,
+      "perMatchDifference": -0.143
     },
     {
       "team": "Ipswich",
@@ -1735,6 +1735,28 @@
     {
       "utcDate": "2026-12-02T20:00:00Z",
       "date": "2026-12-02",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "probabilities": {
+        "home": 0.3574671439252997,
+        "draw": 0.2867265664109454,
+        "away": 0.3558062896637549
+      },
+      "actualOutcome": "draw",
+      "mostLikelyOutcome": "home",
+      "correctTop1": 0,
+      "brier": 0.76314,
+      "logLoss": 1.249226,
+      "homeExpectedPoints": 1.359,
+      "awayExpectedPoints": 1.354,
+      "capturedAt": "2026-09-27T04:44:01.238359+00:00",
+      "fixtureId": "560662"
+    },
+    {
+      "utcDate": "2026-12-02T20:00:00Z",
+      "date": "2026-12-02",
       "home": "Liverpool",
       "away": "Sunderland",
       "homeGoals": 2,
@@ -1932,7 +1954,7 @@
     }
   ],
   "interpretationLimits": [
-    "Only 79 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
+    "Only 80 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
     "Top-1 accuracy ignores probability calibration and should be shown with Brier and Log Loss.",
     "All three probabilities are evaluated, with Brier defined as the sum of 3 squared class errors (not divided by 3).",
     "Points-above-expected in small samples is not a reliable causal measure of strength or coaching.",
