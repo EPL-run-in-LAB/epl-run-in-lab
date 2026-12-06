@@ -1,19 +1,19 @@
 {
   "version": 1,
   "source": "validated frozen pre-kickoff prediction report",
-  "sample": 80,
+  "sample": 84,
   "overall": {
-    "matches": 80,
-    "correct": 35,
-    "accuracy": 0.4375,
-    "brier": 0.6322,
-    "logLoss": 1.0502
+    "matches": 84,
+    "correct": 36,
+    "accuracy": 0.4286,
+    "brier": 0.6351,
+    "logLoss": 1.054
   },
   "predictedByActual": {
     "home": {
-      "home": 27,
-      "draw": 11,
-      "away": 13
+      "home": 28,
+      "draw": 12,
+      "away": 14
     },
     "draw": {
       "home": 0,
@@ -21,41 +21,41 @@
       "away": 0
     },
     "away": {
-      "home": 11,
+      "home": 12,
       "draw": 10,
       "away": 8
     }
   },
   "byActual": {
     "home": {
-      "matches": 38,
-      "correct": 27,
-      "accuracy": 0.7105,
-      "brier": 0.4842,
-      "logLoss": 0.8435
+      "matches": 40,
+      "correct": 28,
+      "accuracy": 0.7,
+      "brier": 0.4826,
+      "logLoss": 0.8412
     },
     "draw": {
-      "matches": 21,
+      "matches": 22,
       "correct": 0,
       "accuracy": 0.0,
-      "brier": 0.8317,
+      "brier": 0.8338,
       "logLoss": 1.3237
     },
     "away": {
-      "matches": 21,
+      "matches": 22,
       "correct": 8,
-      "accuracy": 0.381,
-      "brier": 0.7005,
-      "logLoss": 1.1508
+      "accuracy": 0.3636,
+      "brier": 0.7137,
+      "logLoss": 1.1712
     }
   },
   "byTopPick": {
     "home": {
-      "matches": 51,
-      "correct": 27,
-      "accuracy": 0.5294,
-      "brier": 0.5895,
-      "logLoss": 0.9879
+      "matches": 54,
+      "correct": 28,
+      "accuracy": 0.5185,
+      "brier": 0.5956,
+      "logLoss": 0.9961
     },
     "draw": {
       "matches": 0,
@@ -65,40 +65,40 @@
       "logLoss": null
     },
     "away": {
-      "matches": 29,
+      "matches": 30,
       "correct": 8,
-      "accuracy": 0.2759,
-      "brier": 0.7073,
-      "logLoss": 1.1598
+      "accuracy": 0.2667,
+      "brier": 0.7063,
+      "logLoss": 1.1581
     }
   },
   "calibration": {
     "home": {
-      "meanProbability": 0.4253,
-      "actualFrequency": 0.475,
-      "binaryBrier": 0.2423
+      "meanProbability": 0.4293,
+      "actualFrequency": 0.4762,
+      "binaryBrier": 0.2449
     },
     "draw": {
-      "meanProbability": 0.2629,
-      "actualFrequency": 0.2625,
-      "binaryBrier": 0.192
+      "meanProbability": 0.2628,
+      "actualFrequency": 0.2619,
+      "binaryBrier": 0.1917
     },
     "away": {
-      "meanProbability": 0.3118,
-      "actualFrequency": 0.2625,
-      "binaryBrier": 0.1979
+      "meanProbability": 0.3079,
+      "actualFrequency": 0.2619,
+      "binaryBrier": 0.1985
     }
   },
   "confidenceBins": [
     {
       "min": 0,
       "maxExclusive": 0.4,
-      "matches": 14,
+      "matches": 15,
       "correct": 4,
-      "accuracy": 0.2857,
-      "brier": 0.6805,
-      "logLoss": 1.1205,
-      "averageConfidence": 0.3787
+      "accuracy": 0.2667,
+      "brier": 0.6804,
+      "logLoss": 1.1197,
+      "averageConfidence": 0.379
     },
     {
       "min": 0.4,
@@ -113,22 +113,22 @@
     {
       "min": 0.5,
       "maxExclusive": 0.6,
-      "matches": 14,
+      "matches": 16,
       "correct": 8,
-      "accuracy": 0.5714,
-      "brier": 0.5924,
-      "logLoss": 1.0003,
-      "averageConfidence": 0.5426
+      "accuracy": 0.5,
+      "brier": 0.6352,
+      "logLoss": 1.0579,
+      "averageConfidence": 0.5428
     },
     {
       "min": 0.6,
       "maxExclusive": 1.01,
-      "matches": 9,
-      "correct": 6,
-      "accuracy": 0.6667,
-      "brier": 0.4845,
-      "logLoss": 0.8263,
-      "averageConfidence": 0.6472
+      "matches": 10,
+      "correct": 7,
+      "accuracy": 0.7,
+      "brier": 0.4585,
+      "logLoss": 0.7923,
+      "averageConfidence": 0.6439
     }
   ],
   "byMonth": {
@@ -147,11 +147,11 @@
       "logLoss": 1.0725
     },
     "2026-12": {
-      "matches": 10,
-      "correct": 4,
-      "accuracy": 0.4,
-      "brier": 0.572,
-      "logLoss": 0.9727
+      "matches": 14,
+      "correct": 5,
+      "accuracy": 0.3571,
+      "brier": 0.6066,
+      "logLoss": 1.0174
     }
   },
   "highestLogLossGames": [
@@ -188,6 +188,23 @@
         "away": 0.17835753161368736
       },
       "logLoss": 1.724
+    },
+    {
+      "date": "2026-12-05",
+      "home": "Bournemouth",
+      "away": "Hull",
+      "score": [
+        0,
+        2
+      ],
+      "expected": "home",
+      "actual": "away",
+      "probabilities": {
+        "home": 0.5325032615007023,
+        "draw": 0.26537418741096674,
+        "away": 0.202122551088331
+      },
+      "logLoss": 1.5989
     },
     {
       "date": "2026-10-12",
@@ -307,29 +324,12 @@
         "away": 0.4362248560003784
       },
       "logLoss": 1.4177
-    },
-    {
-      "date": "2026-11-08",
-      "home": "Man United",
-      "away": "Aston Villa",
-      "score": [
-        4,
-        4
-      ],
-      "expected": "home",
-      "actual": "draw",
-      "probabilities": {
-        "home": 0.5572565594143031,
-        "draw": 0.24243712106531143,
-        "away": 0.20030631952038555
-      },
-      "logLoss": 1.417
     }
   ],
   "baseline": {
     "uniformBrier": 0.666667,
     "uniformLogLoss": 1.098612,
-    "alwaysHomeTop1": 0.475
+    "alwaysHomeTop1": 0.47619
   },
   "warnings": [
     "40 games are not enough to establish systematic bias or retrain weights.",
