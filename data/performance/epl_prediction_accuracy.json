@@ -3,31 +3,31 @@
   "source": "docs/data/match_archive.json",
   "method": "Frozen pre-kickoff probabilities only; three-class 90-minute results",
   "sample": {
-    "archivedFixtures": 190,
-    "eligibleFinalizedFixtures": 90,
+    "archivedFixtures": 191,
+    "eligibleFinalizedFixtures": 94,
     "excludedReasons": {
-      "not_finished": 100
+      "not_finished": 97
     },
     "firstFixtureDate": "2026-10-10",
-    "lastFixtureDate": "2026-12-05",
+    "lastFixtureDate": "2026-12-12",
     "uniqueTeams": 20,
-    "teamAppearances": 180
+    "teamAppearances": 188
   },
   "results": {
-    "top1Correct": 37,
-    "top1Accuracy": 0.411111,
-    "multiclassBrierSum": 0.64468,
-    "logLoss": 1.068467,
+    "top1Correct": 38,
+    "top1Accuracy": 0.404255,
+    "multiclassBrierSum": 0.651329,
+    "logLoss": 1.075925,
     "outcomeCounts": {
       "home": 41,
-      "draw": 26,
-      "away": 23
+      "draw": 28,
+      "away": 25
     },
     "uniformOneThirdBrier": 0.666667,
     "uniformOneThirdLogLoss": 1.098612,
-    "alwaysPredictHomeAccuracyOnSample": 0.455556,
-    "sumExpectedPointsForBothTeams": 246.458,
-    "sumActualPointsForBothTeams": 244
+    "alwaysPredictHomeAccuracyOnSample": 0.43617,
+    "sumExpectedPointsForBothTeams": 257.464,
+    "sumActualPointsForBothTeams": 254
   },
   "teamRecords": [
     {
@@ -47,6 +47,14 @@
       "perMatchDifference": 0.618
     },
     {
+      "team": "Brentford",
+      "matches": 10,
+      "expectedPoints": 11.892,
+      "actualPoints": 16,
+      "pointsAboveExpected": 4.108,
+      "perMatchDifference": 0.411
+    },
+    {
       "team": "Arsenal",
       "matches": 9,
       "expectedPoints": 15.482,
@@ -63,36 +71,20 @@
       "perMatchDifference": 0.352
     },
     {
+      "team": "Chelsea",
+      "matches": 10,
+      "expectedPoints": 13.02,
+      "actualPoints": 16,
+      "pointsAboveExpected": 2.98,
+      "perMatchDifference": 0.298
+    },
+    {
       "team": "Hull",
       "matches": 9,
       "expectedPoints": 10.191,
       "actualPoints": 13,
       "pointsAboveExpected": 2.809,
       "perMatchDifference": 0.312
-    },
-    {
-      "team": "Chelsea",
-      "matches": 9,
-      "expectedPoints": 12.529,
-      "actualPoints": 15,
-      "pointsAboveExpected": 2.471,
-      "perMatchDifference": 0.275
-    },
-    {
-      "team": "Brentford",
-      "matches": 9,
-      "expectedPoints": 10.815,
-      "actualPoints": 13,
-      "pointsAboveExpected": 2.185,
-      "perMatchDifference": 0.243
-    },
-    {
-      "team": "Liverpool",
-      "matches": 9,
-      "expectedPoints": 14.298,
-      "actualPoints": 16,
-      "pointsAboveExpected": 1.702,
-      "perMatchDifference": 0.189
     },
     {
       "team": "Aston Villa",
@@ -104,11 +96,19 @@
     },
     {
       "team": "Leeds",
-      "matches": 9,
-      "expectedPoints": 12.628,
-      "actualPoints": 14,
-      "pointsAboveExpected": 1.372,
-      "perMatchDifference": 0.152
+      "matches": 10,
+      "expectedPoints": 13.554,
+      "actualPoints": 15,
+      "pointsAboveExpected": 1.446,
+      "perMatchDifference": 0.145
+    },
+    {
+      "team": "Liverpool",
+      "matches": 10,
+      "expectedPoints": 16.099,
+      "actualPoints": 17,
+      "pointsAboveExpected": 0.901,
+      "perMatchDifference": 0.09
     },
     {
       "team": "Brighton",
@@ -119,12 +119,12 @@
       "perMatchDifference": 0.082
     },
     {
-      "team": "Fulham",
-      "matches": 9,
-      "expectedPoints": 12.361,
-      "actualPoints": 11,
-      "pointsAboveExpected": -1.361,
-      "perMatchDifference": -0.151
+      "team": "Newcastle",
+      "matches": 10,
+      "expectedPoints": 15.284,
+      "actualPoints": 14,
+      "pointsAboveExpected": -1.284,
+      "perMatchDifference": -0.128
     },
     {
       "team": "Sunderland",
@@ -151,28 +151,20 @@
       "perMatchDifference": -0.281
     },
     {
-      "team": "Newcastle",
-      "matches": 9,
-      "expectedPoints": 13.535,
+      "team": "Fulham",
+      "matches": 10,
+      "expectedPoints": 14.007,
       "actualPoints": 11,
-      "pointsAboveExpected": -2.535,
-      "perMatchDifference": -0.282
+      "pointsAboveExpected": -3.007,
+      "perMatchDifference": -0.301
     },
     {
       "team": "Ipswich",
-      "matches": 9,
-      "expectedPoints": 8.651,
+      "matches": 10,
+      "expectedPoints": 9.648,
       "actualPoints": 6,
-      "pointsAboveExpected": -2.651,
-      "perMatchDifference": -0.295
-    },
-    {
-      "team": "Man City",
-      "matches": 9,
-      "expectedPoints": 17.017,
-      "actualPoints": 12,
-      "pointsAboveExpected": -5.017,
-      "perMatchDifference": -0.557
+      "pointsAboveExpected": -3.648,
+      "perMatchDifference": -0.365
     },
     {
       "team": "Crystal Palace",
@@ -181,6 +173,14 @@
       "actualPoints": 4,
       "pointsAboveExpected": -6.053,
       "perMatchDifference": -0.673
+    },
+    {
+      "team": "Man City",
+      "matches": 10,
+      "expectedPoints": 19.336,
+      "actualPoints": 13,
+      "pointsAboveExpected": -6.336,
+      "perMatchDifference": -0.634
     },
     {
       "team": "Man United",
@@ -2171,10 +2171,98 @@
       "awayExpectedPoints": 1.219,
       "capturedAt": "2026-09-27T04:44:01.238359+00:00",
       "fixtureId": "560681"
+    },
+    {
+      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "2026-12-12",
+      "home": "Ipswich",
+      "away": "Newcastle",
+      "homeGoals": 0,
+      "awayGoals": 3,
+      "probabilities": {
+        "home": 0.24780224542986093,
+        "draw": 0.2534472587090415,
+        "away": 0.4987504958610975
+      },
+      "actualOutcome": "away",
+      "mostLikelyOutcome": "away",
+      "correctTop1": 1,
+      "brier": 0.376893,
+      "logLoss": 0.695649,
+      "homeExpectedPoints": 0.997,
+      "awayExpectedPoints": 1.75,
+      "capturedAt": "2026-09-27T04:44:01.238359+00:00",
+      "fixtureId": "560686"
+    },
+    {
+      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "2026-12-12",
+      "home": "Man City",
+      "away": "Chelsea",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "probabilities": {
+        "home": 0.7096362524531258,
+        "draw": 0.19003881888469717,
+        "away": 0.10032492866217703
+      },
+      "actualOutcome": "draw",
+      "mostLikelyOutcome": "home",
+      "correctTop1": 0,
+      "brier": 1.169686,
+      "logLoss": 1.660527,
+      "homeExpectedPoints": 2.319,
+      "awayExpectedPoints": 0.491,
+      "capturedAt": "2026-09-27T04:44:01.238359+00:00",
+      "fixtureId": "560689"
+    },
+    {
+      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "2026-12-12",
+      "home": "Liverpool",
+      "away": "Leeds",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "probabilities": {
+        "home": 0.5089854681658718,
+        "draw": 0.2732921589227633,
+        "away": 0.21772237291136484
+      },
+      "actualOutcome": "draw",
+      "mostLikelyOutcome": "home",
+      "correctTop1": 0,
+      "brier": 0.834574,
+      "logLoss": 1.297214,
+      "homeExpectedPoints": 1.8,
+      "awayExpectedPoints": 0.926,
+      "capturedAt": "2026-09-27T04:44:01.238359+00:00",
+      "fixtureId": "560690"
+    },
+    {
+      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "2026-12-12",
+      "home": "Fulham",
+      "away": "Brentford",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "probabilities": {
+        "home": 0.456324618349464,
+        "draw": 0.27695278994359945,
+        "away": 0.2667225917069365
+      },
+      "actualOutcome": "away",
+      "mostLikelyOutcome": "home",
+      "correctTop1": 0,
+      "brier": 0.822631,
+      "logLoss": 1.321546,
+      "homeExpectedPoints": 1.646,
+      "awayExpectedPoints": 1.077,
+      "capturedAt": "2026-09-27T04:44:01.238359+00:00",
+      "fixtureId": "560691"
     }
   ],
   "interpretationLimits": [
-    "Only 90 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
+    "Only 94 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
     "Top-1 accuracy ignores probability calibration and should be shown with Brier and Log Loss.",
     "All three probabilities are evaluated, with Brier defined as the sum of 3 squared class errors (not divided by 3).",
     "Points-above-expected in small samples is not a reliable causal measure of strength or coaching.",
