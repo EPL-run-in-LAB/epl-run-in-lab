@@ -4,39 +4,39 @@
   "method": "Frozen pre-kickoff probabilities only; three-class 90-minute results",
   "sample": {
     "archivedFixtures": 198,
-    "eligibleFinalizedFixtures": 99,
+    "eligibleFinalizedFixtures": 100,
     "excludedReasons": {
-      "not_finished": 99
+      "not_finished": 98
     },
     "firstFixtureDate": "2026-10-10",
     "lastFixtureDate": "2026-12-12",
     "uniqueTeams": 20,
-    "teamAppearances": 198
+    "teamAppearances": 200
   },
   "results": {
-    "top1Correct": 41,
-    "top1Accuracy": 0.414141,
-    "multiclassBrierSum": 0.645672,
-    "logLoss": 1.06841,
+    "top1Correct": 42,
+    "top1Accuracy": 0.42,
+    "multiclassBrierSum": 0.644733,
+    "logLoss": 1.067035,
     "outcomeCounts": {
-      "home": 44,
+      "home": 45,
       "draw": 29,
       "away": 26
     },
     "uniformOneThirdBrier": 0.666667,
     "uniformOneThirdLogLoss": 1.098612,
-    "alwaysPredictHomeAccuracyOnSample": 0.444444,
-    "sumExpectedPointsForBothTeams": 271.155,
-    "sumActualPointsForBothTeams": 268
+    "alwaysPredictHomeAccuracyOnSample": 0.45,
+    "sumExpectedPointsForBothTeams": 273.878,
+    "sumActualPointsForBothTeams": 271
   },
   "teamRecords": [
     {
       "team": "Tottenham",
-      "matches": 9,
-      "expectedPoints": 11.211,
+      "matches": 10,
+      "expectedPoints": 12.474,
       "actualPoints": 18,
-      "pointsAboveExpected": 6.789,
-      "perMatchDifference": 0.754
+      "pointsAboveExpected": 5.526,
+      "perMatchDifference": 0.553
     },
     {
       "team": "Bournemouth",
@@ -53,6 +53,14 @@
       "actualPoints": 22,
       "pointsAboveExpected": 4.529,
       "perMatchDifference": 0.453
+    },
+    {
+      "team": "Hull",
+      "matches": 10,
+      "expectedPoints": 11.65,
+      "actualPoints": 16,
+      "pointsAboveExpected": 4.35,
+      "perMatchDifference": 0.435
     },
     {
       "team": "Brentford",
@@ -77,14 +85,6 @@
       "actualPoints": 18,
       "pointsAboveExpected": 2.911,
       "perMatchDifference": 0.291
-    },
-    {
-      "team": "Hull",
-      "matches": 9,
-      "expectedPoints": 10.191,
-      "actualPoints": 13,
-      "pointsAboveExpected": 2.809,
-      "perMatchDifference": 0.312
     },
     {
       "team": "Coventry",
@@ -2219,6 +2219,28 @@
     {
       "utcDate": "2026-12-12T15:00:00Z",
       "date": "2026-12-12",
+      "home": "Hull",
+      "away": "Tottenham",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "probabilities": {
+        "home": 0.39420755844862326,
+        "draw": 0.27699142798073595,
+        "away": 0.32880101357064073
+      },
+      "actualOutcome": "home",
+      "mostLikelyOutcome": "home",
+      "correctTop1": 1,
+      "brier": 0.551819,
+      "logLoss": 0.930878,
+      "homeExpectedPoints": 1.46,
+      "awayExpectedPoints": 1.263,
+      "capturedAt": "2026-09-27T04:44:01.238359+00:00",
+      "fixtureId": "560684"
+    },
+    {
+      "utcDate": "2026-12-12T15:00:00Z",
+      "date": "2026-12-12",
       "home": "Brighton",
       "away": "Everton",
       "homeGoals": 2,
@@ -2372,7 +2394,7 @@
     }
   ],
   "interpretationLimits": [
-    "Only 99 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
+    "Only 100 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
     "Top-1 accuracy ignores probability calibration and should be shown with Brier and Log Loss.",
     "All three probabilities are evaluated, with Brier defined as the sum of 3 squared class errors (not divided by 3).",
     "Points-above-expected in small samples is not a reliable causal measure of strength or coaching.",
