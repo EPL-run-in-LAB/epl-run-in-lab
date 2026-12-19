@@ -3,10 +3,10 @@
   "source": "docs/data/match_archive.json",
   "method": "Frozen pre-kickoff probabilities only; three-class 90-minute results",
   "sample": {
-    "archivedFixtures": 200,
+    "archivedFixtures": 203,
     "eligibleFinalizedFixtures": 100,
     "excludedReasons": {
-      "not_finished": 100
+      "not_finished": 103
     },
     "firstFixtureDate": "2026-10-10",
     "lastFixtureDate": "2026-12-12",
