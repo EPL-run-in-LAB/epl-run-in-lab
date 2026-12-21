@@ -47392,7 +47392,7 @@
       "finalizedAt": "2026-12-13T09:05:45.233803+00:00"
     },
     "560692": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560692,
         "utcDate": "2026-12-19T15:00:00Z",
@@ -47505,7 +47505,484 @@
           }
         ],
         "capturedAt": "2026-10-10T21:24:28.163651+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu75jf6j4871km08dhsh8pfw",
+      "result": {
+        "homeGoals": 3,
+        "awayGoals": 0,
+        "referee": "P. Bankes",
+        "stadium": "Elland Road"
+      },
+      "goals": [
+        {
+          "id": "cmxw5jehflfjlm407mz9fr5ky",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "78",
+          "type": "GOAL",
+          "homeScorer": "D. Calvert-Lewin",
+          "homeScorerId": "3490293551",
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "[1 - 0]",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T18:00:48.148Z",
+          "updatedAt": "2026-12-20T18:00:48.148Z",
+          "timeNum": 78
+        },
+        {
+          "id": "cmxw5jehflfjmm407ph791w78",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "86",
+          "type": "GOAL",
+          "homeScorer": "D. James",
+          "homeScorerId": "3695380441",
+          "homeAssist": "H. Wilson",
+          "homeAssistId": "1384836880",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "[2 - 0]",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T18:00:48.148Z",
+          "updatedAt": "2026-12-20T18:00:48.148Z",
+          "timeNum": 86
+        },
+        {
+          "id": "cmxw5jehflfjnm407sba4cicz",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "90",
+          "type": "GOAL",
+          "homeScorer": "D. Calvert-Lewin",
+          "homeScorerId": "3490293551",
+          "homeAssist": "D. James",
+          "homeAssistId": "3695380441",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "[3 - 0]",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T18:00:48.148Z",
+          "updatedAt": "2026-12-20T18:00:48.148Z",
+          "timeNum": 90
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmxwifi7zcvb5m407qav2hyaq",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "9",
+          "card": "yellow card",
+          "homeFault": "N. Elvedi",
+          "homePlayerId": "1757685021",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:01:38.171Z",
+          "updatedAt": "2026-12-21T00:01:38.171Z",
+          "timeNum": 9
+        },
+        {
+          "id": "cmxwifi7zcvb6m407lj6dceet",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "32",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "A. Robinson",
+          "awayPlayerId": "2401894866",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:01:38.171Z",
+          "updatedAt": "2026-12-21T00:01:38.171Z",
+          "timeNum": 32
+        },
+        {
+          "id": "cmxwifi7zcvb7m4079c7vynwn",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "45+3",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "A. Robinson",
+          "awayPlayerId": "2401894866",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:01:38.171Z",
+          "updatedAt": "2026-12-21T00:01:38.171Z",
+          "timeNum": 45
+        },
+        {
+          "id": "cmxwifi7zcvb8m4076r64jt2w",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "45+3",
+          "card": "red card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "A. Robinson",
+          "awayPlayerId": "2401894866",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:01:38.171Z",
+          "updatedAt": "2026-12-21T00:01:38.171Z",
+          "timeNum": 45
+        },
+        {
+          "id": "cmxwifi7zcvb9m4074yl8l3it",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "58",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "A. Arbeloa",
+          "awayPlayerId": "1781533513",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:01:38.171Z",
+          "updatedAt": "2026-12-21T00:01:38.171Z",
+          "timeNum": 58
+        },
+        {
+          "id": "cmxwifi7zcvbam40764g2qgv9",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "61",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "S. Charles",
+          "awayPlayerId": "3949424163",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:01:38.171Z",
+          "updatedAt": "2026-12-21T00:01:38.171Z",
+          "timeNum": 61
+        },
+        {
+          "id": "cmxwifi7zcvbbm407ogkdqp2v",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "70",
+          "card": "yellow card",
+          "homeFault": "E. Ampadu",
+          "homePlayerId": "2180554336",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:01:38.171Z",
+          "updatedAt": "2026-12-21T00:01:38.171Z",
+          "timeNum": 70
+        },
+        {
+          "id": "cmxwifi7zcvbcm407y2jh2yrc",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "90",
+          "card": "yellow card",
+          "homeFault": "S. Longstaff",
+          "homePlayerId": "4293692075",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:01:38.171Z",
+          "updatedAt": "2026-12-21T00:01:38.171Z",
+          "timeNum": 90
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmxwifi8hcvbmm4079mfpf5dy",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "46",
+          "substitution": "T. Cairney | G. Garcia",
+          "substitutionPlayerId": "4189819658 | 2849666850",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmxwifi8hcvbem407dsebj75d",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "62",
+          "substitution": "J. Justin | D. James",
+          "substitutionPlayerId": "926829541 | 3695380441",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 62
+        },
+        {
+          "id": "cmxwifi8hcvbfm407n19vfcd6",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "62",
+          "substitution": "A. Tanaka | A. Stach",
+          "substitutionPlayerId": "2502758894 | 2115678260",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 62
+        },
+        {
+          "id": "cmxwifi8hcvbdm407hyrlbov6",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "62",
+          "substitution": "G. Gudmundsson | M. Bard",
+          "substitutionPlayerId": "1826908292 | 3939268493",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 62
+        },
+        {
+          "id": "cmxwifi8hcvbim407a6ehd8ao",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "68",
+          "substitution": "Rodrigo Muniz | J. Andersen",
+          "substitutionPlayerId": "3027795846 | 4274980828",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 68
+        },
+        {
+          "id": "cmxwifi8hcvbjm407yiolkqx3",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "68",
+          "substitution": "A. Iwobi | Manuel Angel",
+          "substitutionPlayerId": "3545014239 | 3644153956",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 68
+        },
+        {
+          "id": "cmxwifi8hcvbkm407d93wgxdm",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "82",
+          "substitution": "D. Affengruber | Kevin",
+          "substitutionPlayerId": "3178666932 | 3261044232",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 82
+        },
+        {
+          "id": "cmxwifi8hcvblm407d083qgqi",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "82",
+          "substitution": "T. Castagne | M. Zepa",
+          "substitutionPlayerId": "4148586354 | 1011864053",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 82
+        },
+        {
+          "id": "cmxwifi8hcvbhm4071jdh1evl",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "88",
+          "substitution": "H. Wilson | L. Nmecha",
+          "substitutionPlayerId": "1384836880 | 2704705733",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 88
+        },
+        {
+          "id": "cmxwifi8hcvbgm407w6xdfcr5",
+          "fixtureId": "cmu75jf6j4871km08dhsh8pfw",
+          "time": "90+4",
+          "substitution": "D. Calvert-Lewin | J. Bahoya",
+          "substitutionPlayerId": "3490293551 | 2566095160",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.172Z",
+          "updatedAt": "2026-12-21T00:01:38.172Z",
+          "timeNum": 90
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "9",
+          "minuteNum": 9,
+          "type": "CARD",
+          "side": "home",
+          "player": "N. Elvedi",
+          "card": "yellow card"
+        },
+        {
+          "minute": "32",
+          "minuteNum": 32,
+          "type": "CARD",
+          "side": "away",
+          "player": "A. Robinson",
+          "card": "yellow card"
+        },
+        {
+          "minute": "45+3",
+          "minuteNum": 45,
+          "type": "CARD",
+          "side": "away",
+          "player": "A. Robinson",
+          "card": "yellow card"
+        },
+        {
+          "minute": "45+3",
+          "minuteNum": 45,
+          "type": "CARD",
+          "side": "away",
+          "player": "A. Robinson",
+          "card": "red card"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "T. Cairney | G. Garcia"
+        },
+        {
+          "minute": "58",
+          "minuteNum": 58,
+          "type": "CARD",
+          "side": "away",
+          "player": "A. Arbeloa",
+          "card": "yellow card"
+        },
+        {
+          "minute": "61",
+          "minuteNum": 61,
+          "type": "CARD",
+          "side": "away",
+          "player": "S. Charles",
+          "card": "yellow card"
+        },
+        {
+          "minute": "62",
+          "minuteNum": 62,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "J. Justin | D. James"
+        },
+        {
+          "minute": "62",
+          "minuteNum": 62,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "A. Tanaka | A. Stach"
+        },
+        {
+          "minute": "62",
+          "minuteNum": 62,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "G. Gudmundsson | M. Bard"
+        },
+        {
+          "minute": "68",
+          "minuteNum": 68,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "Rodrigo Muniz | J. Andersen"
+        },
+        {
+          "minute": "68",
+          "minuteNum": 68,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "A. Iwobi | Manuel Angel"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "CARD",
+          "side": "home",
+          "player": "E. Ampadu",
+          "card": "yellow card"
+        },
+        {
+          "minute": "78",
+          "minuteNum": 78,
+          "type": "GOAL",
+          "side": "home",
+          "player": "D. Calvert-Lewin",
+          "assist": null,
+          "score": "[1 - 0]"
+        },
+        {
+          "minute": "82",
+          "minuteNum": 82,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "D. Affengruber | Kevin"
+        },
+        {
+          "minute": "82",
+          "minuteNum": 82,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "T. Castagne | M. Zepa"
+        },
+        {
+          "minute": "86",
+          "minuteNum": 86,
+          "type": "GOAL",
+          "side": "home",
+          "player": "D. James",
+          "assist": "H. Wilson",
+          "score": "[2 - 0]"
+        },
+        {
+          "minute": "88",
+          "minuteNum": 88,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "H. Wilson | L. Nmecha"
+        },
+        {
+          "minute": "90",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "home",
+          "player": "S. Longstaff",
+          "card": "yellow card"
+        },
+        {
+          "minute": "90",
+          "minuteNum": 90,
+          "type": "GOAL",
+          "side": "home",
+          "player": "D. Calvert-Lewin",
+          "assist": "D. James",
+          "score": "[3 - 0]"
+        },
+        {
+          "minute": "90+4",
+          "minuteNum": 90,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "D. Calvert-Lewin | J. Bahoya"
+        }
+      ],
+      "finalizedAt": "2026-12-21T00:22:54.423133+00:00"
     },
     "560693": {
       "status": "SNAPSHOT",
@@ -47972,7 +48449,7 @@
       }
     },
     "560696": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560696,
         "utcDate": "2026-12-19T15:00:00Z",
@@ -48085,7 +48562,415 @@
           }
         ],
         "capturedAt": "2026-10-11T21:25:47.755365+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu75jf6n4875km08fiinn83c",
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 1,
+        "referee": "S. Hooper",
+        "stadium": "Etihad Stadium"
+      },
+      "goals": [
+        {
+          "id": "cmxw9tk9gnotlm407zgjqkiev",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "42",
+          "type": "GOAL",
+          "homeScorer": "E. Haaland",
+          "homeScorerId": "659972248",
+          "homeAssist": "J. Gvardiol",
+          "homeAssistId": "496282918",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 0",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-20T20:00:40.661Z",
+          "updatedAt": "2026-12-20T20:00:40.661Z",
+          "timeNum": 42
+        },
+        {
+          "id": "cmxw9tk9hnotmm407tmom7uoz",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "76",
+          "type": "GOAL",
+          "homeScorer": "E. Haaland",
+          "homeScorerId": "659972248",
+          "homeAssist": "E. Fernandez",
+          "homeAssistId": "2811909403",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "2 - 0",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T20:00:40.661Z",
+          "updatedAt": "2026-12-20T20:00:40.661Z",
+          "timeNum": 76
+        },
+        {
+          "id": "cmxw9tk9hnotnm407dj6u0z0u",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "86",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "I. Ansah",
+          "awayScorerId": "4000799865",
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "2 - 1",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T20:00:40.661Z",
+          "updatedAt": "2026-12-20T20:00:40.661Z",
+          "timeNum": 86
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmxwifig6cvh3m407663acfjd",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "35",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "S. Thomas",
+          "awayPlayerId": "2274788472",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:01:38.255Z",
+          "updatedAt": "2026-12-21T00:01:38.255Z",
+          "timeNum": 35
+        },
+        {
+          "id": "cmxwifig6cvh4m407cnh3usu1",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "41",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "B. Norton-Cuffy",
+          "awayPlayerId": "3563398618",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:01:38.255Z",
+          "updatedAt": "2026-12-21T00:01:38.255Z",
+          "timeNum": 41
+        },
+        {
+          "id": "cmxwifig6cvh5m4074dla6k85",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "55",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "K. Tzolakis",
+          "awayPlayerId": "1547364440",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:01:38.255Z",
+          "updatedAt": "2026-12-21T00:01:38.255Z",
+          "timeNum": 55
+        },
+        {
+          "id": "cmxwifig6cvh6m407fu1y2ifx",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "65",
+          "card": "yellow card",
+          "homeFault": "R. Dias",
+          "homePlayerId": "2657400589",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:01:38.255Z",
+          "updatedAt": "2026-12-21T00:01:38.255Z",
+          "timeNum": 65
+        },
+        {
+          "id": "cmxwifig6cvh7m407j29y2dnj",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "73",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "J. Egan",
+          "awayPlayerId": "1171210635",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:01:38.255Z",
+          "updatedAt": "2026-12-21T00:01:38.255Z",
+          "timeNum": 73
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmxwifig9cvhem407zfdhosdj",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "46",
+          "substitution": "L. Coyle | L. Herrington",
+          "substitutionPlayerId": "2680279167 | 1673558951",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmxwifig9cvhfm407nmvjrnda",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "46",
+          "substitution": "S. Thomas | I. Ansah",
+          "substitutionPlayerId": "2274788472 | 4000799865",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmxwifig9cvhhm407hzm5mz5i",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "74",
+          "substitution": "M. Crooks | M. Cho",
+          "substitutionPlayerId": "1700237652 | 1466516134",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 74
+        },
+        {
+          "id": "cmxwifig9cvh9m4076nfuch9r",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "78",
+          "substitution": "E. Fernandez | N. O'Reilly",
+          "substitutionPlayerId": "2811909403 | 500792728",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 78
+        },
+        {
+          "id": "cmxwifig9cvhcm40797a3f2jc",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "78",
+          "substitution": "I. Ndiaye | A. Semenyo",
+          "substitutionPlayerId": "85525664 | 1054010834",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 78
+        },
+        {
+          "id": "cmxwifig9cvhdm40752vaijk7",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "83",
+          "substitution": "B. Norton-Cuffy | P. McNair",
+          "substitutionPlayerId": "3563398618 | 1138173026",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 83
+        },
+        {
+          "id": "cmxwifig9cvhbm40769whhjnw",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "83",
+          "substitution": "E. Anderson | A. Bouaddi",
+          "substitutionPlayerId": "423986543 | 4013754297",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 83
+        },
+        {
+          "id": "cmxwifig9cvh8m407czty1fbl",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "83",
+          "substitution": "R. Dias | M. Nunes",
+          "substitutionPlayerId": "2657400589 | 360186901",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 83
+        },
+        {
+          "id": "cmxwifig9cvhgm407i73xq6eu",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "83",
+          "substitution": "J. Egan | J. Gelhardt",
+          "substitutionPlayerId": "1171210635 | 1256311386",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 83
+        },
+        {
+          "id": "cmxwifig9cvham407cd2eh1na",
+          "fixtureId": "cmu75jf6n4875km08fiinn83c",
+          "time": "84",
+          "substitution": "R. Cherki | P. Foden",
+          "substitutionPlayerId": "2168685639 | 2538499189",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.273Z",
+          "updatedAt": "2026-12-21T00:01:38.273Z",
+          "timeNum": 84
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "35",
+          "minuteNum": 35,
+          "type": "CARD",
+          "side": "away",
+          "player": "S. Thomas",
+          "card": "yellow card"
+        },
+        {
+          "minute": "41",
+          "minuteNum": 41,
+          "type": "CARD",
+          "side": "away",
+          "player": "B. Norton-Cuffy",
+          "card": "yellow card"
+        },
+        {
+          "minute": "42",
+          "minuteNum": 42,
+          "type": "GOAL",
+          "side": "home",
+          "player": "E. Haaland",
+          "assist": "J. Gvardiol",
+          "score": "1 - 0"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "L. Coyle | L. Herrington"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "S. Thomas | I. Ansah"
+        },
+        {
+          "minute": "55",
+          "minuteNum": 55,
+          "type": "CARD",
+          "side": "away",
+          "player": "K. Tzolakis",
+          "card": "yellow card"
+        },
+        {
+          "minute": "65",
+          "minuteNum": 65,
+          "type": "CARD",
+          "side": "home",
+          "player": "R. Dias",
+          "card": "yellow card"
+        },
+        {
+          "minute": "73",
+          "minuteNum": 73,
+          "type": "CARD",
+          "side": "away",
+          "player": "J. Egan",
+          "card": "yellow card"
+        },
+        {
+          "minute": "74",
+          "minuteNum": 74,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "M. Crooks | M. Cho"
+        },
+        {
+          "minute": "76",
+          "minuteNum": 76,
+          "type": "GOAL",
+          "side": "home",
+          "player": "E. Haaland",
+          "assist": "E. Fernandez",
+          "score": "2 - 0"
+        },
+        {
+          "minute": "78",
+          "minuteNum": 78,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "E. Fernandez | N. O'Reilly"
+        },
+        {
+          "minute": "78",
+          "minuteNum": 78,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "I. Ndiaye | A. Semenyo"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "B. Norton-Cuffy | P. McNair"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "E. Anderson | A. Bouaddi"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "R. Dias | M. Nunes"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Egan | J. Gelhardt"
+        },
+        {
+          "minute": "84",
+          "minuteNum": 84,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "R. Cherki | P. Foden"
+        },
+        {
+          "minute": "86",
+          "minuteNum": 86,
+          "type": "GOAL",
+          "side": "away",
+          "player": "I. Ansah",
+          "assist": null,
+          "score": "2 - 1"
+        }
+      ],
+      "finalizedAt": "2026-12-21T00:22:54.423133+00:00"
     },
     "560697": {
       "status": "SNAPSHOT",
@@ -48204,7 +49089,7 @@
       }
     },
     "560700": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560700,
         "utcDate": "2026-12-19T15:00:00Z",
@@ -48317,10 +49202,445 @@
           }
         ],
         "capturedAt": "2026-10-11T21:25:47.755365+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu75jf6k4873km089lwy4c9m",
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 1,
+        "referee": "C. Kavanagh",
+        "stadium": "Anfield"
+      },
+      "goals": [
+        {
+          "id": "cmxwifwwgd1nsm407x0vt347n",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "37",
+          "type": "GOAL",
+          "homeScorer": "C. Gakpo",
+          "homeScorerId": "157543942",
+          "homeAssist": "F. Wirtz",
+          "homeAssistId": "2411373627",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 0",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:02:00.400Z",
+          "updatedAt": "2026-12-21T00:02:00.400Z",
+          "timeNum": 37
+        },
+        {
+          "id": "cmxwifwwgd1ntm4079gg3e5t1",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "55",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "J. Maddison",
+          "awayScorerId": "141362872",
+          "awayAssist": "M. Kudus",
+          "awayAssistId": "865409496",
+          "score": "1 - 1",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:02:00.400Z",
+          "updatedAt": "2026-12-21T00:02:00.400Z",
+          "timeNum": 55
+        },
+        {
+          "id": "cmxwifwwgd1num407taacjhp5",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "83",
+          "type": "GOAL",
+          "homeScorer": "C. Gakpo",
+          "homeScorerId": "157543942",
+          "homeAssist": "B. Barcola",
+          "homeAssistId": "1448708927",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "2 - 1",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:02:00.400Z",
+          "updatedAt": "2026-12-21T00:02:00.400Z",
+          "timeNum": 83
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmxwifxwwd2f3m407o8n56brm",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "35",
+          "card": "yellow card",
+          "homeFault": "M. Kerkez",
+          "homePlayerId": "4181640279",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 35
+        },
+        {
+          "id": "cmxwifxwwd2f4m4074g6kyu2o",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "48",
+          "card": "yellow card",
+          "homeFault": "J. Jacquet",
+          "homePlayerId": "1641981761",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 48
+        },
+        {
+          "id": "cmxwifxwwd2f5m407e341glt3",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "59",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "M. Kudus",
+          "awayPlayerId": "865409496",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 59
+        },
+        {
+          "id": "cmxwifxwwd2f6m407oqxrx399",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "61",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "M. Fernandes",
+          "awayPlayerId": "2471553590",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 61
+        },
+        {
+          "id": "cmxwifxwwd2f7m4070idnr0mf",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "70",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "M. Tel",
+          "awayPlayerId": "440237961",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 70
+        },
+        {
+          "id": "cmxwifxwwd2f8m407ohmqrhr5",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "76",
+          "card": "yellow card",
+          "homeFault": "Alisson",
+          "homePlayerId": "2717644484",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 76
+        },
+        {
+          "id": "cmxwifxwwd2f9m407y1oizyc3",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "77",
+          "card": "yellow card",
+          "homeFault": "R. Araujo",
+          "homePlayerId": "2996396182",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 77
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmxwifxx7d2ffm407255xngv4",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "71",
+          "substitution": "A. Robertson | D. Udogie",
+          "substitutionPlayerId": "2576713984 | 1858139605",
+          "team": "away",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 71
+        },
+        {
+          "id": "cmxwifxx7d2fim4074kb56dx2",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "71",
+          "substitution": "M. Tel | O. Marmoush",
+          "substitutionPlayerId": "440237961 | 3693408449",
+          "team": "away",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 71
+        },
+        {
+          "id": "cmxwifxx7d2fdm4075oi5cqeq",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "77",
+          "substitution": "A. Isak | V. Munoz",
+          "substitutionPlayerId": "1441588517 | 4180639370",
+          "team": "home",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 77
+        },
+        {
+          "id": "cmxwifxx7d2fbm407w8iwfkhj",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "78",
+          "substitution": "D. Szoboszlai | J. Frimpong",
+          "substitutionPlayerId": "1521124062 | 2116929856",
+          "team": "home",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 78
+        },
+        {
+          "id": "cmxwifxx7d2fem4072tvj6mk1",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "88",
+          "substitution": "C. Gakpo | R. Ngumoha",
+          "substitutionPlayerId": "157543942 | 1492963924",
+          "team": "home",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 88
+        },
+        {
+          "id": "cmxwifxx7d2fam407filo5vck",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "88",
+          "substitution": "B. Barcola | J. Gomez",
+          "substitutionPlayerId": "1448708927 | 1586186127",
+          "team": "home",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 88
+        },
+        {
+          "id": "cmxwifxx7d2fgm4071um9j6vp",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "89",
+          "substitution": "P. Porro | L. Bergvall",
+          "substitutionPlayerId": "863223335 | 3769366963",
+          "team": "away",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 89
+        },
+        {
+          "id": "cmxwifxx7d2fhm407xc4mpajr",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "89",
+          "substitution": "D. Solanke | D. Kulusevski",
+          "substitutionPlayerId": "2537958388 | 1526001155",
+          "team": "away",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 89
+        },
+        {
+          "id": "cmxwifxx7d2fcm407yl1c1r9e",
+          "fixtureId": "cmu75jf6k4873km089lwy4c9m",
+          "time": "90+6",
+          "substitution": "F. Wirtz | J. McConnell",
+          "substitutionPlayerId": "2411373627 | 3132124824",
+          "team": "home",
+          "createdAt": "2026-12-21T00:02:00.401Z",
+          "updatedAt": "2026-12-21T00:02:00.401Z",
+          "timeNum": 90
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "35",
+          "minuteNum": 35,
+          "type": "CARD",
+          "side": "home",
+          "player": "M. Kerkez",
+          "card": "yellow card"
+        },
+        {
+          "minute": "37",
+          "minuteNum": 37,
+          "type": "GOAL",
+          "side": "home",
+          "player": "C. Gakpo",
+          "assist": "F. Wirtz",
+          "score": "1 - 0"
+        },
+        {
+          "minute": "48",
+          "minuteNum": 48,
+          "type": "CARD",
+          "side": "home",
+          "player": "J. Jacquet",
+          "card": "yellow card"
+        },
+        {
+          "minute": "55",
+          "minuteNum": 55,
+          "type": "GOAL",
+          "side": "away",
+          "player": "J. Maddison",
+          "assist": "M. Kudus",
+          "score": "1 - 1"
+        },
+        {
+          "minute": "59",
+          "minuteNum": 59,
+          "type": "CARD",
+          "side": "away",
+          "player": "M. Kudus",
+          "card": "yellow card"
+        },
+        {
+          "minute": "61",
+          "minuteNum": 61,
+          "type": "CARD",
+          "side": "away",
+          "player": "M. Fernandes",
+          "card": "yellow card"
+        },
+        {
+          "minute": "70",
+          "minuteNum": 70,
+          "type": "CARD",
+          "side": "away",
+          "player": "M. Tel",
+          "card": "yellow card"
+        },
+        {
+          "minute": "71",
+          "minuteNum": 71,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "A. Robertson | D. Udogie"
+        },
+        {
+          "minute": "71",
+          "minuteNum": 71,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "M. Tel | O. Marmoush"
+        },
+        {
+          "minute": "76",
+          "minuteNum": 76,
+          "type": "CARD",
+          "side": "home",
+          "player": "Alisson",
+          "card": "yellow card"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "CARD",
+          "side": "home",
+          "player": "R. Araujo",
+          "card": "yellow card"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "A. Isak | V. Munoz"
+        },
+        {
+          "minute": "78",
+          "minuteNum": 78,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "D. Szoboszlai | J. Frimpong"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "GOAL",
+          "side": "home",
+          "player": "C. Gakpo",
+          "assist": "B. Barcola",
+          "score": "2 - 1"
+        },
+        {
+          "minute": "88",
+          "minuteNum": 88,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "C. Gakpo | R. Ngumoha"
+        },
+        {
+          "minute": "88",
+          "minuteNum": 88,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "B. Barcola | J. Gomez"
+        },
+        {
+          "minute": "89",
+          "minuteNum": 89,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "P. Porro | L. Bergvall"
+        },
+        {
+          "minute": "89",
+          "minuteNum": 89,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "D. Solanke | D. Kulusevski"
+        },
+        {
+          "minute": "90+6",
+          "minuteNum": 90,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "F. Wirtz | J. McConnell"
+        }
+      ],
+      "finalizedAt": "2026-12-21T00:22:54.423133+00:00"
     },
     "560695": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560695,
         "utcDate": "2026-12-19T15:00:00Z",
@@ -48433,10 +49753,476 @@
           }
         ],
         "capturedAt": "2026-10-13T02:34:00.582787+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu75jf53486vkm08loizkp7y",
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 4,
+        "referee": "T. Bramall",
+        "stadium": "Gtech Community Stadium"
+      },
+      "goals": [
+        {
+          "id": "cmxw5j6eml77wm4077hg0j966",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "4",
+          "type": "GOAL",
+          "homeScorer": "D. Ouattara",
+          "homeScorerId": "2354271331",
+          "homeAssist": "I. Thiago",
+          "homeAssistId": "1960495728",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "[1 - 0]",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-20T18:00:37.678Z",
+          "updatedAt": "2026-12-20T18:00:37.678Z",
+          "timeNum": 4
+        },
+        {
+          "id": "cmxw5j6eml77xm407ysix7bh6",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "34",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "H. Barnes",
+          "awayScorerId": "1067884178",
+          "awayAssist": "L. Hall",
+          "awayAssistId": "2321822486",
+          "score": "[1 - 1]",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-20T18:00:37.678Z",
+          "updatedAt": "2026-12-20T18:00:37.678Z",
+          "timeNum": 34
+        },
+        {
+          "id": "cmxw5j6eml77ym407iosxxvoz",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "47",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "Joelinton",
+          "awayScorerId": "310238476",
+          "awayAssist": "H. Barnes",
+          "awayAssistId": "1067884178",
+          "score": "[1 - 2]",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T18:00:37.678Z",
+          "updatedAt": "2026-12-20T18:00:37.678Z",
+          "timeNum": 47
+        },
+        {
+          "id": "cmxw5j6eml77zm407qqdxajr6",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "51",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "H. Barnes",
+          "awayScorerId": "1067884178",
+          "awayAssist": "J. Ramsey",
+          "awayAssistId": "1954339457",
+          "score": "[1 - 3]",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T18:00:37.678Z",
+          "updatedAt": "2026-12-20T18:00:37.678Z",
+          "timeNum": 51
+        },
+        {
+          "id": "cmxw5j6eml780m407x6struj4",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "57",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "M. Fernandez-Pardo",
+          "awayScorerId": "2552307951",
+          "awayAssist": "J. Murphy",
+          "awayAssistId": "2802751417",
+          "score": "[1 - 4]",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T18:00:37.678Z",
+          "updatedAt": "2026-12-20T18:00:37.678Z",
+          "timeNum": 57
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmxwg8nra9grym407m01qz8nv",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "31",
+          "card": "red card",
+          "homeFault": "C. Kelleher",
+          "homePlayerId": "3253101050",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-20T23:00:22.278Z",
+          "updatedAt": "2026-12-20T23:00:22.278Z",
+          "timeNum": 31
+        },
+        {
+          "id": "cmxwg8nra9grzm407civbddls",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "42",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "Joelinton",
+          "awayPlayerId": "310238476",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-20T23:00:22.278Z",
+          "updatedAt": "2026-12-20T23:00:22.278Z",
+          "timeNum": 42
+        },
+        {
+          "id": "cmxwg8nra9gs0m407ct5kppjq",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "48",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "J. Ramsey",
+          "awayPlayerId": "1954339457",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T23:00:22.278Z",
+          "updatedAt": "2026-12-20T23:00:22.278Z",
+          "timeNum": 48
+        },
+        {
+          "id": "cmxwg8nra9gs1m407x7utj3a6",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "62",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "Nico",
+          "awayPlayerId": "2690268063",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T23:00:22.278Z",
+          "updatedAt": "2026-12-20T23:00:22.278Z",
+          "timeNum": 62
+        },
+        {
+          "id": "cmxwg8nra9gs2m407ze8qoo0l",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "86",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "Y. Wissa",
+          "awayPlayerId": "3997136875",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T23:00:22.278Z",
+          "updatedAt": "2026-12-20T23:00:22.278Z",
+          "timeNum": 86
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmxwieo6wclazm407m0n2dmx3",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "33",
+          "substitution": "M. Damsgaard | H. R. Valdimarsson",
+          "substitutionPlayerId": "3448962807 | 961191646",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 33
+        },
+        {
+          "id": "cmxwieo6wclb4m407p2meny2p",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "59",
+          "substitution": "D. Burn | S. Botman",
+          "substitutionPlayerId": "1235443171 | 559212774",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 59
+        },
+        {
+          "id": "cmxwieo6wclb5m407wr8cki6o",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "59",
+          "substitution": "Joelinton | J. Willock",
+          "substitutionPlayerId": "310238476 | 2886133965",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 59
+        },
+        {
+          "id": "cmxwieo6wclb3m407p824h0ls",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "63",
+          "substitution": "M. Sangare | Y. Yarmolyuk",
+          "substitutionPlayerId": "35750937 | 4027219726",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 63
+        },
+        {
+          "id": "cmxwieo6wclb0m4073p72sl32",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "63",
+          "substitution": "K. Lewis-Potter | M. Diouf",
+          "substitutionPlayerId": "2957998886 | 2835590787",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 63
+        },
+        {
+          "id": "cmxwieo6wclb2m4071hwzpkwy",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "63",
+          "substitution": "D. Ouattara | K. Schade",
+          "substitutionPlayerId": "2354271331 | 2286394723",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 63
+        },
+        {
+          "id": "cmxwieo6wclb6m407crp498u7",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "76",
+          "substitution": "Nico | A. Bamba",
+          "substitutionPlayerId": "2690268063 | 2573056419",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 76
+        },
+        {
+          "id": "cmxwieo6wclb7m407ejfr1ulp",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "77",
+          "substitution": "M. Fernandez-Pardo | Y. Wissa",
+          "substitutionPlayerId": "2552307951 | 3997136875",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 77
+        },
+        {
+          "id": "cmxwieo6wclb1m4074ardipke",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "81",
+          "substitution": "I. Thiago | M. Jensen",
+          "substitutionPlayerId": "1960495728 | 2706930221",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 81
+        },
+        {
+          "id": "cmxwieo6wclb8m4074o0nwiiz",
+          "fixtureId": "cmu75jf53486vkm08loizkp7y",
+          "time": "83",
+          "substitution": "J. Murphy | A. Elanga",
+          "substitutionPlayerId": "2802751417 | 2287492793",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:00.064Z",
+          "updatedAt": "2026-12-21T00:01:00.064Z",
+          "timeNum": 83
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "4",
+          "minuteNum": 4,
+          "type": "GOAL",
+          "side": "home",
+          "player": "D. Ouattara",
+          "assist": "I. Thiago",
+          "score": "[1 - 0]"
+        },
+        {
+          "minute": "31",
+          "minuteNum": 31,
+          "type": "CARD",
+          "side": "home",
+          "player": "C. Kelleher",
+          "card": "red card"
+        },
+        {
+          "minute": "33",
+          "minuteNum": 33,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "M. Damsgaard | H. R. Valdimarsson"
+        },
+        {
+          "minute": "34",
+          "minuteNum": 34,
+          "type": "GOAL",
+          "side": "away",
+          "player": "H. Barnes",
+          "assist": "L. Hall",
+          "score": "[1 - 1]"
+        },
+        {
+          "minute": "42",
+          "minuteNum": 42,
+          "type": "CARD",
+          "side": "away",
+          "player": "Joelinton",
+          "card": "yellow card"
+        },
+        {
+          "minute": "47",
+          "minuteNum": 47,
+          "type": "GOAL",
+          "side": "away",
+          "player": "Joelinton",
+          "assist": "H. Barnes",
+          "score": "[1 - 2]"
+        },
+        {
+          "minute": "48",
+          "minuteNum": 48,
+          "type": "CARD",
+          "side": "away",
+          "player": "J. Ramsey",
+          "card": "yellow card"
+        },
+        {
+          "minute": "51",
+          "minuteNum": 51,
+          "type": "GOAL",
+          "side": "away",
+          "player": "H. Barnes",
+          "assist": "J. Ramsey",
+          "score": "[1 - 3]"
+        },
+        {
+          "minute": "57",
+          "minuteNum": 57,
+          "type": "GOAL",
+          "side": "away",
+          "player": "M. Fernandez-Pardo",
+          "assist": "J. Murphy",
+          "score": "[1 - 4]"
+        },
+        {
+          "minute": "59",
+          "minuteNum": 59,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "D. Burn | S. Botman"
+        },
+        {
+          "minute": "59",
+          "minuteNum": 59,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "Joelinton | J. Willock"
+        },
+        {
+          "minute": "62",
+          "minuteNum": 62,
+          "type": "CARD",
+          "side": "away",
+          "player": "Nico",
+          "card": "yellow card"
+        },
+        {
+          "minute": "63",
+          "minuteNum": 63,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "M. Sangare | Y. Yarmolyuk"
+        },
+        {
+          "minute": "63",
+          "minuteNum": 63,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "K. Lewis-Potter | M. Diouf"
+        },
+        {
+          "minute": "63",
+          "minuteNum": 63,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "D. Ouattara | K. Schade"
+        },
+        {
+          "minute": "76",
+          "minuteNum": 76,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "Nico | A. Bamba"
+        },
+        {
+          "minute": "77",
+          "minuteNum": 77,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "M. Fernandez-Pardo | Y. Wissa"
+        },
+        {
+          "minute": "81",
+          "minuteNum": 81,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "I. Thiago | M. Jensen"
+        },
+        {
+          "minute": "83",
+          "minuteNum": 83,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Murphy | A. Elanga"
+        },
+        {
+          "minute": "86",
+          "minuteNum": 86,
+          "type": "CARD",
+          "side": "away",
+          "player": "Y. Wissa",
+          "card": "yellow card"
+        }
+      ],
+      "finalizedAt": "2026-12-21T00:22:54.423133+00:00"
     },
     "560698": {
-      "status": "SNAPSHOT",
+      "status": "FINISHED",
       "snapshot": {
         "footballDataId": 560698,
         "utcDate": "2026-12-19T15:00:00Z",
@@ -48549,7 +50335,298 @@
           }
         ],
         "capturedAt": "2026-10-13T02:34:00.582787+00:00"
-      }
+      },
+      "goalApiFixtureId": "cmu75jf51486tkm08y75pkmai",
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 1,
+        "referee": "C. Pawson",
+        "stadium": "Vitality Stadium"
+      },
+      "goals": [
+        {
+          "id": "cmxw9tk7qnotgm407pofrlpvy",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "45+1",
+          "type": "GOAL",
+          "homeScorer": "A. Silva",
+          "homeScorerId": "3593893617",
+          "homeAssist": "J. Hill",
+          "homeAssistId": "2003348230",
+          "awayScorer": null,
+          "awayScorerId": null,
+          "awayAssist": null,
+          "awayAssistId": null,
+          "score": "1 - 0",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-20T20:00:40.598Z",
+          "updatedAt": "2026-12-20T20:00:40.598Z",
+          "timeNum": 45
+        },
+        {
+          "id": "cmxw9tk7qnothm407vulebbmf",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "89",
+          "type": "GOAL",
+          "homeScorer": null,
+          "homeScorerId": null,
+          "homeAssist": null,
+          "homeAssistId": null,
+          "awayScorer": "T. Sakamoto",
+          "awayScorerId": "257254747",
+          "awayAssist": "G. Hamer",
+          "awayAssistId": "2984176781",
+          "score": "1 - 1",
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-20T20:00:40.598Z",
+          "updatedAt": "2026-12-20T20:00:40.598Z",
+          "timeNum": 89
+        }
+      ],
+      "cards": [
+        {
+          "id": "cmxwifibgcve7m4074d2i1y67",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "27",
+          "card": "yellow card",
+          "homeFault": null,
+          "homePlayerId": null,
+          "awayFault": "C. Yirenkyi",
+          "awayPlayerId": "1336226147",
+          "info": null,
+          "scoreInfoTime": "1st Half",
+          "createdAt": "2026-12-21T00:01:38.194Z",
+          "updatedAt": "2026-12-21T00:01:38.194Z",
+          "timeNum": 27
+        },
+        {
+          "id": "cmxwifibgcve8m407o6vnhlwu",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "90+1",
+          "card": "yellow card",
+          "homeFault": "L. Cook",
+          "homePlayerId": "31119756",
+          "awayFault": null,
+          "awayPlayerId": null,
+          "info": null,
+          "scoreInfoTime": "2nd Half",
+          "createdAt": "2026-12-21T00:01:38.194Z",
+          "updatedAt": "2026-12-21T00:01:38.194Z",
+          "timeNum": 90
+        }
+      ],
+      "substitutions": [
+        {
+          "id": "cmxwifibpcveem407en33z5p5",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "46",
+          "substitution": "C. Yirenkyi | F. Onyeka",
+          "substitutionPlayerId": "1336226147 | 731960613",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 46
+        },
+        {
+          "id": "cmxwifibpcveam407mjb1zq42",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "57",
+          "substitution": "A. Scott | L. Cook",
+          "substitutionPlayerId": "1272590441 | 31119756",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 57
+        },
+        {
+          "id": "cmxwifibpcvegm407gdga0swv",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "64",
+          "substitution": "J. Rudoni | S. Cherif",
+          "substitutionPlayerId": "4273481772 | 1780546906",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 64
+        },
+        {
+          "id": "cmxwifibpcvefm407fqml94yc",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "65",
+          "substitution": "A. Amenda | T. Sakamoto",
+          "substitutionPlayerId": "1291206816 | 257254747",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 65
+        },
+        {
+          "id": "cmxwifibpcvecm407lrdrq3d9",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "65",
+          "substitution": "A. Adli | E. J. Kroupi",
+          "substitutionPlayerId": "570739605 | 3325245293",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 65
+        },
+        {
+          "id": "cmxwifibpcvedm4074eorx8p8",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "65",
+          "substitution": "Evanilson | Rayan",
+          "substitutionPlayerId": "37033346 | 4078647747",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 65
+        },
+        {
+          "id": "cmxwifibpcve9m4070klhcz0c",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "66",
+          "substitution": "A. Smith | B. Diakite",
+          "substitutionPlayerId": "869613021 | 1138306037",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 66
+        },
+        {
+          "id": "cmxwifibpcvebm4076y583vvv",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "81",
+          "substitution": "M. Tavernier | D. Brooks",
+          "substitutionPlayerId": "3819203541 | 1135513363",
+          "team": "home",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 81
+        },
+        {
+          "id": "cmxwifibpcvehm407voh3xkcs",
+          "fixtureId": "cmu75jf51486tkm08y75pkmai",
+          "time": "81",
+          "substitution": "V. Torp | Y. Gboho",
+          "substitutionPlayerId": "1784283968 | 3364345355",
+          "team": "away",
+          "createdAt": "2026-12-21T00:01:38.197Z",
+          "updatedAt": "2026-12-21T00:01:38.197Z",
+          "timeNum": 81
+        }
+      ],
+      "timeline": [
+        {
+          "minute": "27",
+          "minuteNum": 27,
+          "type": "CARD",
+          "side": "away",
+          "player": "C. Yirenkyi",
+          "card": "yellow card"
+        },
+        {
+          "minute": "45+1",
+          "minuteNum": 45,
+          "type": "GOAL",
+          "side": "home",
+          "player": "A. Silva",
+          "assist": "J. Hill",
+          "score": "1 - 0"
+        },
+        {
+          "minute": "46",
+          "minuteNum": 46,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "C. Yirenkyi | F. Onyeka"
+        },
+        {
+          "minute": "57",
+          "minuteNum": 57,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "A. Scott | L. Cook"
+        },
+        {
+          "minute": "64",
+          "minuteNum": 64,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "J. Rudoni | S. Cherif"
+        },
+        {
+          "minute": "65",
+          "minuteNum": 65,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "A. Amenda | T. Sakamoto"
+        },
+        {
+          "minute": "65",
+          "minuteNum": 65,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "A. Adli | E. J. Kroupi"
+        },
+        {
+          "minute": "65",
+          "minuteNum": 65,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "Evanilson | Rayan"
+        },
+        {
+          "minute": "66",
+          "minuteNum": 66,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "A. Smith | B. Diakite"
+        },
+        {
+          "minute": "81",
+          "minuteNum": 81,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "home",
+          "substitution": "M. Tavernier | D. Brooks"
+        },
+        {
+          "minute": "81",
+          "minuteNum": 81,
+          "type": "SUBSTITUTION",
+          "side": null,
+          "team": "away",
+          "substitution": "V. Torp | Y. Gboho"
+        },
+        {
+          "minute": "89",
+          "minuteNum": 89,
+          "type": "GOAL",
+          "side": "away",
+          "player": "T. Sakamoto",
+          "assist": "G. Hamer",
+          "score": "1 - 1"
+        },
+        {
+          "minute": "90+1",
+          "minuteNum": 90,
+          "type": "CARD",
+          "side": "home",
+          "player": "L. Cook",
+          "card": "yellow card"
+        }
+      ],
+      "finalizedAt": "2026-12-21T00:22:54.423133+00:00"
     },
     "560711": {
       "status": "SNAPSHOT",
@@ -59337,6 +61414,586 @@
           }
         ],
         "capturedAt": "2026-12-19T23:51:15.266526+00:00"
+      }
+    },
+    "560793": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560793,
+        "utcDate": "2027-02-20T15:00:00Z",
+        "date": "2027-02-20",
+        "home": "Bournemouth",
+        "away": "Crystal Palace",
+        "homeWin": 0.6166149410022445,
+        "draw": 0.2331446715236059,
+        "awayWin": 0.15024038747414964,
+        "homeXPts": 2.0829894945303393,
+        "awayXPts": 0.6838658339460548,
+        "homeFactors": [
+          {
+            "title": "Crystal Palace의 최근 경기 흐름이 Bournemouth에게 도움이 됩니다",
+            "body": "Crystal Palace 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Bournemouth의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Crystal Palace's recent form is helpful for Bournemouth",
+            "bodyEn": "Crystal Palace's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Bournemouth's win probability.",
+            "impact": 9.8,
+            "favorable": true
+          },
+          {
+            "title": "Bournemouth의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Bournemouth가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Bournemouth's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Bournemouth's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 4.8,
+            "favorable": true
+          },
+          {
+            "title": "Crystal Palace의 공격 기회 창출력이 Bournemouth에게 유리하게 작용합니다",
+            "body": "Crystal Palace의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Bournemouth의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Crystal Palace's chance creation works in favour of Bournemouth",
+            "bodyEn": "The model evaluates Crystal Palace's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Bournemouth's win probability.",
+            "impact": 2.4,
+            "favorable": true
+          },
+          {
+            "title": "Bournemouth은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Bournemouth의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Bournemouth's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Bournemouth's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 2.1,
+            "favorable": true
+          },
+          {
+            "title": "Bournemouth의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Bournemouth의 최근 홈 경기 승점과 득실점을 반영합니다. Bournemouth의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Bournemouth's home form is a strength",
+            "bodyEn": "The model separately considers Bournemouth's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 0.8,
+            "favorable": true
+          },
+          {
+            "title": "Crystal Palace의 원정 경기력이 Bournemouth에게 크게 위협적이지 않습니다",
+            "body": "Crystal Palace의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 약하게 평가되어 Bournemouth 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Crystal Palace's away form is less threatening for Bournemouth",
+            "bodyEn": "The model separately considers Crystal Palace's recent away points and goal difference. The opponent's away performance is rated below the neutral level, which reduces the difficulty for Bournemouth.",
+            "impact": 0.1,
+            "favorable": true
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Crystal Palace은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Crystal Palace의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Crystal Palace's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Crystal Palace's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -6.4,
+            "favorable": false
+          },
+          {
+            "title": "Bournemouth의 공격 기회 창출력이 Crystal Palace에게 불리하게 작용합니다",
+            "body": "Bournemouth의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Crystal Palace의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Bournemouth's chance creation works against Crystal Palace",
+            "bodyEn": "The model evaluates Bournemouth's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Crystal Palace's win probability.",
+            "impact": -5.4,
+            "favorable": false
+          },
+          {
+            "title": "Crystal Palace의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Crystal Palace가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Crystal Palace's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Crystal Palace's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -2.6,
+            "favorable": false
+          },
+          {
+            "title": "Bournemouth의 최근 경기 흐름이 Crystal Palace에게 부담입니다",
+            "body": "Bournemouth 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Crystal Palace의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Bournemouth's recent form is a concern for Crystal Palace",
+            "bodyEn": "Bournemouth's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Crystal Palace's win probability.",
+            "impact": -1.7,
+            "favorable": false
+          },
+          {
+            "title": "Bournemouth의 홈 경기력이 Crystal Palace에게 부담입니다",
+            "body": "Bournemouth의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 좋게 평가되어 Crystal Palace 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Bournemouth's home form is a concern for Crystal Palace",
+            "bodyEn": "The model separately considers Bournemouth's recent home points and goal difference. The opponent's home performance is rated above the neutral level, which makes the match tougher for Crystal Palace.",
+            "impact": -1.3,
+            "favorable": false
+          },
+          {
+            "title": "Crystal Palace의 원정 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Crystal Palace의 최근 원정 경기 승점과 득실점을 반영합니다. Crystal Palace의 원정 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Crystal Palace's away form is a concern",
+            "bodyEn": "The model separately considers Crystal Palace's recent away points and goal difference. That away performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -0.9,
+            "favorable": false
+          }
+        ],
+        "capturedAt": "2026-12-21T00:22:54.423133+00:00"
+      }
+    },
+    "560797": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560797,
+        "utcDate": "2027-02-20T15:00:00Z",
+        "date": "2027-02-20",
+        "home": "Arsenal",
+        "away": "Fulham",
+        "homeWin": 0.5966870554929137,
+        "draw": 0.2531385339755844,
+        "awayWin": 0.150174410531502,
+        "homeXPts": 2.0431997004543256,
+        "awayXPts": 0.7036617655700903,
+        "homeFactors": [
+          {
+            "title": "Arsenal은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Arsenal의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Arsenal's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Arsenal's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 8.4,
+            "favorable": true
+          },
+          {
+            "title": "Arsenal의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Arsenal의 최근 홈 경기 승점과 득실점을 반영합니다. Arsenal의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Arsenal's home form is a strength",
+            "bodyEn": "The model separately considers Arsenal's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 6.5,
+            "favorable": true
+          },
+          {
+            "title": "Arsenal의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Arsenal가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Arsenal's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Arsenal's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 3.6,
+            "favorable": true
+          },
+          {
+            "title": "Fulham의 최근 경기 흐름이 Arsenal에게 도움이 됩니다",
+            "body": "Fulham 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Arsenal의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Fulham's recent form is helpful for Arsenal",
+            "bodyEn": "Fulham's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Arsenal's win probability.",
+            "impact": 3.0,
+            "favorable": true
+          },
+          {
+            "title": "Fulham의 공격 기회 창출력이 Arsenal에게 불리하게 작용합니다",
+            "body": "Fulham의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Arsenal의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Fulham's chance creation works against Arsenal",
+            "bodyEn": "The model evaluates Fulham's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Arsenal's win probability.",
+            "impact": -2.3,
+            "favorable": false
+          },
+          {
+            "title": "Fulham의 원정 경기력이 Arsenal에게 부담입니다",
+            "body": "Fulham의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Arsenal 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Fulham's away form is a concern for Arsenal",
+            "bodyEn": "The model separately considers Fulham's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Arsenal.",
+            "impact": -1.1,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Arsenal의 최근 경기 흐름이 Fulham에게 부담입니다",
+            "body": "Arsenal 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Fulham의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Arsenal's recent form is a concern for Fulham",
+            "bodyEn": "Arsenal's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Fulham's win probability.",
+            "impact": -6.5,
+            "favorable": false
+          },
+          {
+            "title": "Arsenal의 홈 경기력이 Fulham에게 부담입니다",
+            "body": "Arsenal의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 좋게 평가되어 Fulham 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Arsenal's home form is a concern for Fulham",
+            "bodyEn": "The model separately considers Arsenal's recent home points and goal difference. The opponent's home performance is rated above the neutral level, which makes the match tougher for Fulham.",
+            "impact": -6.3,
+            "favorable": false
+          },
+          {
+            "title": "Arsenal의 공격 기회 창출력이 Fulham에게 불리하게 작용합니다",
+            "body": "Arsenal의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Fulham의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Arsenal's chance creation works against Fulham",
+            "bodyEn": "The model evaluates Arsenal's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Fulham's win probability.",
+            "impact": -4.1,
+            "favorable": false
+          },
+          {
+            "title": "Fulham은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Fulham의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Fulham's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Fulham's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -3.8,
+            "favorable": false
+          },
+          {
+            "title": "Fulham의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Fulham의 최근 원정 경기 승점과 득실점을 반영합니다. Fulham의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Fulham's away form is a strength",
+            "bodyEn": "The model separately considers Fulham's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 1.5,
+            "favorable": true
+          },
+          {
+            "title": "Fulham의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Fulham가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Fulham's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Fulham's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 1.1,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-12-21T00:22:54.423133+00:00"
+      }
+    },
+    "560798": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560798,
+        "utcDate": "2027-02-20T15:00:00Z",
+        "date": "2027-02-20",
+        "home": "Nottingham",
+        "away": "Man United",
+        "homeWin": 0.37703728510082385,
+        "draw": 0.24089104691825897,
+        "awayWin": 0.38207166798091713,
+        "homeXPts": 1.3720029022207305,
+        "awayXPts": 1.3871060508610105,
+        "homeFactors": [
+          {
+            "title": "Man United의 공격 기회 창출력이 Nottingham에게 불리하게 작용합니다",
+            "body": "Man United의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Nottingham의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Man United's chance creation works against Nottingham",
+            "bodyEn": "The model evaluates Man United's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Nottingham's win probability.",
+            "impact": -7.7,
+            "favorable": false
+          },
+          {
+            "title": "Man United의 최근 경기 흐름이 Nottingham에게 도움이 됩니다",
+            "body": "Man United 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Nottingham의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Man United's recent form is helpful for Nottingham",
+            "bodyEn": "Man United's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Nottingham's win probability.",
+            "impact": 3.9,
+            "favorable": true
+          },
+          {
+            "title": "Nottingham의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Nottingham가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Nottingham's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Nottingham's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 2.8,
+            "favorable": true
+          },
+          {
+            "title": "Nottingham의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Nottingham의 최근 홈 경기 승점과 득실점을 반영합니다. Nottingham의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Nottingham's home form is a concern",
+            "bodyEn": "The model separately considers Nottingham's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -2.0,
+            "favorable": false
+          },
+          {
+            "title": "Man United의 원정 경기력이 Nottingham에게 부담입니다",
+            "body": "Man United의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Nottingham 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Man United's away form is a concern for Nottingham",
+            "bodyEn": "The model separately considers Man United's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Nottingham.",
+            "impact": -1.0,
+            "favorable": false
+          },
+          {
+            "title": "Nottingham은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Nottingham의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Nottingham's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Nottingham's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -0.5,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Man United의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Man United가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Man United's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Man United's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 8.4,
+            "favorable": true
+          },
+          {
+            "title": "Nottingham의 공격 기회 창출력이 Man United에게 불리하게 작용합니다",
+            "body": "Nottingham의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Man United의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Nottingham's chance creation works against Man United",
+            "bodyEn": "The model evaluates Nottingham's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Man United's win probability.",
+            "impact": -3.2,
+            "favorable": false
+          },
+          {
+            "title": "Nottingham의 최근 경기 흐름이 Man United에게 도움이 됩니다",
+            "body": "Nottingham 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Man United의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Nottingham's recent form is helpful for Man United",
+            "bodyEn": "Nottingham's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Man United's win probability.",
+            "impact": 1.9,
+            "favorable": true
+          },
+          {
+            "title": "Man United은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Man United의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Man United's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Man United's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -1.9,
+            "favorable": false
+          },
+          {
+            "title": "Nottingham의 홈 경기력이 Man United에게 크게 위협적이지 않습니다",
+            "body": "Nottingham의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Man United 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Nottingham's home form is less threatening for Man United",
+            "bodyEn": "The model separately considers Nottingham's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Man United.",
+            "impact": 1.5,
+            "favorable": true
+          },
+          {
+            "title": "Man United의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Man United의 최근 원정 경기 승점과 득실점을 반영합니다. Man United의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Man United's away form is a strength",
+            "bodyEn": "The model separately considers Man United's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 1.0,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-12-21T00:22:54.423133+00:00"
+      }
+    },
+    "560799": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560799,
+        "utcDate": "2027-02-20T15:00:00Z",
+        "date": "2027-02-20",
+        "home": "Brighton",
+        "away": "Tottenham",
+        "homeWin": 0.5705195784266076,
+        "draw": 0.22580834518738635,
+        "awayWin": 0.20367207638600607,
+        "homeXPts": 1.9373670804672094,
+        "awayXPts": 0.8368245743454046,
+        "homeFactors": [
+          {
+            "title": "Brighton의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Brighton의 최근 홈 경기 승점과 득실점을 반영합니다. Brighton의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Brighton's home form is a strength",
+            "bodyEn": "The model separately considers Brighton's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 8.1,
+            "favorable": true
+          },
+          {
+            "title": "Brighton은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Brighton의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Brighton's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Brighton's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 4.6,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham의 최근 경기 흐름이 Brighton에게 도움이 됩니다",
+            "body": "Tottenham 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Brighton의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Tottenham's recent form is helpful for Brighton",
+            "bodyEn": "Tottenham's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Brighton's win probability.",
+            "impact": 1.3,
+            "favorable": true
+          },
+          {
+            "title": "Brighton의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Brighton가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Brighton's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Brighton's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 0.6,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham의 원정 경기력이 Brighton에게 부담입니다",
+            "body": "Tottenham의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Brighton 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Tottenham's away form is a concern for Brighton",
+            "bodyEn": "The model separately considers Tottenham's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Brighton.",
+            "impact": -0.5,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham의 공격 기회 창출력이 Brighton에게 유리하게 작용합니다",
+            "body": "Tottenham의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Brighton의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Tottenham's chance creation works in favour of Brighton",
+            "bodyEn": "The model evaluates Tottenham's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Brighton's win probability.",
+            "impact": 0.3,
+            "favorable": true
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Brighton의 홈 경기력이 Tottenham에게 부담입니다",
+            "body": "Brighton의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 좋게 평가되어 Tottenham 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Brighton's home form is a concern for Tottenham",
+            "bodyEn": "The model separately considers Brighton's recent home points and goal difference. The opponent's home performance is rated above the neutral level, which makes the match tougher for Tottenham.",
+            "impact": -7.5,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Tottenham의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Tottenham's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Tottenham's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -2.2,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Tottenham의 최근 원정 경기 승점과 득실점을 반영합니다. Tottenham의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Tottenham's away form is a strength",
+            "bodyEn": "The model separately considers Tottenham's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 1.0,
+            "favorable": true
+          },
+          {
+            "title": "Brighton의 최근 경기 흐름이 Tottenham에게 부담입니다",
+            "body": "Brighton 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Tottenham의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Brighton's recent form is a concern for Tottenham",
+            "bodyEn": "Brighton's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Tottenham's win probability.",
+            "impact": -0.8,
+            "favorable": false
+          },
+          {
+            "title": "Brighton의 공격 기회 창출력이 Tottenham에게 불리하게 작용합니다",
+            "body": "Brighton의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Tottenham의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Brighton's chance creation works against Tottenham",
+            "bodyEn": "The model evaluates Brighton's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Tottenham's win probability.",
+            "impact": -0.7,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Tottenham가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Tottenham's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Tottenham's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -0.5,
+            "favorable": false
+          }
+        ],
+        "capturedAt": "2026-12-21T00:22:54.423133+00:00"
+      }
+    },
+    "560800": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560800,
+        "utcDate": "2027-02-20T15:00:00Z",
+        "date": "2027-02-20",
+        "home": "Sunderland",
+        "away": "Everton",
+        "homeWin": 0.36876224321350504,
+        "draw": 0.27751200620783684,
+        "awayWin": 0.35372575057865807,
+        "homeXPts": 1.383798735848352,
+        "awayXPts": 1.338689257943811,
+        "homeFactors": [
+          {
+            "title": "Sunderland의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Sunderland의 최근 홈 경기 승점과 득실점을 반영합니다. Sunderland의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Sunderland's home form is a concern",
+            "bodyEn": "The model separately considers Sunderland's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -5.2,
+            "favorable": false
+          },
+          {
+            "title": "Everton의 최근 경기 흐름이 Sunderland에게 도움이 됩니다",
+            "body": "Everton 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Sunderland의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Everton's recent form is helpful for Sunderland",
+            "bodyEn": "Everton's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Sunderland's win probability.",
+            "impact": 3.7,
+            "favorable": true
+          },
+          {
+            "title": "Sunderland은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Sunderland의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Sunderland's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Sunderland's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -2.7,
+            "favorable": false
+          },
+          {
+            "title": "Sunderland의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Sunderland가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Sunderland's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Sunderland's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -1.0,
+            "favorable": false
+          },
+          {
+            "title": "Everton의 원정 경기력이 Sunderland에게 부담입니다",
+            "body": "Everton의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Sunderland 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Everton's away form is a concern for Sunderland",
+            "bodyEn": "The model separately considers Everton's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Sunderland.",
+            "impact": -0.3,
+            "favorable": false
+          },
+          {
+            "title": "Everton의 공격 기회 창출력이 Sunderland에게 불리하게 작용합니다",
+            "body": "Everton의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Sunderland의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Everton's chance creation works against Sunderland",
+            "bodyEn": "The model evaluates Everton's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Sunderland's win probability.",
+            "impact": -0.1,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Sunderland의 홈 경기력이 Everton에게 크게 위협적이지 않습니다",
+            "body": "Sunderland의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Everton 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Sunderland's home form is less threatening for Everton",
+            "bodyEn": "The model separately considers Sunderland's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Everton.",
+            "impact": 4.7,
+            "favorable": true
+          },
+          {
+            "title": "Everton은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Everton의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Everton's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Everton's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -2.9,
+            "favorable": false
+          },
+          {
+            "title": "Sunderland의 공격 기회 창출력이 Everton에게 유리하게 작용합니다",
+            "body": "Sunderland의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Everton의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Sunderland's chance creation works in favour of Everton",
+            "bodyEn": "The model evaluates Sunderland's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Everton's win probability.",
+            "impact": 1.2,
+            "favorable": true
+          },
+          {
+            "title": "Everton의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Everton가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Everton's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Everton's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 0.7,
+            "favorable": true
+          },
+          {
+            "title": "Everton의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Everton의 최근 원정 경기 승점과 득실점을 반영합니다. Everton의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Everton's away form is a strength",
+            "bodyEn": "The model separately considers Everton's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 0.6,
+            "favorable": true
+          },
+          {
+            "title": "Sunderland의 최근 경기 흐름이 Everton에게 도움이 됩니다",
+            "body": "Sunderland 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Everton의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Sunderland's recent form is helpful for Everton",
+            "bodyEn": "Sunderland's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Everton's win probability.",
+            "impact": 0.5,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-12-21T00:22:54.423133+00:00"
       }
     }
   }
