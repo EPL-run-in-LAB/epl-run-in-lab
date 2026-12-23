@@ -4,30 +4,30 @@
   "method": "Frozen pre-kickoff probabilities only; three-class 90-minute results",
   "sample": {
     "archivedFixtures": 210,
-    "eligibleFinalizedFixtures": 109,
+    "eligibleFinalizedFixtures": 110,
     "excludedReasons": {
-      "not_finished": 101
+      "not_finished": 100
     },
     "firstFixtureDate": "2026-10-10",
     "lastFixtureDate": "2026-12-19",
     "uniqueTeams": 20,
-    "teamAppearances": 218
+    "teamAppearances": 220
   },
   "results": {
     "top1Correct": 48,
-    "top1Accuracy": 0.440367,
-    "multiclassBrierSum": 0.631545,
-    "logLoss": 1.047729,
+    "top1Accuracy": 0.436364,
+    "multiclassBrierSum": 0.633315,
+    "logLoss": 1.050186,
     "outcomeCounts": {
       "home": 51,
       "draw": 31,
-      "away": 27
+      "away": 28
     },
     "uniformOneThirdBrier": 0.666667,
     "uniformOneThirdLogLoss": 1.098612,
-    "alwaysPredictHomeAccuracyOnSample": 0.46789,
-    "sumExpectedPointsForBothTeams": 298.689,
-    "sumActualPointsForBothTeams": 296
+    "alwaysPredictHomeAccuracyOnSample": 0.463636,
+    "sumExpectedPointsForBothTeams": 301.427,
+    "sumActualPointsForBothTeams": 299
   },
   "teamRecords": [
     {
@@ -37,6 +37,14 @@
       "actualPoints": 25,
       "pointsAboveExpected": 5.884,
       "perMatchDifference": 0.535
+    },
+    {
+      "team": "Aston Villa",
+      "matches": 11,
+      "expectedPoints": 16.154,
+      "actualPoints": 21,
+      "pointsAboveExpected": 4.846,
+      "perMatchDifference": 0.441
     },
     {
       "team": "Tottenham",
@@ -61,22 +69,6 @@
       "actualPoints": 20,
       "pointsAboveExpected": 3.882,
       "perMatchDifference": 0.353
-    },
-    {
-      "team": "Chelsea",
-      "matches": 10,
-      "expectedPoints": 13.02,
-      "actualPoints": 16,
-      "pointsAboveExpected": 2.98,
-      "perMatchDifference": 0.298
-    },
-    {
-      "team": "Aston Villa",
-      "matches": 10,
-      "expectedPoints": 15.089,
-      "actualPoints": 18,
-      "pointsAboveExpected": 2.911,
-      "perMatchDifference": 0.291
     },
     {
       "team": "Brighton",
@@ -117,6 +109,14 @@
       "actualPoints": 20,
       "pointsAboveExpected": 1.908,
       "perMatchDifference": 0.173
+    },
+    {
+      "team": "Chelsea",
+      "matches": 11,
+      "expectedPoints": 14.694,
+      "actualPoints": 16,
+      "pointsAboveExpected": 1.306,
+      "perMatchDifference": 0.119
     },
     {
       "team": "Newcastle",
@@ -2589,10 +2589,32 @@
       "awayExpectedPoints": 0.759,
       "capturedAt": "2026-10-11T21:25:47.755365+00:00",
       "fixtureId": "560700"
+    },
+    {
+      "utcDate": "2026-12-19T15:00:00Z",
+      "date": "2026-12-19",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "probabilities": {
+        "home": 0.47053283220680503,
+        "draw": 0.26178503793876073,
+        "away": 0.26768212985443435
+      },
+      "actualOutcome": "away",
+      "mostLikelyOutcome": "home",
+      "correctTop1": 0,
+      "brier": 0.826222,
+      "logLoss": 1.317955,
+      "homeExpectedPoints": 1.673,
+      "awayExpectedPoints": 1.065,
+      "capturedAt": "2026-10-10T21:24:28.163651+00:00",
+      "fixtureId": "560701"
     }
   ],
   "interpretationLimits": [
-    "Only 109 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
+    "Only 110 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
     "Top-1 accuracy ignores probability calibration and should be shown with Brier and Log Loss.",
     "All three probabilities are evaluated, with Brier defined as the sum of 3 squared class errors (not divided by 3).",
     "Points-above-expected in small samples is not a reliable causal measure of strength or coaching.",
