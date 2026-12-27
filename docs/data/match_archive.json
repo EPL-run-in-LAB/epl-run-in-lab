@@ -64248,6 +64248,586 @@
         ],
         "capturedAt": "2026-12-22T02:39:39.289747+00:00"
       }
+    },
+    "560807": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560807,
+        "utcDate": "2027-02-26T20:00:00Z",
+        "date": "2027-02-26",
+        "home": "Fulham",
+        "away": "Leeds",
+        "homeWin": 0.3463255168191973,
+        "draw": 0.3147640115076663,
+        "awayWin": 0.3389104716731363,
+        "homeXPts": 1.353740561965258,
+        "awayXPts": 1.3314954265270753,
+        "homeFactors": [
+          {
+            "title": "Leeds의 최근 경기 흐름이 Fulham에게 부담입니다",
+            "body": "Leeds 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Fulham의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Leeds's recent form is a concern for Fulham",
+            "bodyEn": "Leeds's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Fulham's win probability.",
+            "impact": -5.5,
+            "favorable": false
+          },
+          {
+            "title": "Fulham의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Fulham가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Fulham's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Fulham's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 5.1,
+            "favorable": true
+          },
+          {
+            "title": "Fulham의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Fulham의 최근 홈 경기 승점과 득실점을 반영합니다. Fulham의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Fulham's home form is a concern",
+            "bodyEn": "The model separately considers Fulham's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -3.1,
+            "favorable": false
+          },
+          {
+            "title": "Fulham은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Fulham의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Fulham's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Fulham's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -3.0,
+            "favorable": false
+          },
+          {
+            "title": "Leeds의 원정 경기력이 Fulham에게 부담입니다",
+            "body": "Leeds의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Fulham 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Leeds's away form is a concern for Fulham",
+            "bodyEn": "The model separately considers Leeds's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Fulham.",
+            "impact": -1.4,
+            "favorable": false
+          },
+          {
+            "title": "Leeds의 공격 기회 창출력이 Fulham에게 불리하게 작용합니다",
+            "body": "Leeds의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Fulham의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Leeds's chance creation works against Fulham",
+            "bodyEn": "The model evaluates Leeds's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Fulham's win probability.",
+            "impact": -0.2,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Fulham의 공격 기회 창출력이 Leeds에게 불리하게 작용합니다",
+            "body": "Fulham의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Leeds의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Fulham's chance creation works against Leeds",
+            "bodyEn": "The model evaluates Fulham's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Leeds's win probability.",
+            "impact": -5.7,
+            "favorable": false
+          },
+          {
+            "title": "Fulham의 홈 경기력이 Leeds에게 크게 위협적이지 않습니다",
+            "body": "Fulham의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Leeds 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Fulham's home form is less threatening for Leeds",
+            "bodyEn": "The model separately considers Fulham's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Leeds.",
+            "impact": 3.3,
+            "favorable": true
+          },
+          {
+            "title": "Leeds은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Leeds의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Leeds's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Leeds's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 3.2,
+            "favorable": true
+          },
+          {
+            "title": "Leeds의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Leeds의 최근 원정 경기 승점과 득실점을 반영합니다. Leeds의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Leeds's away form is a strength",
+            "bodyEn": "The model separately considers Leeds's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 1.8,
+            "favorable": true
+          },
+          {
+            "title": "Fulham의 최근 경기 흐름이 Leeds에게 도움이 됩니다",
+            "body": "Fulham 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Leeds의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Fulham's recent form is helpful for Leeds",
+            "bodyEn": "Fulham's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Leeds's win probability.",
+            "impact": 1.5,
+            "favorable": true
+          },
+          {
+            "title": "Leeds의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Leeds가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Leeds's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Leeds's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -0.3,
+            "favorable": false
+          }
+        ],
+        "capturedAt": "2026-12-27T00:40:14.982806+00:00"
+      }
+    },
+    "560811": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560811,
+        "utcDate": "2027-02-27T12:30:00Z",
+        "date": "2027-02-27",
+        "home": "Hull",
+        "away": "Man City",
+        "homeWin": 0.23844646440867867,
+        "draw": 0.22457232007832525,
+        "awayWin": 0.5369812155129962,
+        "homeXPts": 0.9399117133043613,
+        "awayXPts": 1.8355159666173135,
+        "homeFactors": [
+          {
+            "title": "Man City의 공격 기회 창출력이 Hull에게 불리하게 작용합니다",
+            "body": "Man City의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Hull의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Man City's chance creation works against Hull",
+            "bodyEn": "The model evaluates Man City's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Hull's win probability.",
+            "impact": -13.8,
+            "favorable": false
+          },
+          {
+            "title": "Man City의 최근 경기 흐름이 Hull에게 부담입니다",
+            "body": "Man City 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Hull의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Man City's recent form is a concern for Hull",
+            "bodyEn": "Man City's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Hull's win probability.",
+            "impact": -8.7,
+            "favorable": false
+          },
+          {
+            "title": "Hull의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Hull의 최근 홈 경기 승점과 득실점을 반영합니다. Hull의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Hull's home form is a strength",
+            "bodyEn": "The model separately considers Hull's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 2.7,
+            "favorable": true
+          },
+          {
+            "title": "Hull의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Hull가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Hull's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Hull's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -2.0,
+            "favorable": false
+          },
+          {
+            "title": "Hull은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Hull의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Hull's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Hull's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 1.9,
+            "favorable": true
+          },
+          {
+            "title": "Man City의 원정 경기력이 Hull에게 크게 위협적이지 않습니다",
+            "body": "Man City의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 약하게 평가되어 Hull 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Man City's away form is less threatening for Hull",
+            "bodyEn": "The model separately considers Man City's recent away points and goal difference. The opponent's away performance is rated below the neutral level, which reduces the difficulty for Hull.",
+            "impact": 1.3,
+            "favorable": true
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Man City의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Man City가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Man City's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Man City's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 14.5,
+            "favorable": true
+          },
+          {
+            "title": "Man City은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Man City의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Man City's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Man City's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 9.2,
+            "favorable": true
+          },
+          {
+            "title": "Hull의 홈 경기력이 Man City에게 부담입니다",
+            "body": "Hull의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 좋게 평가되어 Man City 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Hull's home form is a concern for Man City",
+            "bodyEn": "The model separately considers Hull's recent home points and goal difference. The opponent's home performance is rated above the neutral level, which makes the match tougher for Man City.",
+            "impact": -3.1,
+            "favorable": false
+          },
+          {
+            "title": "Hull의 공격 기회 창출력이 Man City에게 유리하게 작용합니다",
+            "body": "Hull의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Man City의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Hull's chance creation works in favour of Man City",
+            "bodyEn": "The model evaluates Hull's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Man City's win probability.",
+            "impact": 2.4,
+            "favorable": true
+          },
+          {
+            "title": "Man City의 원정 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Man City의 최근 원정 경기 승점과 득실점을 반영합니다. Man City의 원정 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Man City's away form is a concern",
+            "bodyEn": "The model separately considers Man City's recent away points and goal difference. That away performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -0.5,
+            "favorable": false
+          },
+          {
+            "title": "Hull의 최근 경기 흐름이 Man City에게 부담입니다",
+            "body": "Hull 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Man City의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Hull's recent form is a concern for Man City",
+            "bodyEn": "Hull's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Man City's win probability.",
+            "impact": -0.1,
+            "favorable": false
+          }
+        ],
+        "capturedAt": "2026-12-27T00:40:14.982806+00:00"
+      }
+    },
+    "560804": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560804,
+        "utcDate": "2027-02-27T15:00:00Z",
+        "date": "2027-02-27",
+        "home": "Ipswich",
+        "away": "Brighton",
+        "homeWin": 0.16220456299047456,
+        "draw": 0.24105291541957372,
+        "awayWin": 0.5967425215899517,
+        "homeXPts": 0.7276666043909974,
+        "awayXPts": 2.031280480189429,
+        "homeFactors": [
+          {
+            "title": "Brighton의 최근 경기 흐름이 Ipswich에게 부담입니다",
+            "body": "Brighton 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Ipswich의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Brighton's recent form is a concern for Ipswich",
+            "bodyEn": "Brighton's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Ipswich's win probability.",
+            "impact": -10.2,
+            "favorable": false
+          },
+          {
+            "title": "Ipswich의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Ipswich의 최근 홈 경기 승점과 득실점을 반영합니다. Ipswich의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Ipswich's home form is a concern",
+            "bodyEn": "The model separately considers Ipswich's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -8.2,
+            "favorable": false
+          },
+          {
+            "title": "Ipswich은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Ipswich의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Ipswich's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Ipswich's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -6.4,
+            "favorable": false
+          },
+          {
+            "title": "Brighton의 공격 기회 창출력이 Ipswich에게 불리하게 작용합니다",
+            "body": "Brighton의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Ipswich의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Brighton's chance creation works against Ipswich",
+            "bodyEn": "The model evaluates Brighton's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Ipswich's win probability.",
+            "impact": -3.4,
+            "favorable": false
+          },
+          {
+            "title": "Brighton의 원정 경기력이 Ipswich에게 부담입니다",
+            "body": "Brighton의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Ipswich 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Brighton's away form is a concern for Ipswich",
+            "bodyEn": "The model separately considers Brighton's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Ipswich.",
+            "impact": -1.1,
+            "favorable": false
+          },
+          {
+            "title": "Ipswich의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Ipswich가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Ipswich's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Ipswich's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -1.0,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Ipswich의 홈 경기력이 Brighton에게 크게 위협적이지 않습니다",
+            "body": "Ipswich의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Brighton 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Ipswich's home form is less threatening for Brighton",
+            "bodyEn": "The model separately considers Ipswich's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Brighton.",
+            "impact": 8.9,
+            "favorable": true
+          },
+          {
+            "title": "Brighton은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Brighton의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Brighton's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Brighton's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 8.9,
+            "favorable": true
+          },
+          {
+            "title": "Brighton의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Brighton가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Brighton's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Brighton's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 4.1,
+            "favorable": true
+          },
+          {
+            "title": "Ipswich의 최근 경기 흐름이 Brighton에게 도움이 됩니다",
+            "body": "Ipswich 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Brighton의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Ipswich's recent form is helpful for Brighton",
+            "bodyEn": "Ipswich's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Brighton's win probability.",
+            "impact": 2.8,
+            "favorable": true
+          },
+          {
+            "title": "Brighton의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Brighton의 최근 원정 경기 승점과 득실점을 반영합니다. Brighton의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Brighton's away form is a strength",
+            "bodyEn": "The model separately considers Brighton's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 2.5,
+            "favorable": true
+          },
+          {
+            "title": "Ipswich의 공격 기회 창출력이 Brighton에게 유리하게 작용합니다",
+            "body": "Ipswich의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Brighton의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Ipswich's chance creation works in favour of Brighton",
+            "bodyEn": "The model evaluates Ipswich's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Brighton's win probability.",
+            "impact": 1.2,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-12-27T00:40:14.982806+00:00"
+      }
+    },
+    "560810": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560810,
+        "utcDate": "2027-02-27T15:00:00Z",
+        "date": "2027-02-27",
+        "home": "Newcastle",
+        "away": "Brentford",
+        "homeWin": 0.4494133660678508,
+        "draw": 0.2611281052963846,
+        "awayWin": 0.2894585286357647,
+        "homeXPts": 1.609368203499937,
+        "awayXPts": 1.1295036912036787,
+        "homeFactors": [
+          {
+            "title": "Brentford의 공격 기회 창출력이 Newcastle에게 유리하게 작용합니다",
+            "body": "Brentford의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 약하게 평가되어 Newcastle의 승리 가능성이 높아지는 방향으로 작용했습니다.",
+            "titleEn": "Brentford's chance creation works in favour of Newcastle",
+            "bodyEn": "The model evaluates Brentford's recent shots and shots on target. Their chance creation is rated weaker than the league-neutral level, which raises Newcastle's win probability.",
+            "impact": 3.1,
+            "favorable": true
+          },
+          {
+            "title": "Brentford의 최근 경기 흐름이 Newcastle에게 부담입니다",
+            "body": "Brentford 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Newcastle의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Brentford's recent form is a concern for Newcastle",
+            "bodyEn": "Brentford's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Newcastle's win probability.",
+            "impact": -2.9,
+            "favorable": false
+          },
+          {
+            "title": "Newcastle의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Newcastle가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Newcastle's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Newcastle's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 1.1,
+            "favorable": true
+          },
+          {
+            "title": "Newcastle의 홈 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Newcastle의 최근 홈 경기 승점과 득실점을 반영합니다. Newcastle의 홈 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Newcastle's home form is a strength",
+            "bodyEn": "The model separately considers Newcastle's recent home points and goal difference. That home performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 0.8,
+            "favorable": true
+          },
+          {
+            "title": "Newcastle은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Newcastle의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Newcastle's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Newcastle's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 0.6,
+            "favorable": true
+          },
+          {
+            "title": "Brentford의 원정 경기력이 Newcastle에게 부담입니다",
+            "body": "Brentford의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 좋게 평가되어 Newcastle 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Brentford's away form is a concern for Newcastle",
+            "bodyEn": "The model separately considers Brentford's recent away points and goal difference. The opponent's away performance is rated above the neutral level, which makes the match tougher for Newcastle.",
+            "impact": -0.3,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Brentford의 공격 기회 창출력이 아쉽습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Brentford가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 낮게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Brentford's chance creation is below average",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Brentford's ability to create threatening chances is rated below the league-neutral level and is reflected in the win probability.",
+            "impact": -3.3,
+            "favorable": false
+          },
+          {
+            "title": "Brentford은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Brentford의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Brentford's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Brentford's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 2.2,
+            "favorable": true
+          },
+          {
+            "title": "Newcastle의 공격 기회 창출력이 Brentford에게 불리하게 작용합니다",
+            "body": "Newcastle의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Brentford의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Newcastle's chance creation works against Brentford",
+            "bodyEn": "The model evaluates Newcastle's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Brentford's win probability.",
+            "impact": -1.3,
+            "favorable": false
+          },
+          {
+            "title": "Brentford의 원정 경기력이 강점입니다",
+            "body": "전체 경기력과 별도로 Brentford의 최근 원정 경기 승점과 득실점을 반영합니다. Brentford의 원정 경기력이 중립 수준보다 좋아 이번 경기 승리 가능성을 끌어올립니다.",
+            "titleEn": "Brentford's away form is a strength",
+            "bodyEn": "The model separately considers Brentford's recent away points and goal difference. That away performance is rated above the neutral level, which raises the chance of winning this match.",
+            "impact": 1.0,
+            "favorable": true
+          },
+          {
+            "title": "Newcastle의 홈 경기력이 Brentford에게 부담입니다",
+            "body": "Newcastle의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 좋게 평가되어 Brentford 입장에서는 경기 난이도가 높아집니다.",
+            "titleEn": "Newcastle's home form is a concern for Brentford",
+            "bodyEn": "The model separately considers Newcastle's recent home points and goal difference. The opponent's home performance is rated above the neutral level, which makes the match tougher for Brentford.",
+            "impact": -0.3,
+            "favorable": false
+          },
+          {
+            "title": "Newcastle의 최근 경기 흐름이 Brentford에게 도움이 됩니다",
+            "body": "Newcastle 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Brentford의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Newcastle's recent form is helpful for Brentford",
+            "bodyEn": "Newcastle's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Brentford's win probability.",
+            "impact": 0.0,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-12-27T00:40:14.982806+00:00"
+      }
+    },
+    "560809": {
+      "status": "SNAPSHOT",
+      "snapshot": {
+        "footballDataId": 560809,
+        "utcDate": "2027-02-27T17:30:00Z",
+        "date": "2027-02-27",
+        "home": "Tottenham",
+        "away": "Liverpool",
+        "homeWin": 0.3065672156719145,
+        "draw": 0.2807457262184301,
+        "awayWin": 0.4126870581096554,
+        "homeXPts": 1.2004473732341734,
+        "awayXPts": 1.5188069005473963,
+        "homeFactors": [
+          {
+            "title": "Liverpool의 공격 기회 창출력이 Tottenham에게 불리하게 작용합니다",
+            "body": "Liverpool의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Tottenham의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Liverpool's chance creation works against Tottenham",
+            "bodyEn": "The model evaluates Liverpool's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Tottenham's win probability.",
+            "impact": -7.0,
+            "favorable": false
+          },
+          {
+            "title": "Liverpool의 최근 경기 흐름이 Tottenham에게 부담입니다",
+            "body": "Liverpool 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 좋게 평가되어 Tottenham의 승리 가능성에 부정적 영향을 줍니다.",
+            "titleEn": "Liverpool's recent form is a concern for Tottenham",
+            "bodyEn": "Liverpool's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated above the league-neutral level, which hurts Tottenham's win probability.",
+            "impact": -5.4,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham의 홈 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Tottenham의 최근 홈 경기 승점과 득실점을 반영합니다. Tottenham의 홈 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Tottenham's home form is a concern",
+            "bodyEn": "The model separately considers Tottenham's recent home points and goal difference. That home performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -1.9,
+            "favorable": false
+          },
+          {
+            "title": "Liverpool의 원정 경기력이 Tottenham에게 크게 위협적이지 않습니다",
+            "body": "Liverpool의 최근 원정 경기 승점과 득실점을 따로 반영했습니다. 상대의 원정 경기력이 중립 수준보다 약하게 평가되어 Tottenham 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Liverpool's away form is less threatening for Tottenham",
+            "bodyEn": "The model separately considers Liverpool's recent away points and goal difference. The opponent's away performance is rated below the neutral level, which reduces the difficulty for Tottenham.",
+            "impact": 1.4,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Tottenham가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Tottenham's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Tottenham's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 1.2,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham은(는) 최근까지 경기 흐름이 다소 좋지 않습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Tottenham의 경기 흐름이 리그 평균과 비교해 낮게 평가되어 승리 가능성을 낮췄습니다.",
+            "titleEn": "Tottenham's recent form is a concern",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Tottenham's recent form is rated below the league-neutral level, which reduces the win probability.",
+            "impact": -0.5,
+            "favorable": false
+          }
+        ],
+        "awayFactors": [
+          {
+            "title": "Liverpool의 공격 기회 창출력이 좋습니다",
+            "body": "단순 득점 결과뿐 아니라 최근 경기의 슈팅과 유효슈팅을 함께 봅니다. Liverpool가 상대 골문을 위협하는 기회를 만들어내는 빈도가 리그 중립 수준과 비교해 좋게 평가되어 승리 확률에 반영됐습니다.",
+            "titleEn": "Liverpool's chance creation is strong",
+            "bodyEn": "The model uses recent shots and shots on target as well as goals. Liverpool's ability to create threatening chances is rated above the league-neutral level and is reflected in the win probability.",
+            "impact": 6.9,
+            "favorable": true
+          },
+          {
+            "title": "Liverpool은(는) 최근까지 꾸준히 좋은 경기력을 보여왔습니다",
+            "body": "최근 몇 경기만 보는 것이 아니라 이전 경기까지 함께 살펴보되, 최근 경기에 더 큰 비중을 둡니다. 이 기간의 승점, 득점, 실점을 종합했을 때 Liverpool의 경기 흐름이 리그 평균과 비교해 좋게 평가되어 승리 가능성을 높였습니다.",
+            "titleEn": "Liverpool's recent form is a strength",
+            "bodyEn": "The model looks beyond only the last few matches, while giving more weight to recent games. Combining points, goals scored and goals conceded, Liverpool's recent form is rated above the league-neutral level, which raises the win probability.",
+            "impact": 4.6,
+            "favorable": true
+          },
+          {
+            "title": "Tottenham의 홈 경기력이 Liverpool에게 크게 위협적이지 않습니다",
+            "body": "Tottenham의 최근 홈 경기 승점과 득실점을 따로 반영했습니다. 상대의 홈 경기력이 중립 수준보다 약하게 평가되어 Liverpool 입장에서는 부담이 줄어듭니다.",
+            "titleEn": "Tottenham's home form is less threatening for Liverpool",
+            "bodyEn": "The model separately considers Tottenham's recent home points and goal difference. The opponent's home performance is rated below the neutral level, which reduces the difficulty for Liverpool.",
+            "impact": 1.9,
+            "favorable": true
+          },
+          {
+            "title": "Liverpool의 원정 경기력이 부담 요소입니다",
+            "body": "전체 경기력과 별도로 Liverpool의 최근 원정 경기 승점과 득실점을 반영합니다. Liverpool의 원정 경기력이 중립 수준보다 낮아 이번 경기 승리 가능성을 낮춥니다.",
+            "titleEn": "Liverpool's away form is a concern",
+            "bodyEn": "The model separately considers Liverpool's recent away points and goal difference. That away performance is rated below the neutral level, which reduces the chance of winning this match.",
+            "impact": -1.6,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham의 공격 기회 창출력이 Liverpool에게 불리하게 작용합니다",
+            "body": "Tottenham의 최근 슈팅과 유효슈팅 생산력을 평가했습니다. 상대가 득점 기회를 만들어내는 능력이 리그 중립 수준보다 강하게 평가되어 Liverpool의 승리 가능성이 낮아지는 방향으로 작용했습니다.",
+            "titleEn": "Tottenham's chance creation works against Liverpool",
+            "bodyEn": "The model evaluates Tottenham's recent shots and shots on target. Their chance creation is rated stronger than the league-neutral level, which reduces Liverpool's win probability.",
+            "impact": -1.4,
+            "favorable": false
+          },
+          {
+            "title": "Tottenham의 최근 경기 흐름이 Liverpool에게 도움이 됩니다",
+            "body": "Tottenham 역시 최근 경기에 더 큰 비중을 두고 이전 경기까지 함께 평가합니다. 최근 승점, 득점, 실점을 종합했을 때 상대의 경기 흐름이 리그 평균보다 낮게 평가되어 Liverpool의 승리 가능성에 긍정적 영향을 줍니다.",
+            "titleEn": "Tottenham's recent form is helpful for Liverpool",
+            "bodyEn": "Tottenham's recent results are also weighted more heavily than older matches. Based on points, goals scored and goals conceded, the opponent is rated below the league-neutral level, which helps Liverpool's win probability.",
+            "impact": 0.2,
+            "favorable": true
+          }
+        ],
+        "capturedAt": "2026-12-27T00:40:14.982806+00:00"
+      }
     }
   }
 }
