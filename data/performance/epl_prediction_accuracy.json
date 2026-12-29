@@ -4,30 +4,30 @@
   "method": "Frozen pre-kickoff probabilities only; three-class 90-minute results",
   "sample": {
     "archivedFixtures": 220,
-    "eligibleFinalizedFixtures": 117,
+    "eligibleFinalizedFixtures": 120,
     "excludedReasons": {
-      "not_finished": 103
+      "not_finished": 100
     },
     "firstFixtureDate": "2026-10-10",
-    "lastFixtureDate": "2026-12-26",
+    "lastFixtureDate": "2026-12-27",
     "uniqueTeams": 20,
-    "teamAppearances": 234
+    "teamAppearances": 240
   },
   "results": {
-    "top1Correct": 51,
-    "top1Accuracy": 0.435897,
-    "multiclassBrierSum": 0.634623,
-    "logLoss": 1.051907,
+    "top1Correct": 53,
+    "top1Accuracy": 0.441667,
+    "multiclassBrierSum": 0.632606,
+    "logLoss": 1.0488,
     "outcomeCounts": {
-      "home": 53,
-      "draw": 33,
-      "away": 31
+      "home": 54,
+      "draw": 34,
+      "away": 32
     },
     "uniformOneThirdBrier": 0.666667,
     "uniformOneThirdLogLoss": 1.098612,
-    "alwaysPredictHomeAccuracyOnSample": 0.452991,
-    "sumExpectedPointsForBothTeams": 320.503,
-    "sumActualPointsForBothTeams": 318
+    "alwaysPredictHomeAccuracyOnSample": 0.45,
+    "sumExpectedPointsForBothTeams": 328.674,
+    "sumActualPointsForBothTeams": 326
   },
   "teamRecords": [
     {
@@ -48,11 +48,11 @@
     },
     {
       "team": "Arsenal",
-      "matches": 11,
-      "expectedPoints": 19.116,
-      "actualPoints": 25,
-      "pointsAboveExpected": 5.884,
-      "perMatchDifference": 0.535
+      "matches": 12,
+      "expectedPoints": 20.876,
+      "actualPoints": 26,
+      "pointsAboveExpected": 5.124,
+      "perMatchDifference": 0.427
     },
     {
       "team": "Brighton",
@@ -71,20 +71,20 @@
       "perMatchDifference": 0.316
     },
     {
+      "team": "Chelsea",
+      "matches": 12,
+      "expectedPoints": 16.172,
+      "actualPoints": 19,
+      "pointsAboveExpected": 2.828,
+      "perMatchDifference": 0.236
+    },
+    {
       "team": "Bournemouth",
       "matches": 12,
       "expectedPoints": 17.526,
       "actualPoints": 20,
       "pointsAboveExpected": 2.474,
       "perMatchDifference": 0.206
-    },
-    {
-      "team": "Coventry",
-      "matches": 11,
-      "expectedPoints": 10.589,
-      "actualPoints": 13,
-      "pointsAboveExpected": 2.411,
-      "perMatchDifference": 0.219
     },
     {
       "team": "Brentford",
@@ -103,20 +103,20 @@
       "perMatchDifference": 0.135
     },
     {
-      "team": "Chelsea",
-      "matches": 11,
-      "expectedPoints": 14.694,
-      "actualPoints": 16,
-      "pointsAboveExpected": 1.306,
-      "perMatchDifference": 0.119
-    },
-    {
       "team": "Liverpool",
       "matches": 12,
       "expectedPoints": 19.716,
       "actualPoints": 21,
       "pointsAboveExpected": 1.284,
       "perMatchDifference": 0.107
+    },
+    {
+      "team": "Coventry",
+      "matches": 12,
+      "expectedPoints": 11.833,
+      "actualPoints": 13,
+      "pointsAboveExpected": 1.167,
+      "perMatchDifference": 0.097
     },
     {
       "team": "Newcastle",
@@ -136,19 +136,19 @@
     },
     {
       "team": "Nottingham",
-      "matches": 11,
-      "expectedPoints": 14.387,
+      "matches": 12,
+      "expectedPoints": 15.255,
       "actualPoints": 13,
-      "pointsAboveExpected": -1.387,
-      "perMatchDifference": -0.126
+      "pointsAboveExpected": -2.255,
+      "perMatchDifference": -0.188
     },
     {
       "team": "Crystal Palace",
-      "matches": 11,
-      "expectedPoints": 12.096,
-      "actualPoints": 8,
-      "pointsAboveExpected": -4.096,
-      "perMatchDifference": -0.372
+      "matches": 12,
+      "expectedPoints": 13.047,
+      "actualPoints": 9,
+      "pointsAboveExpected": -4.047,
+      "perMatchDifference": -0.337
     },
     {
       "team": "Ipswich",
@@ -184,11 +184,11 @@
     },
     {
       "team": "Man United",
-      "matches": 11,
-      "expectedPoints": 18.897,
-      "actualPoints": 6,
-      "pointsAboveExpected": -12.897,
-      "perMatchDifference": -1.172
+      "matches": 12,
+      "expectedPoints": 20.766,
+      "actualPoints": 9,
+      "pointsAboveExpected": -11.766,
+      "perMatchDifference": -0.981
     }
   ],
   "fixtures": [
@@ -2765,10 +2765,76 @@
       "awayExpectedPoints": 1.748,
       "capturedAt": "2026-10-18T23:07:58.953754+00:00",
       "fixtureId": "560707"
+    },
+    {
+      "utcDate": "2026-12-27T14:00:00Z",
+      "date": "2026-12-27",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "probabilities": {
+        "home": 0.32261360059353533,
+        "draw": 0.27702029374835474,
+        "away": 0.40036610565811
+      },
+      "actualOutcome": "away",
+      "mostLikelyOutcome": "away",
+      "correctTop1": 1,
+      "brier": 0.540381,
+      "logLoss": 0.915376,
+      "homeExpectedPoints": 1.245,
+      "awayExpectedPoints": 1.478,
+      "capturedAt": "2026-10-20T00:17:56.132128+00:00",
+      "fixtureId": "560706"
+    },
+    {
+      "utcDate": "2026-12-27T16:30:00Z",
+      "date": "2026-12-27",
+      "home": "Man United",
+      "away": "Nottingham",
+      "homeGoals": 2,
+      "awayGoals": 0,
+      "probabilities": {
+        "home": 0.5351529001661186,
+        "draw": 0.2634638164978476,
+        "away": 0.20138328333603386
+      },
+      "actualOutcome": "home",
+      "mostLikelyOutcome": "home",
+      "correctTop1": 1,
+      "brier": 0.326051,
+      "logLoss": 0.625203,
+      "homeExpectedPoints": 1.869,
+      "awayExpectedPoints": 0.868,
+      "capturedAt": "2026-10-18T23:07:58.953754+00:00",
+      "fixtureId": "560703"
+    },
+    {
+      "utcDate": "2026-12-27T19:00:00Z",
+      "date": "2026-12-27",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "probabilities": {
+        "home": 0.2207385576563038,
+        "draw": 0.28870635231107294,
+        "away": 0.4905550900326232
+      },
+      "actualOutcome": "draw",
+      "mostLikelyOutcome": "away",
+      "correctTop1": 0,
+      "brier": 0.795308,
+      "logLoss": 1.242345,
+      "homeExpectedPoints": 0.951,
+      "awayExpectedPoints": 1.76,
+      "capturedAt": "2026-10-18T23:07:58.953754+00:00",
+      "fixtureId": "560704"
     }
   ],
   "interpretationLimits": [
-    "Only 117 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
+    "Only 120 eligible archived results exist at evaluation time; small samples are not proof of predictive superiority.",
     "Top-1 accuracy ignores probability calibration and should be shown with Brier and Log Loss.",
     "All three probabilities are evaluated, with Brier defined as the sum of 3 squared class errors (not divided by 3).",
     "Points-above-expected in small samples is not a reliable causal measure of strength or coaching.",

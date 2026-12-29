@@ -1,17 +1,17 @@
 {
   "version": 1,
   "source": "validated frozen pre-kickoff prediction report",
-  "sample": 117,
+  "sample": 120,
   "overall": {
-    "matches": 117,
-    "correct": 51,
-    "accuracy": 0.4359,
-    "brier": 0.6346,
-    "logLoss": 1.0519
+    "matches": 120,
+    "correct": 53,
+    "accuracy": 0.4417,
+    "brier": 0.6326,
+    "logLoss": 1.0488
   },
   "predictedByActual": {
     "home": {
-      "home": 39,
+      "home": 40,
       "draw": 17,
       "away": 19
     },
@@ -22,40 +22,40 @@
     },
     "away": {
       "home": 14,
-      "draw": 16,
-      "away": 12
+      "draw": 17,
+      "away": 13
     }
   },
   "byActual": {
     "home": {
-      "matches": 53,
-      "correct": 39,
-      "accuracy": 0.7358,
-      "brier": 0.4674,
-      "logLoss": 0.8198
+      "matches": 54,
+      "correct": 40,
+      "accuracy": 0.7407,
+      "brier": 0.4648,
+      "logLoss": 0.8162
     },
     "draw": {
-      "matches": 33,
+      "matches": 34,
       "correct": 0,
       "accuracy": 0.0,
-      "brier": 0.8436,
-      "logLoss": 1.3348
+      "brier": 0.8422,
+      "logLoss": 1.332
     },
     "away": {
-      "matches": 31,
-      "correct": 12,
-      "accuracy": 0.3871,
-      "brier": 0.698,
-      "logLoss": 1.1476
+      "matches": 32,
+      "correct": 13,
+      "accuracy": 0.4062,
+      "brier": 0.6931,
+      "logLoss": 1.1404
     }
   },
   "byTopPick": {
     "home": {
-      "matches": 75,
-      "correct": 39,
-      "accuracy": 0.52,
-      "brier": 0.5961,
-      "logLoss": 0.9949
+      "matches": 76,
+      "correct": 40,
+      "accuracy": 0.5263,
+      "brier": 0.5925,
+      "logLoss": 0.99
     },
     "draw": {
       "matches": 0,
@@ -65,28 +65,28 @@
       "logLoss": null
     },
     "away": {
-      "matches": 42,
-      "correct": 12,
-      "accuracy": 0.2857,
-      "brier": 0.7034,
-      "logLoss": 1.1537
+      "matches": 44,
+      "correct": 13,
+      "accuracy": 0.2955,
+      "brier": 0.7018,
+      "logLoss": 1.1503
     }
   },
   "calibration": {
     "home": {
-      "meanProbability": 0.4293,
-      "actualFrequency": 0.453,
-      "binaryBrier": 0.2354
+      "meanProbability": 0.4276,
+      "actualFrequency": 0.45,
+      "binaryBrier": 0.2325
     },
     "draw": {
-      "meanProbability": 0.2607,
-      "actualFrequency": 0.2821,
-      "binaryBrier": 0.2015
+      "meanProbability": 0.261,
+      "actualFrequency": 0.2833,
+      "binaryBrier": 0.2019
     },
     "away": {
-      "meanProbability": 0.31,
-      "actualFrequency": 0.265,
-      "binaryBrier": 0.1978
+      "meanProbability": 0.3114,
+      "actualFrequency": 0.2667,
+      "binaryBrier": 0.1982
     }
   },
   "confidenceBins": [
@@ -103,22 +103,22 @@
     {
       "min": 0.4,
       "maxExclusive": 0.5,
-      "matches": 58,
-      "correct": 23,
-      "accuracy": 0.3966,
-      "brier": 0.6605,
-      "logLoss": 1.0906,
-      "averageConfidence": 0.4511
+      "matches": 60,
+      "correct": 24,
+      "accuracy": 0.4,
+      "brier": 0.6607,
+      "logLoss": 1.0903,
+      "averageConfidence": 0.4509
     },
     {
       "min": 0.5,
       "maxExclusive": 0.6,
-      "matches": 26,
-      "correct": 12,
-      "accuracy": 0.4615,
-      "brier": 0.6521,
-      "logLoss": 1.0792,
-      "averageConfidence": 0.5408
+      "matches": 27,
+      "correct": 13,
+      "accuracy": 0.4815,
+      "brier": 0.6401,
+      "logLoss": 1.0624,
+      "averageConfidence": 0.5406
     },
     {
       "min": 0.6,
@@ -147,11 +147,11 @@
       "logLoss": 1.0725
     },
     "2026-12": {
-      "matches": 47,
-      "correct": 20,
-      "accuracy": 0.4255,
-      "brier": 0.6254,
-      "logLoss": 1.0379
+      "matches": 50,
+      "correct": 22,
+      "accuracy": 0.44,
+      "brier": 0.6211,
+      "logLoss": 1.0313
     }
   },
   "highestLogLossGames": [
@@ -329,7 +329,7 @@
   "baseline": {
     "uniformBrier": 0.666667,
     "uniformLogLoss": 1.098612,
-    "alwaysHomeTop1": 0.452991
+    "alwaysHomeTop1": 0.45
   },
   "warnings": [
     "40 games are not enough to establish systematic bias or retrain weights.",
